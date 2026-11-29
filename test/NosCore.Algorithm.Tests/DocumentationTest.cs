@@ -556,6 +556,22 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public void PartnerSkillMultiplierDocumentation()
+        {
+            var partnerSkillMultiplierService = new PartnerSkillMultiplierService.PartnerSkillMultiplierService();
+            var partnerSkillRankService = new PartnerSkillRankService.PartnerSkillRankService();
+
+            var resultBuilder = new StringBuilder("# Partner Skill Multiplier Table");
+            resultBuilder.AppendLine();
+            for (var rank = partnerSkillRankService.MinRank; rank <= partnerSkillRankService.MaxRank; rank++)
+            {
+                resultBuilder.AppendLine($"- Rank {rank} - Multiplier: {partnerSkillMultiplierService.GetMultiplier(rank):0.##}");
+            }
+
+            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+        }
+
+        [TestMethod]
         public void PartnerAgilityDocumentation()
         {
             var partnerAgilityService = new PartnerAgilityService.PartnerAgilityService();

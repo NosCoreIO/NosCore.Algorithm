@@ -82,6 +82,17 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public void PartnerSkillRanksOutsideTheTableMultiplyByNothing()
+        {
+            var multipliers = new PartnerSkillMultiplierService.PartnerSkillMultiplierService();
+            var ranks = new PartnerSkillRankService.PartnerSkillRankService();
+
+            Assert.AreEqual(0, multipliers.GetMultiplier(0));
+            Assert.AreEqual(0, multipliers.GetMultiplier((byte)(ranks.MaxRank + 1)));
+            Assert.AreEqual(2.5, multipliers.GetMultiplier(ranks.MaxRank));
+        }
+
+        [TestMethod]
         public void SpecialistUpgradesPastTheTableKeepTheLastBonus()
         {
             var points = new SpecialistPointService.SpecialistPointService();
