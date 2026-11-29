@@ -465,6 +465,23 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public void GambleDocumentation()
+        {
+            GambleService.IGambleService service = new GambleService.GambleService();
+
+            var resultBuilder = new StringBuilder("# Rarity Gamble Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"A roll in [0, {service.RollRange}) lands on the highest rarity whose threshold is above it; rarity {service.MaxRarity} is for champion gear only.");
+            for (var rarity = service.MaxRarity; rarity >= 1; rarity--)
+            {
+                resultBuilder.AppendLine($"- Rarity {rarity}: below {service.GetThreshold(rarity)}");
+            }
+
+            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+        }
+
+        [TestMethod]
         public void SpUpgradeDocumentation()
         {
             var spUpgradeService = new SpUpgradeService.SpUpgradeService();
@@ -1186,12 +1203,13 @@ namespace NosCore.Algorithm.Tests
         {
             var service = new UpgradeBonusService.UpgradeBonusService();
             Assert.AreEqual(2.0, service.GetUpgradeBonus(10));
+            Assert.AreEqual(3.0, service.GetUpgradeBonus(13));
 
             var resultBuilder = new StringBuilder("# Upgrade Bonus Table");
             resultBuilder.AppendLine();
             resultBuilder.AppendLine();
             resultBuilder.AppendLine("Fraction added to the weapon's damage, or the armour's defence, of the side that is ahead on upgrades.");
-            for (var lead = 0; lead <= 12; lead++)
+            for (var lead = 0; lead <= 14; lead++)
             {
                 resultBuilder.AppendLine($"- Ahead by {lead}: {service.GetUpgradeBonus(lead)}");
             }
