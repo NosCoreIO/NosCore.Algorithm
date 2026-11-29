@@ -11,6 +11,7 @@ using NosCore.Algorithm.PartnerSkillRankService;
 using NosCore.Algorithm.ReputationService;
 using NosCore.Algorithm.ShellService;
 using NosCore.Algorithm.SpecialistPointService;
+using NosCore.Algorithm.GambleService;
 using NosCore.Algorithm.SumService;
 using NosCore.Shared.Enumerations;
 
@@ -61,6 +62,16 @@ namespace NosCore.Algorithm.Tests
 
             Assert.AreEqual(4, monsterStat.GetCriticalChance());
             Assert.AreEqual(70, monsterStat.GetCriticalRate());
+        }
+
+        [TestMethod]
+        public void GambleRaritiesOutsideTheTableNeverWin()
+        {
+            IGambleService gamble = new GambleService.GambleService();
+
+            Assert.AreEqual(0, gamble.GetThreshold(0));
+            Assert.AreEqual(0, gamble.GetThreshold(-1));
+            Assert.AreEqual(0, gamble.GetThreshold((sbyte)(gamble.MaxRarity + 1)));
         }
 
         [TestMethod]

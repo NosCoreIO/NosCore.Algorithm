@@ -465,6 +465,23 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public void GambleDocumentation()
+        {
+            GambleService.IGambleService service = new GambleService.GambleService();
+
+            var resultBuilder = new StringBuilder("# Rarity Gamble Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"A roll in [0, {service.RollRange}) lands on the highest rarity whose threshold is above it; rarity {service.MaxRarity} is for champion gear only.");
+            for (var rarity = service.MaxRarity; rarity >= 1; rarity--)
+            {
+                resultBuilder.AppendLine($"- Rarity {rarity}: below {service.GetThreshold(rarity)}");
+            }
+
+            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+        }
+
+        [TestMethod]
         public void SpUpgradeDocumentation()
         {
             var spUpgradeService = new SpUpgradeService.SpUpgradeService();
