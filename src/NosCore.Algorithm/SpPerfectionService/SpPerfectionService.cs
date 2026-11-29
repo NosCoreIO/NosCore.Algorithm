@@ -13,6 +13,9 @@ namespace NosCore.Algorithm.SpPerfectionService
     public class SpPerfectionService : ISpPerfectionService
     {
         private const byte TierSize = 20;
+        private const int AttackPerPoint = 10;
+        private const int DefencePerPoint = 10;
+        private const int HpMpPerPoint = 100;
 
         internal static readonly byte[] SuccessRate = { 50, 40, 30, 20, 10 };
         internal static readonly long[] GoldCost = { 5000, 10000, 20000, 50000, 100000 };
@@ -37,6 +40,15 @@ namespace NosCore.Algorithm.SpPerfectionService
 
         /// <inheritdoc />
         public byte GetMaximumGain(byte perfection) => MaximumGain[Tier(perfection)];
+
+        /// <inheritdoc />
+        public int GetAttackBonus(byte points) => points * AttackPerPoint;
+
+        /// <inheritdoc />
+        public int GetDefenceBonus(byte points) => points * DefencePerPoint;
+
+        /// <inheritdoc />
+        public int GetHpMpBonus(byte points) => points * HpMpPerPoint;
 
         private static int Tier(byte perfection) => perfection / TierSize;
     }

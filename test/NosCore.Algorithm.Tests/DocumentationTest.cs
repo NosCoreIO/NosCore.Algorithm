@@ -509,6 +509,14 @@ namespace NosCore.Algorithm.Tests
                     $"- {perfection} to {perfection + 1} - Success: {spPerfectionService.GetSuccessRate(perfection)}% - Gold: {spPerfectionService.GetGoldCost(perfection)} - Stones: {spPerfectionService.GetStoneCost(perfection)} - Gain: {spPerfectionService.GetMinimumGain(perfection)} to {spPerfectionService.GetMaximumGain(perfection)}");
             }
 
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Stats per perfection point");
+            for (byte points = 0; points <= 50; points += 10)
+            {
+                resultBuilder.AppendLine(
+                    $"- {points} points - Attack: {spPerfectionService.GetAttackBonus(points)} - Defence: {spPerfectionService.GetDefenceBonus(points)} - HP/MP: {spPerfectionService.GetHpMpBonus(points)}");
+            }
+
             Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
         }
 
