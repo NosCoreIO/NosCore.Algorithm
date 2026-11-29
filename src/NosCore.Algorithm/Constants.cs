@@ -31,6 +31,11 @@ namespace NosCore.Algorithm
         // monster nine levels above score 3, so the ceiling past one level above is not settled.
         internal const byte MaxTimeSpaceKillLevelPoints = 4;
         internal const byte TimeSpaceKillPointsPerChain = 5;
+        internal const byte TimeSpaceAllMonstersKilledPercent = 30;
+        internal const byte TimeSpaceAllRoomsExploredPercent = 10;
+        internal const byte TimeSpaceAllNpcsKeptPercent = 30;
+        internal const byte TimeSpacePointsPerPercentOfClockLeft = 5;
+        internal const byte MaxTimeSpacePercentOfClockLeft = 100;
         internal const byte TimeSpaceExperiencePerLevel = 3;
         internal const byte TimeSpaceJobExperienceNumerator = 21;
         internal const byte TimeSpaceJobExperienceDenominator = 4;

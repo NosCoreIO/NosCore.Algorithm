@@ -18,5 +18,13 @@ namespace NosCore.Algorithm.TimeSpacePenaltyService
         /// <param name="levelMinimum">The time-space's minimum level</param>
         /// <returns>The percentage of the points lost, from 0 to 100</returns>
         byte GetPointPenalty(byte level, byte levelMinimum);
+
+        /// <summary>
+        /// Gets the points left once the penalty takes its share, the share rounded down
+        /// </summary>
+        /// <param name="points">The points before the penalty</param>
+        /// <param name="penalty">The percentage of the points lost, from 0 to 100</param>
+        /// <returns>The points left</returns>
+        int GetPointsAfterPenalty(int points, byte penalty);
     }
 }

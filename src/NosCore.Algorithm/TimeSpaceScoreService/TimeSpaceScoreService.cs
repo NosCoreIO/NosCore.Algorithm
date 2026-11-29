@@ -20,5 +20,16 @@ namespace NosCore.Algorithm.TimeSpaceScoreService
                 1, Constants.MaxTimeSpaceKillLevelPoints);
             return levelPoints + Math.Max(0, chain) * Constants.TimeSpaceKillPointsPerChain;
         }
+
+        /// <inheritdoc />
+        public int GetClearPoints(int runningScore, bool allMonstersKilled, bool allRoomsExplored, bool allNpcsKept, int percentOfClockLeft)
+        {
+            var points = runningScore;
+            points += allMonstersKilled ? runningScore * Constants.TimeSpaceAllMonstersKilledPercent / 100 : 0;
+            points += allRoomsExplored ? runningScore * Constants.TimeSpaceAllRoomsExploredPercent / 100 : 0;
+            points += allNpcsKept ? runningScore * Constants.TimeSpaceAllNpcsKeptPercent / 100 : 0;
+            return points + Constants.TimeSpacePointsPerPercentOfClockLeft
+                * Math.Clamp(percentOfClockLeft, 0, Constants.MaxTimeSpacePercentOfClockLeft);
+        }
     }
 }
