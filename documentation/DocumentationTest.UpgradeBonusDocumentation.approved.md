@@ -12,5 +12,7 @@ Fraction added to the weapon's damage, or the armour's defence, of the side that
 - Ahead by 8: 0.9
 - Ahead by 9: 1.2
 - Ahead by 10: 2
-- Ahead by 11: 2
-- Ahead by 12: 2
+- Ahead by 11: 2.2
+- Ahead by 12: 2.45
+- Ahead by 13: 3
+- Ahead by 14: 3

@@ -1186,12 +1186,13 @@ namespace NosCore.Algorithm.Tests
         {
             var service = new UpgradeBonusService.UpgradeBonusService();
             Assert.AreEqual(2.0, service.GetUpgradeBonus(10));
+            Assert.AreEqual(3.0, service.GetUpgradeBonus(13));
 
             var resultBuilder = new StringBuilder("# Upgrade Bonus Table");
             resultBuilder.AppendLine();
             resultBuilder.AppendLine();
             resultBuilder.AppendLine("Fraction added to the weapon's damage, or the armour's defence, of the side that is ahead on upgrades.");
-            for (var lead = 0; lead <= 12; lead++)
+            for (var lead = 0; lead <= 14; lead++)
             {
                 resultBuilder.AppendLine($"- Ahead by {lead}: {service.GetUpgradeBonus(lead)}");
             }
