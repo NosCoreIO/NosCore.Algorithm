@@ -916,6 +916,46 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public void TimeSpaceClearPointsDocumentation()
+        {
+            var timeSpaceScoreService = new TimeSpaceScoreService.TimeSpaceScoreService();
+            var timeSpacePenaltyService = new TimeSpacePenaltyService.TimeSpacePenaltyService();
+
+            var resultBuilder = new StringBuilder("# Time-Space Clear Points Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Perfect stamps");
+            resultBuilder.AppendLine("Points of a clear without a clock, by running score, for each set of Perfect stamps (monsters, rooms, NPCs; 1 for earned).");
+            var stamps = Enumerable.Range(0, 8).Select(set => (Monsters: (set & 4) != 0, Rooms: (set & 2) != 0, Npcs: (set & 1) != 0)).ToList();
+            foreach (var runningScore in new[] { 0, 9, 50, 147, 300, 820, 1357 })
+            {
+                var points = stamps.Select(stamp =>
+                    $"{(stamp.Monsters ? 1 : 0)}{(stamp.Rooms ? 1 : 0)}{(stamp.Npcs ? 1 : 0)}: {timeSpaceScoreService.GetClearPoints(runningScore, stamp.Monsters, stamp.Rooms, stamp.Npcs, 0)}");
+                resultBuilder.AppendLine($"- Running score {runningScore,4} - {string.Join(", ", points)}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Clock left");
+            resultBuilder.AppendLine("Points of a clear with a running score of 0 and no Perfect stamp, by the whole percent of the clock left.");
+            for (var percentOfClockLeft = 0; percentOfClockLeft <= 100; percentOfClockLeft += 10)
+            {
+                resultBuilder.AppendLine(
+                    $"- {percentOfClockLeft,3}% of the clock left - Points: {timeSpaceScoreService.GetClearPoints(0, false, false, false, percentOfClockLeft),3}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Level penalty");
+            resultBuilder.AppendLine("Points left of a 1655-point clear, by the level penalty.");
+            for (byte penalty = 0; penalty <= 100; penalty += 10)
+            {
+                resultBuilder.AppendLine(
+                    $"- Penalty {penalty,3}% - Points: {timeSpacePenaltyService.GetPointsAfterPenalty(1655, penalty),4}");
+            }
+
+            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+        }
+
+        [TestMethod]
         public void RarityPointDocumentation()
         {
             var rarityPointService = new RarityPointService.RarityPointService();

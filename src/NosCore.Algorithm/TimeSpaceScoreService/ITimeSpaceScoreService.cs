@@ -19,5 +19,17 @@ namespace NosCore.Algorithm.TimeSpaceScoreService
         /// <param name="chain">How many marked monsters in a row this kill completes, 0 for a monster that was not marked</param>
         /// <returns>The points added</returns>
         int GetKillPoints(byte monsterLevel, byte killerLevel, int chain);
+
+        /// <summary>
+        /// Gets the points of a cleared time-space before the level penalty: the running score, a share of it for
+        /// each Perfect stamp (each share rounded down on its own), and points for each whole percent of the clock left
+        /// </summary>
+        /// <param name="runningScore">The running score when the run ended</param>
+        /// <param name="allMonstersKilled">Whether the Perfect stamp for killing every monster was earned</param>
+        /// <param name="allRoomsExplored">Whether the Perfect stamp for exploring every room was earned</param>
+        /// <param name="allNpcsKept">Whether the Perfect stamp for keeping every NPC alive was earned</param>
+        /// <param name="percentOfClockLeft">The whole percent of the clock left when the run ended, 0 for a run without a clock</param>
+        /// <returns>The points before the level penalty</returns>
+        int GetClearPoints(int runningScore, bool allMonstersKilled, bool allRoomsExplored, bool allNpcsKept, int percentOfClockLeft);
     }
 }

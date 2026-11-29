@@ -18,5 +18,11 @@ namespace NosCore.Algorithm.TimeSpacePenaltyService
         {
             return (byte)Math.Clamp((level - levelMinimum) * Constants.TimeSpacePenaltyPerLevel, 0, Constants.MaxTimeSpacePenalty);
         }
+
+        /// <inheritdoc />
+        public int GetPointsAfterPenalty(int points, byte penalty)
+        {
+            return points - points * Math.Min(penalty, Constants.MaxTimeSpacePenalty) / 100;
+        }
     }
 }
