@@ -38,8 +38,12 @@ namespace NosCore.Algorithm.Tests
 
         [TestMethod]
         [DataRow(3)]
+        [DataRow(4)]
+        [DataRow(5)]
+        [DataRow(6)]
         [DataRow(7)]
-        public void TheEventOddsAreHigherFromPlusThreeToPlusNine(int upgrade)
+        [DataRow(8)]
+        public void TheEventOddsAreHigherFromPlusThreeToPlusEight(int upgrade)
         {
             Assert.IsGreaterThan(_spUpgrade.GetSuccessRate((byte)upgrade), _spUpgrade.GetEventSuccessRate((byte)upgrade));
         }
