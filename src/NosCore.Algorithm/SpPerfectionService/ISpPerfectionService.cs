@@ -50,5 +50,26 @@ namespace NosCore.Algorithm.SpPerfectionService
         /// <param name="perfection">The card's current perfection</param>
         /// <returns>The maximum gain</returns>
         byte GetMaximumGain(byte perfection);
+
+        /// <summary>
+        /// Gets the attack a card's perfection attack points add while it is worn and transformed
+        /// </summary>
+        /// <param name="points">The card's perfection attack points</param>
+        /// <returns>The attack added to the minimum and maximum damage</returns>
+        int GetAttackBonus(byte points);
+
+        /// <summary>
+        /// Gets the defence a card's perfection defence points add while it is worn and transformed
+        /// </summary>
+        /// <param name="points">The card's perfection defence points</param>
+        /// <returns>The defence added to the melee, ranged and magic defence</returns>
+        int GetDefenceBonus(byte points);
+
+        /// <summary>
+        /// Gets the HP and the MP a card's perfection HP/MP points add while it is worn and transformed
+        /// </summary>
+        /// <param name="points">The card's perfection HP/MP points</param>
+        /// <returns>The maximum HP added, and the same maximum MP</returns>
+        int GetHpMpBonus(byte points);
     }
 }

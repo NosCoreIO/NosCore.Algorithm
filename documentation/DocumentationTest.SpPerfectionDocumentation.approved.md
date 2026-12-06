@@ -99,3 +99,11 @@
 - 97 to 98 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
 - 98 to 99 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
 - 99 to 100 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
+
+## Stats per perfection point
+- 0 points - Attack: 0 - Defence: 0 - HP/MP: 0
+- 10 points - Attack: 100 - Defence: 100 - HP/MP: 1000
+- 20 points - Attack: 200 - Defence: 200 - HP/MP: 2000
+- 30 points - Attack: 300 - Defence: 300 - HP/MP: 3000
+- 40 points - Attack: 400 - Defence: 400 - HP/MP: 4000
+- 50 points - Attack: 500 - Defence: 500 - HP/MP: 5000
