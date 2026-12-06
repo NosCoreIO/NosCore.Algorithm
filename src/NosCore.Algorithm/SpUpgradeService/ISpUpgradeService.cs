@@ -24,6 +24,13 @@ namespace NosCore.Algorithm.SpUpgradeService
         double GetSuccessRate(byte upgrade);
 
         /// <summary>
+        /// Gets the chance that an event specialist card's attempt, made with its own upgrade scroll, succeeds from a specific upgrade level
+        /// </summary>
+        /// <param name="upgrade">The card's current upgrade level</param>
+        /// <returns>The success rate as a percentage</returns>
+        double GetEventSuccessRate(byte upgrade);
+
+        /// <summary>
         /// Gets the chance that an attempt from a specific upgrade level destroys the card's soul.
         /// It is part of the failure rate, not added to it.
         /// </summary>
