@@ -12,6 +12,7 @@ namespace NosCore.Algorithm.SpUpgradeService
     public class SpUpgradeService : ISpUpgradeService
     {
         internal static readonly double[] SuccessRate = { 80, 75, 70, 60, 50, 40, 35, 30, 25, 20, 10, 7, 5, 3, 1.5, 1.2, 1, 0.8, 0.6, 0.4 };
+        internal static readonly double[] EventSuccessRate = { 80, 75, 70, 65, 60, 55, 50, 40, 30, 20, 10, 7, 5, 3, 1.5, 1.2, 1, 0.8, 0.6, 0.4 };
         internal static readonly byte[] DestructionRate = { 0, 0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 70, 70, 70, 75, 80, 80 };
         internal static readonly long[] GoldCost = { 200000, 200000, 200000, 200000, 200000, 500000, 500000, 500000, 500000, 500000, 1000000, 1000000, 1000000, 1000000, 1000000, 1250000, 1500000, 1750000, 2000000, 2250000 };
         internal static readonly short[] FeatherCost = { 3, 5, 8, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 70, 80, 90, 100, 110, 120 };
@@ -25,6 +26,9 @@ namespace NosCore.Algorithm.SpUpgradeService
 
         /// <inheritdoc />
         public double GetSuccessRate(byte upgrade) => SuccessRate[upgrade];
+
+        /// <inheritdoc />
+        public double GetEventSuccessRate(byte upgrade) => EventSuccessRate[upgrade];
 
         /// <inheritdoc />
         public byte GetDestructionRate(byte upgrade) => DestructionRate[upgrade];

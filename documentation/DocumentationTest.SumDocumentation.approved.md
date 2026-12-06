@@ -4,4 +4,4 @@
 - Sum 3 - Rate: 85% - Cost: 6000 - Sand: 15
 - Sum 4 - Rate: 70% - Cost: 12000 - Sand: 20
 - Sum 5 - Rate: 50% - Cost: 24000 - Sand: 25
-- Sum 6 - Rate: 20% - Cost: 48000 - Sand: 30
+- Sum 6 - Rate: 20% - Cost: 40000 - Sand: 30
