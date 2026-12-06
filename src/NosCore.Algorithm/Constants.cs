@@ -41,6 +41,19 @@ namespace NosCore.Algorithm
         internal const byte TimeSpaceExperiencePerLevel = 3;
         internal const byte TimeSpaceJobExperienceNumerator = 21;
         internal const byte TimeSpaceJobExperienceDenominator = 4;
+        internal const long BazaarMinimumFee = 500;
+        internal const long BazaarMinimumFeeThreshold = 100_000;
+        internal const long BazaarFeeDivisor = 200;
+        internal const long BazaarMedalMinimumFee = 50;
+        internal const long BazaarMedalFeeStart = 4_000;
+        internal const long BazaarMedalBaseFee = 60;
+        internal const long BazaarMedalFeeStep = 2_000;
+        internal const long BazaarMedalFeePerStep = 30;
+        internal const long BazaarMedalMaximumFee = 10_000;
+        internal const long BazaarSaleTaxDivisor = 10;
+        internal const long BazaarMaxPriceWithoutMedal = 1_000_000;
+        internal const long PvpReputationProtection = 50_000;
+        internal const long PvpReputationLossPerLevel = 50;
         internal static readonly int ClassCount = Enum.GetNames(typeof(CharacterClassType)).Length;
     }
 }

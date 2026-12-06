@@ -26,5 +26,13 @@ namespace NosCore.Algorithm.ReputationService
         /// <param name="level">The reputation level type</param>
         /// <returns>A tuple containing the minimum and maximum reputation values for the level</returns>
         (long, long) GetReputation(ReputationType level);
+
+        /// <summary>
+        /// Gets the reputation a player killed by another player loses, and the killer gains
+        /// </summary>
+        /// <param name="reputation">The reputation of the player who died</param>
+        /// <param name="level">The level of the player who died</param>
+        /// <returns>The reputation transferred to the killer</returns>
+        long GetPvpDeathLoss(long reputation, byte level);
     }
 }
