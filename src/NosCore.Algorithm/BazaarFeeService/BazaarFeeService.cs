@@ -6,12 +6,12 @@
 
 using System;
 
-namespace NosCore.Algorithm.BazaarService
+namespace NosCore.Algorithm.BazaarFeeService
 {
     /// <summary>
     /// Provides the NosBazaar listing fee, sale tax and price ceiling
     /// </summary>
-    public class BazaarService : IBazaarService
+    public class BazaarFeeService : IBazaarFeeService
     {
         /// <summary>
         /// Gets the gold charged when an item is put up for sale: half a percent of the price, at least 500, without a

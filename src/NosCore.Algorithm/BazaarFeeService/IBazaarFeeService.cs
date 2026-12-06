@@ -4,12 +4,12 @@
 // |_|\__|\__/ |___/ \__/\__/|_|_\___|
 // -----------------------------------
 
-namespace NosCore.Algorithm.BazaarService
+namespace NosCore.Algorithm.BazaarFeeService
 {
     /// <summary>
     /// Service for the NosBazaar listing fee, sale tax and price ceiling
     /// </summary>
-    public interface IBazaarService
+    public interface IBazaarFeeService
     {
         /// <summary>
         /// Gets the gold charged when an item is put up for sale

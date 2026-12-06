@@ -754,16 +754,16 @@ namespace NosCore.Algorithm.Tests
         [TestMethod]
         public void BazaarDocumentation()
         {
-            var bazaarService = new BazaarService.BazaarService();
+            var bazaarFeeService = new BazaarFeeService.BazaarFeeService();
 
             var resultBuilder = new StringBuilder("# NosBazaar Table");
             resultBuilder.AppendLine();
-            resultBuilder.AppendLine($"Highest price without a medal: {bazaarService.GetMaxPriceWithoutMedal()}");
+            resultBuilder.AppendLine($"Highest price without a medal: {bazaarFeeService.GetMaxPriceWithoutMedal()}");
             long[] prices = [0, 1, 1000, 3999, 4000, 5999, 6000, 8000, 10000, 50000, 100000, 100001, 200000, 500000, 660000, 662000, 1000000, 10000000, 1000000000];
             foreach (var price in prices)
             {
                 resultBuilder.AppendLine(
-                    $"- {price,10} - Listing fee: {bazaarService.GetListingFee(price, false),7} With medal: {bazaarService.GetListingFee(price, true),5} - Sale tax: {bazaarService.GetSaleTax(price, false),9} With medal: {bazaarService.GetSaleTax(price, true)}");
+                    $"- {price,10} - Listing fee: {bazaarFeeService.GetListingFee(price, false),7} With medal: {bazaarFeeService.GetListingFee(price, true),5} - Sale tax: {bazaarFeeService.GetSaleTax(price, false),9} With medal: {bazaarFeeService.GetSaleTax(price, true)}");
             }
 
             Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
