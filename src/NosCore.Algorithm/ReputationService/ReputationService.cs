@@ -93,5 +93,22 @@ namespace NosCore.Algorithm.ReputationService
         {
             return (level == ReputationType.GreenBeginner ? 0 : _reputData[level < ReputationType.RedElite ? (ReputationType)level - 1 : ReputationType.BlueElite] + 1, level < ReputationType.RedElite ? _reputData[level] : long.MaxValue);
         }
+
+        /// <summary>
+        /// Gets the reputation a player killed by another player loses, and the killer gains: 50 per level, and
+        /// nothing below 50 000 reputation
+        /// </summary>
+        /// <param name="reputation">The reputation of the player who died</param>
+        /// <param name="level">The level of the player who died</param>
+        /// <returns>The reputation transferred to the killer</returns>
+        public long GetPvpDeathLoss(long reputation, byte level)
+        {
+            if (level == 0 || level > Constants.MaxLevel)
+            {
+                throw new ArgumentOutOfRangeException(nameof(level));
+            }
+
+            return reputation >= Constants.PvpReputationProtection ? level * Constants.PvpReputationLossPerLevel : 0;
+        }
     }
 }

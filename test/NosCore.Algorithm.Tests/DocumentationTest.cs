@@ -752,6 +752,40 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public void BazaarDocumentation()
+        {
+            var bazaarService = new BazaarService.BazaarService();
+
+            var resultBuilder = new StringBuilder("# NosBazaar Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"Highest price without a medal: {bazaarService.GetMaxPriceWithoutMedal()}");
+            long[] prices = [0, 1, 1000, 3999, 4000, 5999, 6000, 8000, 10000, 50000, 100000, 100001, 200000, 500000, 660000, 662000, 1000000, 10000000, 1000000000];
+            foreach (var price in prices)
+            {
+                resultBuilder.AppendLine(
+                    $"- {price,10} - Listing fee: {bazaarService.GetListingFee(price, false),7} With medal: {bazaarService.GetListingFee(price, true),5} - Sale tax: {bazaarService.GetSaleTax(price, false),9} With medal: {bazaarService.GetSaleTax(price, true)}");
+            }
+
+            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+        }
+
+        [TestMethod]
+        public void PvpDeathReputationDocumentation()
+        {
+            var reputationService = new ReputationService.ReputationService();
+
+            var resultBuilder = new StringBuilder("# Reputation Lost On A PvP Death");
+            resultBuilder.AppendLine();
+            for (byte level = 1; level < 100; level++)
+            {
+                resultBuilder.AppendLine(
+                    $"- Level {level,2} - Under 50000: {reputationService.GetPvpDeathLoss(49999, level)} From 50000: {reputationService.GetPvpDeathLoss(50000, level),4}");
+            }
+
+            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+        }
+
+        [TestMethod]
         public void InstantCombatRewardDocumentation()
         {
             var rewardService = new InstantCombatRewardService.InstantCombatRewardService();

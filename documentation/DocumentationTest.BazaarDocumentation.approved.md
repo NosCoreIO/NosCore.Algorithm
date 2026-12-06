@@ -1,0 +1,21 @@
+﻿# NosBazaar Table
+Highest price without a medal: 1000000
+-          0 - Listing fee:     500 With medal:    50 - Sale tax:         0 With medal: 0
+-          1 - Listing fee:     500 With medal:    50 - Sale tax:         0 With medal: 0
+-       1000 - Listing fee:     500 With medal:    50 - Sale tax:       100 With medal: 0
+-       3999 - Listing fee:     500 With medal:    50 - Sale tax:       399 With medal: 0
+-       4000 - Listing fee:     500 With medal:    60 - Sale tax:       400 With medal: 0
+-       5999 - Listing fee:     500 With medal:    60 - Sale tax:       599 With medal: 0
+-       6000 - Listing fee:     500 With medal:    90 - Sale tax:       600 With medal: 0
+-       8000 - Listing fee:     500 With medal:   120 - Sale tax:       800 With medal: 0
+-      10000 - Listing fee:     500 With medal:   150 - Sale tax:      1000 With medal: 0
+-      50000 - Listing fee:     500 With medal:   750 - Sale tax:      5000 With medal: 0
+-     100000 - Listing fee:     500 With medal:  1500 - Sale tax:     10000 With medal: 0
+-     100001 - Listing fee:     500 With medal:  1500 - Sale tax:     10000 With medal: 0
+-     200000 - Listing fee:    1000 With medal:  3000 - Sale tax:     20000 With medal: 0
+-     500000 - Listing fee:    2500 With medal:  7500 - Sale tax:     50000 With medal: 0
+-     660000 - Listing fee:    3300 With medal:  9900 - Sale tax:     66000 With medal: 0
+-     662000 - Listing fee:    3310 With medal:  9930 - Sale tax:     66200 With medal: 0
+-    1000000 - Listing fee:    5000 With medal: 10000 - Sale tax:    100000 With medal: 0
+-   10000000 - Listing fee:   50000 With medal: 10000 - Sale tax:   1000000 With medal: 0
+- 1000000000 - Listing fee: 5000000 With medal: 10000 - Sale tax: 100000000 With medal: 0
