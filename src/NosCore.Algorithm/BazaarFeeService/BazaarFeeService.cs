@@ -42,7 +42,7 @@ namespace NosCore.Algorithm.BazaarFeeService
         }
 
         /// <summary>
-        /// Gets the gold kept by the NosBazaar when the seller collects a sale: a tenth without a medal, nothing with one
+        /// Gets the gold kept by the NosBazaar when the seller collects a sale: 5% rounded up without a medal, nothing with one
         /// </summary>
         /// <param name="gross">The gold the buyers paid</param>
         /// <param name="hasMedal">Whether the listing was made with a NosMerchant medal</param>
@@ -54,7 +54,13 @@ namespace NosCore.Algorithm.BazaarFeeService
                 throw new ArgumentOutOfRangeException(nameof(gross));
             }
 
-            return hasMedal ? 0 : gross / Constants.BazaarSaleTaxDivisor;
+            if (hasMedal)
+            {
+                return 0;
+            }
+
+            var tax = Math.DivRem(gross, 100, out var remainder) * Constants.BazaarSaleTaxPercent;
+            return tax + (remainder * Constants.BazaarSaleTaxPercent + 99) / 100;
         }
 
         /// <summary>
