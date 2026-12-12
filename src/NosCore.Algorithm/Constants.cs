@@ -51,7 +51,7 @@ namespace NosCore.Algorithm
         internal const long BazaarMedalFeeStep = 2_000;
         internal const long BazaarMedalFeePerStep = 30;
         internal const long BazaarMedalMaximumFee = 10_000;
-        internal const long BazaarSaleTaxDivisor = 10;
+        internal const long BazaarSaleTaxPercent = 5;
         internal const long BazaarMaxPriceWithoutMedal = 1_000_000;
         internal const long PvpReputationProtection = 50_000;
         internal const long PvpReputationLossPerLevel = 50;

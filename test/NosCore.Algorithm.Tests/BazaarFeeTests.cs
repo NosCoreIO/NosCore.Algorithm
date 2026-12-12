@@ -49,10 +49,13 @@ namespace NosCore.Algorithm.Tests
 
         [TestMethod]
         [DataRow(0L, 0L)]
-        [DataRow(9L, 0L)]
-        [DataRow(1_000L, 100L)]
-        [DataRow(1_005L, 100L)]
-        public void WithoutAMedalTheBazaarKeepsATenthRoundedDown(long gross, long tax)
+        [DataRow(1L, 1L)]
+        [DataRow(20L, 1L)]
+        [DataRow(21L, 2L)]
+        [DataRow(600L, 30L)]
+        [DataRow(606L, 31L)]
+        [DataRow(long.MaxValue, 461_168_601_842_738_791L)]
+        public void WithoutAMedalTheBazaarKeepsFivePercentRoundedUp(long gross, long tax)
         {
             Assert.AreEqual(tax, _bazaar.GetSaleTax(gross, false));
         }
