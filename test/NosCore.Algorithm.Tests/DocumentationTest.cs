@@ -514,6 +514,24 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public void TattooUpgradeDocumentation()
+        {
+            var tattooUpgradeService = new TattooUpgradeService.TattooUpgradeService();
+
+            var resultBuilder = new StringBuilder("# Tattoo Upgrade Table");
+            resultBuilder.AppendLine();
+            for (byte level = 0; level < tattooUpgradeService.MaxLevel; level++)
+            {
+                var materials = string.Join(" - ", Enum.GetValues<TattooUpgradeService.TattooUpgradeMaterial>()
+                    .Select(material => $"{material}: {tattooUpgradeService.GetMaterialCost(level, material)}"));
+                resultBuilder.AppendLine(
+                    $"- +{level} to +{level + 1} - Success: {tattooUpgradeService.GetSuccessRate(level)}% - Major failure: {tattooUpgradeService.GetMajorFailureRate(level)}% - Failure: {tattooUpgradeService.GetFailureRate(level)}% - Gold: {tattooUpgradeService.GetGoldCost(level)} - {materials}");
+            }
+
+            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+        }
+
+        [TestMethod]
         public void SpPerfectionDocumentation()
         {
             var spPerfectionService = new SpPerfectionService.SpPerfectionService();
