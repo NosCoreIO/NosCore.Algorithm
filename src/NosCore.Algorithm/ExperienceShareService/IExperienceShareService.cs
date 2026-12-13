@@ -12,17 +12,11 @@ namespace NosCore.Algorithm.ExperienceShareService
     public interface IExperienceShareService
     {
         /// <summary>
-        /// Gets the share of a monster's experience each member receives
+        /// Gets the share of a monster's experience and job experience a group member receives
         /// </summary>
-        /// <param name="memberCount">The number of group members sharing the kill</param>
-        /// <returns>The fraction of the monster's experience given to each member</returns>
-        double GetExperienceShare(byte memberCount);
-
-        /// <summary>
-        /// Gets the share of a monster's job experience each member receives
-        /// </summary>
-        /// <param name="memberCount">The number of group members sharing the kill</param>
-        /// <returns>The fraction of the monster's job experience given to each member</returns>
-        double GetJobExperienceShare(byte memberCount);
+        /// <param name="memberLevel">The level of the member receiving the share</param>
+        /// <param name="groupLevelSum">The sum of the levels of the group members on the monster's map, the receiving member included</param>
+        /// <returns>The fraction of the solo experience given to that member</returns>
+        double GetExperienceShare(byte memberLevel, int groupLevelSum);
     }
 }
