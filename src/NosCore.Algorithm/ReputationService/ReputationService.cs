@@ -110,5 +110,11 @@ namespace NosCore.Algorithm.ReputationService
 
             return reputation >= Constants.PvpReputationProtection ? level * Constants.PvpReputationLossPerLevel : 0;
         }
+
+        /// <inheritdoc />
+        public long GetMonsterKillReputation(byte monsterLevel)
+        {
+            return monsterLevel / 3;
+        }
     }
 }

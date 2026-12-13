@@ -38,6 +38,13 @@ namespace NosCore.Algorithm.IceBreakerRewardService
         long GetGold(int bracket);
 
         /// <summary>
+        /// Gets the gold a winner of a bracket pays to take the prize
+        /// </summary>
+        /// <param name="bracket">The bracket, from 0</param>
+        /// <returns>The gold</returns>
+        long GetEntryFee(int bracket);
+
+        /// <summary>
         /// Gets the reputation earned by a winner
         /// </summary>
         /// <param name="level">The winner's level</param>

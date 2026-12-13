@@ -34,5 +34,12 @@ namespace NosCore.Algorithm.ReputationService
         /// <param name="level">The level of the player who died</param>
         /// <returns>The reputation transferred to the killer</returns>
         long GetPvpDeathLoss(long reputation, byte level);
+
+        /// <summary>
+        /// Gets the reputation a player earns for killing a monster on an open map
+        /// </summary>
+        /// <param name="monsterLevel">The level of the monster</param>
+        /// <returns>The reputation earned</returns>
+        long GetMonsterKillReputation(byte monsterLevel);
     }
 }

@@ -1,10 +1,10 @@
 ﻿# Icebreaker Reward Table
-- Levels  1-25 - Gold:   100
-- Levels 20-40 - Gold:  1000
-- Levels 35-55 - Gold:  3000
-- Levels 50-70 - Gold:  5000
-- Levels 65-85 - Gold: 10000
-- Levels 80-99 - Gold: 20000
+- Levels  1-25 - Gold:   100 - Entry fee:   500
+- Levels 20-40 - Gold:  1000 - Entry fee:   500
+- Levels 35-55 - Gold:  3000 - Entry fee:   500
+- Levels 50-70 - Gold:  5000 - Entry fee:   500
+- Levels 65-85 - Gold: 10000 - Entry fee:   500
+- Levels 80-99 - Gold: 20000 - Entry fee: 20000
 - Level  1 - Reputation:   10
 - Level  2 - Reputation:   20
 - Level  3 - Reputation:   30
