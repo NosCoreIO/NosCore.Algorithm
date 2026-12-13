@@ -11,14 +11,14 @@ namespace NosCore.Algorithm.IceBreakerRewardService
     /// </summary>
     public class IceBreakerRewardService : IIceBreakerRewardService
     {
-        private static readonly (byte Minimum, byte Maximum, long Gold)[] Brackets =
+        private static readonly (byte Minimum, byte Maximum, long Gold, long EntryFee)[] Brackets =
         [
-            (1, 25, 100),
-            (20, 40, 1000),
-            (35, 55, 3000),
-            (50, 70, 5000),
-            (65, 85, 10000),
-            (80, Constants.MaxLevel, 20000),
+            (1, 25, 100, 500),
+            (20, 40, 1000, 500),
+            (35, 55, 3000, 500),
+            (50, 70, 5000, 500),
+            (65, 85, 10000, 500),
+            (80, Constants.MaxLevel, 20000, 20000),
         ];
 
         /// <inheritdoc />
@@ -40,6 +40,12 @@ namespace NosCore.Algorithm.IceBreakerRewardService
         public long GetGold(int bracket)
         {
             return Brackets[bracket].Gold;
+        }
+
+        /// <inheritdoc />
+        public long GetEntryFee(int bracket)
+        {
+            return Brackets[bracket].EntryFee;
         }
 
         /// <inheritdoc />

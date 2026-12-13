@@ -153,6 +153,36 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public void SpKillExperienceDocumentation()
+        {
+            var experienceService = new SpExperienceService.SpExperienceService();
+
+            var resultBuilder = new StringBuilder("# SP Kill Experience Table");
+            resultBuilder.AppendLine();
+            for (byte level = 1; level < 100; level++)
+            {
+                resultBuilder.AppendLine($"- Level {level,2} - Job XP x{experienceService.GetKillMultiplier(level),2} - Wearer's job XP /{experienceService.GetJobExperienceDivisor(level)}");
+            }
+
+            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+        }
+
+        [TestMethod]
+        public void MonsterKillReputationDocumentation()
+        {
+            var reputationService = new ReputationService.ReputationService();
+
+            var resultBuilder = new StringBuilder("# Monster Kill Reputation Table");
+            resultBuilder.AppendLine();
+            for (byte level = 1; level < 100; level++)
+            {
+                resultBuilder.AppendLine($"- Monster level {level,2} - Reputation: {reputationService.GetMonsterKillReputation(level),2}");
+            }
+
+            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+        }
+
+        [TestMethod]
         public void ReputationDocumentation()
         {
             var reputationService = new ReputationService.ReputationService();
@@ -835,7 +865,7 @@ namespace NosCore.Algorithm.Tests
             resultBuilder.AppendLine();
             for (var bracket = 0; bracket < rewardService.BracketCount; bracket++)
             {
-                resultBuilder.AppendLine($"- Levels {rewardService.GetLevelMinimum(bracket),2}-{rewardService.GetLevelMaximum(bracket),2} - Gold: {rewardService.GetGold(bracket),5}");
+                resultBuilder.AppendLine($"- Levels {rewardService.GetLevelMinimum(bracket),2}-{rewardService.GetLevelMaximum(bracket),2} - Gold: {rewardService.GetGold(bracket),5} - Entry fee: {rewardService.GetEntryFee(bracket),5}");
             }
 
             for (byte level = 1; level < 100; level++)

@@ -1,0 +1,100 @@
+﻿# SP Kill Experience Table
+- Level  1 - Job XP x10 - Wearer's job XP /1
+- Level  2 - Job XP x10 - Wearer's job XP /1
+- Level  3 - Job XP x10 - Wearer's job XP /1
+- Level  4 - Job XP x10 - Wearer's job XP /1
+- Level  5 - Job XP x10 - Wearer's job XP /1
+- Level  6 - Job XP x10 - Wearer's job XP /1
+- Level  7 - Job XP x10 - Wearer's job XP /1
+- Level  8 - Job XP x10 - Wearer's job XP /1
+- Level  9 - Job XP x10 - Wearer's job XP /1
+- Level 10 - Job XP x 5 - Wearer's job XP /1
+- Level 11 - Job XP x 5 - Wearer's job XP /1
+- Level 12 - Job XP x 5 - Wearer's job XP /1
+- Level 13 - Job XP x 5 - Wearer's job XP /1
+- Level 14 - Job XP x 5 - Wearer's job XP /1
+- Level 15 - Job XP x 5 - Wearer's job XP /1
+- Level 16 - Job XP x 5 - Wearer's job XP /1
+- Level 17 - Job XP x 5 - Wearer's job XP /1
+- Level 18 - Job XP x 5 - Wearer's job XP /1
+- Level 19 - Job XP x 1 - Wearer's job XP /1
+- Level 20 - Job XP x 1 - Wearer's job XP /2
+- Level 21 - Job XP x 1 - Wearer's job XP /2
+- Level 22 - Job XP x 1 - Wearer's job XP /2
+- Level 23 - Job XP x 1 - Wearer's job XP /2
+- Level 24 - Job XP x 1 - Wearer's job XP /2
+- Level 25 - Job XP x 1 - Wearer's job XP /2
+- Level 26 - Job XP x 1 - Wearer's job XP /2
+- Level 27 - Job XP x 1 - Wearer's job XP /2
+- Level 28 - Job XP x 1 - Wearer's job XP /2
+- Level 29 - Job XP x 1 - Wearer's job XP /2
+- Level 30 - Job XP x 1 - Wearer's job XP /2
+- Level 31 - Job XP x 1 - Wearer's job XP /2
+- Level 32 - Job XP x 1 - Wearer's job XP /2
+- Level 33 - Job XP x 1 - Wearer's job XP /2
+- Level 34 - Job XP x 1 - Wearer's job XP /2
+- Level 35 - Job XP x 1 - Wearer's job XP /2
+- Level 36 - Job XP x 1 - Wearer's job XP /2
+- Level 37 - Job XP x 1 - Wearer's job XP /2
+- Level 38 - Job XP x 1 - Wearer's job XP /2
+- Level 39 - Job XP x 1 - Wearer's job XP /2
+- Level 40 - Job XP x 1 - Wearer's job XP /2
+- Level 41 - Job XP x 1 - Wearer's job XP /2
+- Level 42 - Job XP x 1 - Wearer's job XP /2
+- Level 43 - Job XP x 1 - Wearer's job XP /2
+- Level 44 - Job XP x 1 - Wearer's job XP /2
+- Level 45 - Job XP x 1 - Wearer's job XP /2
+- Level 46 - Job XP x 1 - Wearer's job XP /2
+- Level 47 - Job XP x 1 - Wearer's job XP /2
+- Level 48 - Job XP x 1 - Wearer's job XP /2
+- Level 49 - Job XP x 1 - Wearer's job XP /2
+- Level 50 - Job XP x 1 - Wearer's job XP /2
+- Level 51 - Job XP x 1 - Wearer's job XP /2
+- Level 52 - Job XP x 1 - Wearer's job XP /2
+- Level 53 - Job XP x 1 - Wearer's job XP /2
+- Level 54 - Job XP x 1 - Wearer's job XP /2
+- Level 55 - Job XP x 1 - Wearer's job XP /2
+- Level 56 - Job XP x 1 - Wearer's job XP /2
+- Level 57 - Job XP x 1 - Wearer's job XP /2
+- Level 58 - Job XP x 1 - Wearer's job XP /2
+- Level 59 - Job XP x 1 - Wearer's job XP /2
+- Level 60 - Job XP x 1 - Wearer's job XP /2
+- Level 61 - Job XP x 1 - Wearer's job XP /2
+- Level 62 - Job XP x 1 - Wearer's job XP /2
+- Level 63 - Job XP x 1 - Wearer's job XP /2
+- Level 64 - Job XP x 1 - Wearer's job XP /2
+- Level 65 - Job XP x 1 - Wearer's job XP /2
+- Level 66 - Job XP x 1 - Wearer's job XP /2
+- Level 67 - Job XP x 1 - Wearer's job XP /2
+- Level 68 - Job XP x 1 - Wearer's job XP /2
+- Level 69 - Job XP x 1 - Wearer's job XP /2
+- Level 70 - Job XP x 1 - Wearer's job XP /2
+- Level 71 - Job XP x 1 - Wearer's job XP /2
+- Level 72 - Job XP x 1 - Wearer's job XP /2
+- Level 73 - Job XP x 1 - Wearer's job XP /2
+- Level 74 - Job XP x 1 - Wearer's job XP /2
+- Level 75 - Job XP x 1 - Wearer's job XP /2
+- Level 76 - Job XP x 1 - Wearer's job XP /2
+- Level 77 - Job XP x 1 - Wearer's job XP /2
+- Level 78 - Job XP x 1 - Wearer's job XP /2
+- Level 79 - Job XP x 1 - Wearer's job XP /2
+- Level 80 - Job XP x 1 - Wearer's job XP /2
+- Level 81 - Job XP x 1 - Wearer's job XP /2
+- Level 82 - Job XP x 1 - Wearer's job XP /2
+- Level 83 - Job XP x 1 - Wearer's job XP /2
+- Level 84 - Job XP x 1 - Wearer's job XP /2
+- Level 85 - Job XP x 1 - Wearer's job XP /2
+- Level 86 - Job XP x 1 - Wearer's job XP /2
+- Level 87 - Job XP x 1 - Wearer's job XP /2
+- Level 88 - Job XP x 1 - Wearer's job XP /2
+- Level 89 - Job XP x 1 - Wearer's job XP /2
+- Level 90 - Job XP x 1 - Wearer's job XP /2
+- Level 91 - Job XP x 1 - Wearer's job XP /2
+- Level 92 - Job XP x 1 - Wearer's job XP /2
+- Level 93 - Job XP x 1 - Wearer's job XP /2
+- Level 94 - Job XP x 1 - Wearer's job XP /2
+- Level 95 - Job XP x 1 - Wearer's job XP /2
+- Level 96 - Job XP x 1 - Wearer's job XP /2
+- Level 97 - Job XP x 1 - Wearer's job XP /2
+- Level 98 - Job XP x 1 - Wearer's job XP /2
+- Level 99 - Job XP x 1 - Wearer's job XP /2

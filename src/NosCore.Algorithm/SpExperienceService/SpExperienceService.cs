@@ -50,5 +50,11 @@ namespace NosCore.Algorithm.SpExperienceService
         {
             return (long)_spXpData![isSecondarySp ? 1 : 0, level - 1];
         }
+
+        /// <inheritdoc />
+        public int GetKillMultiplier(byte level) => level < 10 ? 10 : level < 19 ? 5 : 1;
+
+        /// <inheritdoc />
+        public int GetJobExperienceDivisor(byte level) => level > 19 ? 2 : 1;
     }
 }
