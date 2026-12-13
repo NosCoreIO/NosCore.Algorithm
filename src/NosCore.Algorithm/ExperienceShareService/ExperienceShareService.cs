@@ -4,27 +4,20 @@
 // |_|\__|\__/ |___/ \__/\__/|_|_\___|
 // -----------------------------------
 
-using System;
-
 namespace NosCore.Algorithm.ExperienceShareService
 {
     /// <summary>
     /// Provides the experience split of a group
     /// </summary>
     /// <remarks>
-    /// Every member who shares the kill receives the same fraction of the monster's experience
-    /// and job experience: 100% alone, 75% each in a group of two and 70% each in a group of three.
+    /// The members on the monster's map share one kill's experience by level: each receives their own
+    /// level over the sum of their levels, so a level 27 grouped with a level 76 gets 27 / 103 of what
+    /// they would get alone. Job experience is split the same way.
     /// </remarks>
     public class ExperienceShareService : IExperienceShareService
     {
-        private static readonly double[] Share = [1, 1, 0.75, 0.7];
-
         /// <inheritdoc />
-        public double GetExperienceShare(byte memberCount) => Share[Members(memberCount)];
-
-        /// <inheritdoc />
-        public double GetJobExperienceShare(byte memberCount) => Share[Members(memberCount)];
-
-        private static int Members(byte memberCount) => Math.Min(memberCount, Constants.MaxGroupSize);
+        public double GetExperienceShare(byte memberLevel, int groupLevelSum) =>
+            groupLevelSum <= memberLevel ? 1 : (double)memberLevel / groupLevelSum;
     }
 }

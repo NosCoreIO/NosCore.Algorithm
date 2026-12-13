@@ -17,7 +17,7 @@ namespace NosCore.Algorithm.MonsterGoldService
         /// <returns>The minimum and maximum gold, both inclusive</returns>
         public (int Min, int Max) GetGoldDrop(byte monsterLevel)
         {
-            return (6 * monsterLevel, 12 * monsterLevel);
+            return (4 * monsterLevel, 12 * monsterLevel);
         }
     }
 }

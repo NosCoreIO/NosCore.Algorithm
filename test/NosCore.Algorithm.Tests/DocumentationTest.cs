@@ -929,10 +929,12 @@ namespace NosCore.Algorithm.Tests
 
             var resultBuilder = new StringBuilder("# Group Experience Share Table");
             resultBuilder.AppendLine();
-            for (byte members = 1; members <= 3; members++)
+            byte[][] groups = [[40], [40, 40], [27, 76], [76, 27], [40, 40, 40], [90, 76, 76], [76, 90, 76], [10, 99, 99]];
+            foreach (var group in groups)
             {
+                var levelSum = group.Sum(level => level);
                 resultBuilder.AppendLine(
-                    $"- {members} member(s) - XP: {experienceShareService.GetExperienceShare(members):P2} Job XP: {experienceShareService.GetJobExperienceShare(members):P2}");
+                    $"- Level {group[0]} with {string.Join(", ", group.Skip(1).Select(level => $"level {level}").DefaultIfEmpty("nobody"))} - Share: {experienceShareService.GetExperienceShare(group[0], levelSum):P2}");
             }
 
             Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
