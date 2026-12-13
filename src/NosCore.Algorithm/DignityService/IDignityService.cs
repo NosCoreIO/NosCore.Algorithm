@@ -35,6 +35,13 @@ namespace NosCore.Algorithm.DignityService
         short GetDignityLoss(byte level);
 
         /// <summary>
+        /// Gets the dignity lost on dying on a normal map, which costs nothing at low levels
+        /// </summary>
+        /// <param name="level">The character's level</param>
+        /// <returns>The dignity lost: nothing below level 10, otherwise the same as <see cref="GetDignityLoss"/></returns>
+        short GetDeathDignityLoss(byte level);
+
+        /// <summary>
         /// Gets the multiplier applied to NPC shop prices for a dignity level
         /// </summary>
         /// <param name="level">The buyer's dignity level type</param>

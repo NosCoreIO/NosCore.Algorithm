@@ -885,7 +885,7 @@ namespace NosCore.Algorithm.Tests
             resultBuilder.AppendLine();
             for (byte level = 1; level < 100; level++)
             {
-                resultBuilder.AppendLine($"- {level,2} - Loss: {dignityService.GetDignityLoss(level)}");
+                resultBuilder.AppendLine($"- {level,2} - Loss: {dignityService.GetDignityLoss(level)} - On death: {dignityService.GetDeathDignityLoss(level)}");
             }
 
             Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));

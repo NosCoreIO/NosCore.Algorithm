@@ -26,6 +26,8 @@ namespace NosCore.Algorithm
         internal const byte MaxPartnerSkillRank = 7;
         internal const byte MaxPartnerAgility = 100;
         internal const short MaxDignityLoss = 50;
+        // Deaths up to level 9 cost no dignity and from level 11 they do; level 10 is assumed to cost it.
+        internal const byte MinDeathDignityLossLevel = 10;
         internal const byte TimeSpacePenaltyPerLevel = 2;
         internal const byte MaxTimeSpacePenalty = 100;
         internal const byte TimeSpaceKillPointsAtSameLevel = 3;
