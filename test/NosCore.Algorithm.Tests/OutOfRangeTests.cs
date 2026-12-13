@@ -56,6 +56,17 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        [DataRow((byte)1, (short)0)]
+        [DataRow((byte)9, (short)0)]
+        [DataRow((byte)10, (short)10)]
+        [DataRow((byte)11, (short)11)]
+        [DataRow((byte)99, (short)50)]
+        public void DyingCostsNoDignityBelowLevelTen(byte level, short loss)
+        {
+            Assert.AreEqual(loss, new DignityService.DignityService().GetDeathDignityLoss(level));
+        }
+
+        [TestMethod]
         public void MonsterCriticalsAreFixed()
         {
             var monsterStat = new MonsterStatService.MonsterStatService(new MateHpService.MateHpService(), new MateMpService.MateMpService());
