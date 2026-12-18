@@ -41,6 +41,9 @@ namespace NosCore.Algorithm.JobExperienceService
             }
         }
 
+        /// <inheritdoc />
+        public byte MaxLevel => Constants.MaxJobLevel;
+
         /// <summary>
         /// Gets the total job experience required for a character class to reach a specific job level
         /// </summary>

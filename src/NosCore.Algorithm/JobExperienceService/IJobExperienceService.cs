@@ -20,5 +20,10 @@ namespace NosCore.Algorithm.JobExperienceService
         /// <param name="level">The job level</param>
         /// <returns>The total job experience required</returns>
         long GetJobExperience(CharacterClassType entityClass, byte level);
+
+        /// <summary>
+        /// Gets the highest job level; levels above it have no entry in the table
+        /// </summary>
+        byte MaxLevel { get; }
     }
 }
