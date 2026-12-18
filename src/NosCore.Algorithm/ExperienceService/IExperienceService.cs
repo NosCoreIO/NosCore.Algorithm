@@ -17,5 +17,10 @@ namespace NosCore.Algorithm.ExperienceService
         /// <param name="level">The target level</param>
         /// <returns>The total experience required</returns>
         long GetExperience(byte level);
+
+        /// <summary>
+        /// Gets the highest level a character can reach; levels above it have no entry in the table
+        /// </summary>
+        byte MaxLevel { get; }
     }
 }
