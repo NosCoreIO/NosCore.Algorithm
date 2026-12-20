@@ -48,7 +48,7 @@ namespace NosCore.Algorithm.SpExperienceService
         /// <returns>The experience required</returns>
         public long GetSpExperience(byte level, bool isSecondarySp)
         {
-            return (long)_spXpData![isSecondarySp ? 1 : 0, level - 1];
+            return (long)_spXpData[isSecondarySp ? 1 : 0, level - 1];
         }
 
         /// <inheritdoc />

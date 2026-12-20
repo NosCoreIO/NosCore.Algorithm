@@ -61,6 +61,7 @@ namespace NosCore.Algorithm.ReputationService
             _reputData[ReputationType.RedElite] = long.MaxValue;
             _reputData[ReputationType.GreenLegend] = long.MaxValue;
             _reputData[ReputationType.BlueLegend] = long.MaxValue;
+            _reputData[ReputationType.RedLegend] = long.MaxValue;
             _reputData[ReputationType.AncientHero] = long.MaxValue;
             _reputData[ReputationType.MysteriousHero] = long.MaxValue;
             _reputData[ReputationType.LegendaryHero] = long.MaxValue;
@@ -75,7 +76,7 @@ namespace NosCore.Algorithm.ReputationService
         {
             foreach (var reput in Enum.GetValues(typeof(ReputationType)).Cast<ReputationType>())
             {
-                if (_reputData[reput] >= reputation)
+                if (reput != ReputationType.None && _reputData[reput] >= reputation)
                 {
                     return reput;
                 }

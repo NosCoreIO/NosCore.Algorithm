@@ -51,7 +51,7 @@ namespace NosCore.Algorithm.SecondaryDamageService
         /// <returns>The minimum secondary weapon damage value</returns>
         public long GetSecondaryMinDamage(CharacterClassType @class, byte level)
         {
-            return (long)_secondaryMinDamage![(byte)@class, level - 1];
+            return (long)_secondaryMinDamage[(byte)@class, level - 1];
         }
 
         /// <summary>

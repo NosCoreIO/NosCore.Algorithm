@@ -45,7 +45,7 @@ namespace NosCore.Algorithm.HpService
         /// <returns>The HP value</returns>
         public long GetHp(CharacterClassType @class, byte level)
         {
-            return _hpData![(byte)@class, level-1];
+            return _hpData[(byte)@class, level-1];
         }
     }
 }

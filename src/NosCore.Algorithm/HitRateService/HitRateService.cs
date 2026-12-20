@@ -48,7 +48,7 @@ namespace NosCore.Algorithm.HitRateService
         /// <returns>The hit rate value</returns>
         public long GetHitRate(CharacterClassType @class, byte level)
         {
-            return _hitRate![(byte)@class, level - 1];
+            return _hitRate[(byte)@class, level - 1];
         }
     }
 }

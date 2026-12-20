@@ -45,6 +45,8 @@ namespace NosCore.Algorithm.BankService
             [ReputationType.RedElite] = (BankRankType.Gold1, 66000),
             [ReputationType.GreenLegend] = (BankRankType.Diamond2, 42000),
             [ReputationType.BlueLegend] = (BankRankType.Diamond1, 20000),
+            // This row was written when icon 30 was taken for the first hero, so its rank is unconfirmed.
+            [ReputationType.RedLegend] = (BankRankType.Vip, 0),
             [ReputationType.AncientHero] = (BankRankType.Vip, 0),
             [ReputationType.MysteriousHero] = (BankRankType.Vip, 0),
             [ReputationType.LegendaryHero] = (BankRankType.Vip, 0),

@@ -90,7 +90,7 @@ namespace NosCore.Algorithm.DamageService
         /// <returns>The minimum damage value</returns>
         public long GetMinDamage(CharacterClassType @class, byte level)
         {
-            return _minDamage![(byte)@class, level - 1];
+            return _minDamage[(byte)@class, level - 1];
         }
 
         /// <summary>

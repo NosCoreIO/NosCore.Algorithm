@@ -52,7 +52,7 @@ namespace NosCore.Algorithm.JobExperienceService
         /// <returns>The total job experience required</returns>
         public long GetJobExperience(CharacterClassType @class, byte level)
         {
-            return _jobXpData![(byte)@class, level - 1];
+            return _jobXpData[(byte)@class, level - 1];
         }
     }
 }

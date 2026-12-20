@@ -45,7 +45,7 @@ namespace NosCore.Algorithm.DistanceDodgeService
         /// <returns>The distance dodge value</returns>
         public long GetDistanceDodge(CharacterClassType @class, byte level)
         {
-            return _distanceDodge![(byte)@class, level - 1];
+            return _distanceDodge[(byte)@class, level - 1];
         }
     }
 }
