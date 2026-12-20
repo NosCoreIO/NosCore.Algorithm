@@ -47,6 +47,9 @@ namespace NosCore.Algorithm.ExperienceService
             }
         }
 
+        /// <inheritdoc />
+        public byte MaxLevel => Constants.MaxLevel;
+
         /// <summary>
         /// Gets the total experience required to reach a specific level
         /// </summary>

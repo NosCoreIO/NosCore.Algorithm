@@ -17,5 +17,10 @@ namespace NosCore.Algorithm.HeroExperienceService
         /// <param name="level">The hero level</param>
         /// <returns>The total experience required</returns>
         long GetHeroExperience(byte level);
+
+        /// <summary>
+        /// Gets the highest hero level; levels above it have no entry in the table
+        /// </summary>
+        byte MaxLevel { get; }
     }
 }

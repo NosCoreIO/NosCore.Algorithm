@@ -5,6 +5,9 @@
 // -----------------------------------
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using NosCore.Algorithm.DignityService;
+using NosCore.Algorithm.ExperienceService;
+using NosCore.Algorithm.HeroExperienceService;
+using NosCore.Algorithm.JobExperienceService;
 using NosCore.Algorithm.MateExperienceService;
 using NosCore.Algorithm.MonsterStatService;
 using NosCore.Algorithm.PartnerSkillRankService;
@@ -140,6 +143,21 @@ namespace NosCore.Algorithm.Tests
 
             Assert.AreEqual(mates.GetPetExperience(1), mates.GetPetExperience(0));
             Assert.AreEqual(mates.GetPartnerExperience(254), mates.GetPartnerExperience(255));
+        }
+
+        [TestMethod]
+        public void EveryLevelUpToTheMaximumHasAnExperienceEntry()
+        {
+            var experience = new ExperienceService.ExperienceService();
+            var hero = new HeroExperienceService.HeroExperienceService();
+            var job = new JobExperienceService.JobExperienceService();
+
+            Assert.AreEqual(99, experience.MaxLevel);
+            Assert.AreEqual(60, hero.MaxLevel);
+            Assert.AreEqual(80, job.MaxLevel);
+            Assert.IsTrue(experience.GetExperience(experience.MaxLevel) > 0);
+            Assert.IsTrue(hero.GetHeroExperience(hero.MaxLevel) > 0);
+            Assert.IsTrue(job.GetJobExperience(CharacterClassType.MartialArtist, job.MaxLevel) > 0);
         }
     }
 }
