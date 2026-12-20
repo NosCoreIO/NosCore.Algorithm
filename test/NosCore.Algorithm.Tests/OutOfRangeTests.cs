@@ -24,6 +24,12 @@ namespace NosCore.Algorithm.Tests
     public class OutOfRangeTests
     {
         [TestMethod]
+        public void TheTopHeroHasABankRank()
+        {
+            Assert.AreEqual(BankRankType.Vip, new BankService.BankService().GetRank(ReputationType.LegendaryHero));
+        }
+
+        [TestMethod]
         public void ReputationAboveEveryRankIsTheTopRank()
         {
             Assert.AreEqual(ReputationType.RedElite, new ReputationService.ReputationService().GetLevelFromReputation(long.MaxValue));

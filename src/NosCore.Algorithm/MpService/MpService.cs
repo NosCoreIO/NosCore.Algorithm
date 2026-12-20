@@ -57,7 +57,7 @@ namespace NosCore.Algorithm.MpService
         /// <returns>The MP value</returns>
         public long GetMp(CharacterClassType @class, byte level)
         {
-            return _mpData![(byte)@class, level - 1];
+            return _mpData[(byte)@class, level - 1];
         }
     }
 }

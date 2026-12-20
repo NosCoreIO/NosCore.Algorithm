@@ -61,7 +61,7 @@ namespace NosCore.Algorithm.HeroExperienceService
         /// <returns>The total experience required</returns>
         public long GetHeroExperience(byte level)
         {
-            return _heroXpData![level - 1];
+            return _heroXpData[level - 1];
         }
     }
 }

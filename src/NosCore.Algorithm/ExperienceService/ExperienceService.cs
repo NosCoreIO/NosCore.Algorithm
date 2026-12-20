@@ -57,7 +57,7 @@ namespace NosCore.Algorithm.ExperienceService
         /// <returns>The total experience required</returns>
         public long GetExperience(byte level)
         {
-            return _xpData![level - 1];
+            return _xpData[level - 1];
         }
     }
 }

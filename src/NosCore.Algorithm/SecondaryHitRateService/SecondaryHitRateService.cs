@@ -47,7 +47,7 @@ namespace NosCore.Algorithm.SecondaryHitRateService
         /// <returns>The secondary weapon hit rate value</returns>
         public long GetSecondaryHitRate(CharacterClassType @class, byte level)
         {
-            return (long)_secondaryHitRate![(byte)@class, level - 1];
+            return (long)_secondaryHitRate[(byte)@class, level - 1];
         }
     }
 }

@@ -45,7 +45,7 @@ namespace NosCore.Algorithm.HitDodgeService
         /// <returns>The close combat dodge value</returns>
         public long GetHitDodge(CharacterClassType @class, byte level)
         {
-            return _hitDodge![(byte)@class, level - 1];
+            return _hitDodge[(byte)@class, level - 1];
         }
     }
 }

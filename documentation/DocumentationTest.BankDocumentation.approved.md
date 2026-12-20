@@ -28,6 +28,7 @@
 - 27 RedElite         - Rank: Gold1    Withdrawal fee: 66000
 - 28 GreenLegend      - Rank: Diamond2 Withdrawal fee: 42000
 - 29 BlueLegend       - Rank: Diamond1 Withdrawal fee: 20000
-- 30 AncientHero      - Rank: Vip      Withdrawal fee: 0
-- 31 MysteriousHero   - Rank: Vip      Withdrawal fee: 0
-- 32 LegendaryHero    - Rank: Vip      Withdrawal fee: 0
+- 30 RedLegend        - Rank: Vip      Withdrawal fee: 0
+- 31 AncientHero      - Rank: Vip      Withdrawal fee: 0
+- 32 MysteriousHero   - Rank: Vip      Withdrawal fee: 0
+- 33 LegendaryHero    - Rank: Vip      Withdrawal fee: 0

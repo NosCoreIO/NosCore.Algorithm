@@ -46,7 +46,7 @@ namespace NosCore.Algorithm.DistanceDefenceService
         /// <returns>The distance defence value</returns>
         public long GetDistanceDefence(CharacterClassType @class, byte level)
         {
-            return _distanceDefence![(byte)@class, level - 1];
+            return _distanceDefence[(byte)@class, level - 1];
         }
     }
 }

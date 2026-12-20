@@ -48,7 +48,7 @@ namespace NosCore.Algorithm.MagicDefenceService
         /// <returns>The magic defence value</returns>
         public long GetMagicDefence(CharacterClassType @class, byte level)
         {
-            return _magicDefence![(byte)@class, level - 1];
+            return _magicDefence[(byte)@class, level - 1];
         }
     }
 }

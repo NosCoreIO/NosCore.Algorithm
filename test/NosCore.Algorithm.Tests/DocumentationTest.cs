@@ -189,7 +189,7 @@ namespace NosCore.Algorithm.Tests
 
             var resultBuilder = new StringBuilder("# Reputation Table");
             resultBuilder.AppendLine();
-            foreach (var reput in Enum.GetValues(typeof(ReputationType)).Cast<ReputationType>())
+            foreach (var reput in Enum.GetValues(typeof(ReputationType)).Cast<ReputationType>().Where(r => r != ReputationType.None))
             {
                 var result = reputationService.GetReputation(reput);
                 resultBuilder.AppendLine($"- {(byte)reput,2} {reput.ToString().PadRight(16)} - Min: {result.Item1} Max: {result.Item2}");
@@ -799,7 +799,7 @@ namespace NosCore.Algorithm.Tests
 
             var resultBuilder = new StringBuilder("# Bank Table");
             resultBuilder.AppendLine();
-            foreach (var reputation in Enum.GetValues(typeof(ReputationType)).Cast<ReputationType>())
+            foreach (var reputation in Enum.GetValues(typeof(ReputationType)).Cast<ReputationType>().Where(r => r != ReputationType.None))
             {
                 resultBuilder.AppendLine($"- {(byte)reputation,2} {reputation,-16} - Rank: {bankService.GetRank(reputation),-8} Withdrawal fee: {bankService.GetWithdrawalFee(reputation)}");
             }

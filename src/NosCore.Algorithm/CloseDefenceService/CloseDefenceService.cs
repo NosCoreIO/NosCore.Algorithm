@@ -48,7 +48,7 @@ namespace NosCore.Algorithm.CloseDefenceService
         /// <returns>The close defence value</returns>
         public long GetCloseDefence(CharacterClassType @class, byte level)
         {
-            return _closeDefence![(byte)@class, level - 1];
+            return _closeDefence[(byte)@class, level - 1];
         }
     }
 }

@@ -32,7 +32,7 @@ namespace NosCore.Algorithm.FairyExperienceService
         /// <returns>The experience required</returns>
         public int GetFairyExperience(byte level)
         {
-            return _fairyXpData![level];
+            return _fairyXpData[level];
         }
     }
 }
