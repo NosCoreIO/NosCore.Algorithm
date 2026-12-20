@@ -14,6 +14,7 @@ using NosCore.Algorithm.PartnerSkillRankService;
 using NosCore.Algorithm.ReputationService;
 using NosCore.Algorithm.ShellService;
 using NosCore.Algorithm.SpecialistPointService;
+using NosCore.Algorithm.DropRarityService;
 using NosCore.Algorithm.GambleService;
 using NosCore.Algorithm.SumService;
 using NosCore.Shared.Enumerations;
@@ -92,6 +93,16 @@ namespace NosCore.Algorithm.Tests
             Assert.AreEqual(0, gamble.GetThreshold(0));
             Assert.AreEqual(0, gamble.GetThreshold(-1));
             Assert.AreEqual(0, gamble.GetThreshold((sbyte)(gamble.MaxRarity + 1)));
+        }
+
+        [TestMethod]
+        public void DropRollsAboveEveryThresholdKeepRarityZero()
+        {
+            IDropRarityService drop = new DropRarityService.DropRarityService();
+
+            Assert.AreEqual(0, drop.GetRarity(80));
+            Assert.AreEqual(0, drop.GetRarity(drop.RollRange - 0.1));
+            Assert.AreEqual(-2, drop.GetRarity(79.9));
         }
 
         [TestMethod]

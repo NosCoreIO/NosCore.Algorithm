@@ -23,6 +23,7 @@ namespace NosCore.Algorithm
         internal const byte MaxSumLevel = 5;
         internal const sbyte MaxGambleRarity = 8;
         internal const double GambleRollRange = 80;
+        internal const double DropRarityRollRange = 100;
         internal const byte MaxPartnerSkillRank = 7;
         internal const byte MaxPartnerAgility = 100;
         internal const short MaxDignityLoss = 50;

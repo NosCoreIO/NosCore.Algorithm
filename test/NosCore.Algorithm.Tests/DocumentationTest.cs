@@ -512,6 +512,29 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public void DropRarityDocumentation()
+        {
+            DropRarityService.IDropRarityService service = new DropRarityService.DropRarityService();
+
+            var resultBuilder = new StringBuilder("# Dropped Equipment Rarity Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"Share of weapons and armour dropped by monsters at each rarity, from a roll in [0, {service.RollRange}).");
+            var shares = new System.Collections.Generic.SortedDictionary<sbyte, int>();
+            for (var roll = 0; roll < (int)service.RollRange; roll++)
+            {
+                var rarity = service.GetRarity(roll);
+                shares[rarity] = (shares.TryGetValue(rarity, out var count) ? count : 0) + 1;
+            }
+            foreach (var (rarity, share) in shares)
+            {
+                resultBuilder.AppendLine($"- Rarity {rarity}: {share}%");
+            }
+
+            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+        }
+
+        [TestMethod]
         public void SpUpgradeDocumentation()
         {
             var spUpgradeService = new SpUpgradeService.SpUpgradeService();
