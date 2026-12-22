@@ -1,4 +1,4 @@
-﻿# Dignity Loss Table
+# Dignity Loss Table
 -  1 - Loss: 1 - On death: 0
 -  2 - Loss: 2 - On death: 0
 -  3 - Loss: 3 - On death: 0
@@ -98,3 +98,8 @@
 - 97 - Loss: 50 - On death: 50
 - 98 - Loss: 50 - On death: 50
 - 99 - Loss: 50 - On death: 50
+
+## Dignity from a kill
+- Level 20 against a level 21 monster - No
+- Level 21 against a level 21 monster - No
+- Level 21 against a level 22 monster - Yes

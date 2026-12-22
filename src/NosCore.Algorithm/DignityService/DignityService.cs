@@ -116,5 +116,9 @@ namespace NosCore.Algorithm.DignityService
                 _ => 1.5
             };
         }
+
+        /// <inheritdoc />
+        public bool GivesDignity(byte level, byte monsterLevel) =>
+            level > Constants.MaxLevelWithoutKillDignity && level < monsterLevel;
     }
 }

@@ -55,5 +55,13 @@ namespace NosCore.Algorithm.DignityService
         /// <param name="inGlacernon">Whether the shop stands in Glacernon, where every price is raised</param>
         /// <returns>The price multiplier</returns>
         double GetShopPriceMultiplier(DignityType level, bool inGlacernon);
+
+        /// <summary>
+        /// Tells whether killing a monster restores dignity: only one above the character's level does, and not at low levels
+        /// </summary>
+        /// <param name="level">The character's level</param>
+        /// <param name="monsterLevel">The killed monster's level</param>
+        /// <returns>Whether the kill restores dignity</returns>
+        bool GivesDignity(byte level, byte monsterLevel);
     }
 }

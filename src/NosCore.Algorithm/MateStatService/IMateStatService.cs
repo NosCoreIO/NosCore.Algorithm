@@ -79,5 +79,10 @@ namespace NosCore.Algorithm.MateStatService
         /// <param name="growth">The growth factors of the pet's monster entry</param>
         /// <returns>The hit rate value</returns>
         int GetHitRate(byte race, byte level, MonsterAttackClass attackClass, MateGrowth growth);
+
+        /// <summary>
+        /// Gets the highest attack or defence upgrade a pet reaches by training
+        /// </summary>
+        byte MaxTrainingLevel { get; }
     }
 }

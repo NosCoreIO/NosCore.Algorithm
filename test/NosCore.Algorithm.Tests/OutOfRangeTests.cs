@@ -171,10 +171,14 @@ namespace NosCore.Algorithm.Tests
 
             Assert.AreEqual(99, experience.MaxLevel);
             Assert.AreEqual(99, hero.MaxLevel);
-            Assert.AreEqual(80, job.MaxLevel);
+            Assert.AreEqual(80, job.GetMaxLevel(CharacterClassType.MartialArtist));
+            Assert.AreEqual(20, job.GetMaxLevel(CharacterClassType.Adventurer));
             Assert.IsTrue(experience.GetExperience(experience.MaxLevel) > 0);
             Assert.IsTrue(hero.GetHeroExperience(hero.MaxLevel) > 0);
-            Assert.IsTrue(job.GetJobExperience(CharacterClassType.MartialArtist, job.MaxLevel) > 0);
+            foreach (var entityClass in new[] { CharacterClassType.Adventurer, CharacterClassType.MartialArtist })
+            {
+                Assert.IsTrue(job.GetJobExperience(entityClass, job.GetMaxLevel(entityClass)) > 0);
+            }
         }
     }
 }

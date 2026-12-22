@@ -350,7 +350,7 @@ namespace NosCore.Algorithm.Tests
             {
                 resultBuilder.AppendLine();
                 resultBuilder.AppendLine($"## Class {@class}");
-                for (byte level = 1; level < (@class == CharacterClassType.Adventurer ? 21 : 81); level++)
+                for (byte level = 1; level <= jobExperienceService.GetMaxLevel(@class); level++)
                 {
                     resultBuilder.AppendLine(
                         $"- Level {level,2} - XP: {jobExperienceService.GetJobExperience(@class, level)}");
@@ -1039,6 +1039,13 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- {level,2} - Loss: {dignityService.GetDignityLoss(level)} - On death: {dignityService.GetDeathDignityLoss(level)}");
             }
 
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Dignity from a kill");
+            foreach (var (level, monsterLevel) in new (byte, byte)[] { (20, 21), (21, 21), (21, 22) })
+            {
+                resultBuilder.AppendLine($"- Level {level} against a level {monsterLevel} monster - {(dignityService.GivesDignity(level, monsterLevel) ? "Yes" : "No")}");
+            }
+
             return Verify(resultBuilder.ToString(), "md");
         }
 
@@ -1107,6 +1114,41 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public Task LevelRequirementDocumentation()
+        {
+            var levelRequirementService = new LevelRequirementService.LevelRequirementService();
+            var jobExperienceService = new JobExperienceService.JobExperienceService();
+            var mateStatService = new MateStatService.MateStatService();
+            var jobLevel = jobExperienceService.GetMaxLevel(CharacterClassType.Adventurer);
+            var levels = Enumerable.Range(1, 99).Select(level => (byte)level).ToList();
+
+            var resultBuilder = new StringBuilder("# Level Requirement Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"- Class change - Level {levels.First(level => levelRequirementService.CanChangeClass(level, jobLevel))}, job level {levels.First(level => levelRequirementService.CanChangeClass(99, level))}");
+            resultBuilder.AppendLine($"- Free revival on the spot - Up to level {levels.Last(levelRequirementService.RevivesForFree)}");
+            resultBuilder.AppendLine($"- Martial artist creation - A level {levelRequirementService.MartialArtistAccountLevel} character on the account");
+            resultBuilder.AppendLine($"- Compliments - Level {levelRequirementService.ComplimentLevel}");
+            resultBuilder.AppendLine($"- Pet training - Up to +{mateStatService.MaxTrainingLevel}");
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task CaptureRateDocumentation()
+        {
+            var captureRateService = new CaptureRateService.CaptureRateService();
+
+            var resultBuilder = new StringBuilder("# Capture Rate Table");
+            resultBuilder.AppendLine();
+            for (byte level = 1; level <= 99; level++)
+            {
+                resultBuilder.AppendLine($"- Level {level,2} - Capture: {captureRateService.GetCaptureRate(level)}% - Pet from a monster of that level: {captureRateService.GetPetLevel(level)}");
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
         public Task LevelPenaltyDocumentation()
         {
             var levelPenaltyService = new LevelPenaltyService.LevelPenaltyService();
@@ -1119,6 +1161,20 @@ namespace NosCore.Algorithm.Tests
                 var monsterLevel = (byte)(playerLevel - difference);
                 resultBuilder.AppendLine(
                     $"- Player {difference,3} level(s) above the monster - XP: x{levelPenaltyService.GetExperiencePenalty(playerLevel, monsterLevel)} Gold: x{levelPenaltyService.GetGoldPenalty(playerLevel, monsterLevel)}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Job experience of a level 99 player's kill");
+            for (byte monsterLevel = 65; monsterLevel <= 75; monsterLevel++)
+            {
+                resultBuilder.AppendLine($"- Monster level {monsterLevel} - Job XP: x{levelPenaltyService.GetJobExperiencePenalty(99, monsterLevel)}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Fairy experience of a level 50 player's kill");
+            foreach (var monsterLevel in new byte[] { 34, 35, 65, 66 })
+            {
+                resultBuilder.AppendLine($"- Monster level {monsterLevel} - {(levelPenaltyService.GivesFairyExperience(50, monsterLevel) ? "Yes" : "No")}");
             }
 
             return Verify(resultBuilder.ToString(), "md");

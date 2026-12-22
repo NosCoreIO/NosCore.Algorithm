@@ -52,5 +52,8 @@ namespace NosCore.Algorithm.MateStatService
             MonsterAttackClass.Magic => growth.Magic,
             _ => growth.Melee,
         };
+
+        /// <inheritdoc />
+        public byte MaxTrainingLevel => Constants.MaxMateTrainingLevel;
     }
 }
