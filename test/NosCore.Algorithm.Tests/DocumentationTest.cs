@@ -585,6 +585,131 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public Task FairyUpgradeDocumentation()
+        {
+            var service = new FairyUpgradeService.FairyUpgradeService();
+
+            var resultBuilder = new StringBuilder("# Fairy Upgrade Table");
+            resultBuilder.AppendLine();
+            for (byte level = 0; level < service.MaxLevel; level++)
+            {
+                var materials = string.Join(" - ", Enum.GetValues<FairyUpgradeService.FairyUpgradeMaterial>()
+                    .Select(material => $"{material}: {service.GetUpgradeMaterialCost(level, material)}"));
+                resultBuilder.AppendLine(
+                    $"- +{level} to +{level + 1} - Success: {service.GetSuccessRate(level)}% - Failure: {service.GetFailureRate(level)}% - Overcharge: {service.GetOverchargeRate(level)}% - Gold: {service.UpgradeGoldCost} - {materials} - Options: {string.Join(", ", service.GetOptionTypes(level))}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Enchantment");
+            resultBuilder.AppendLine($"- Gold: {service.EnchantmentGoldCost} - Crystals: {service.EnchantmentCrystalCost}");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Ranks");
+            foreach (var rank in Enum.GetValues<FairyUpgradeService.FairyOptionRank>())
+            {
+                resultBuilder.AppendLine($"- {rank} - Weight: {service.GetRankWeight(rank)} - Most: {service.GetMaximumCount(rank)?.ToString() ?? "no limit"}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Values");
+            foreach (var type in Enum.GetValues<FairyUpgradeService.FairyOptionType>())
+            {
+                var ranges = Enum.GetValues<FairyUpgradeService.FairyOptionRank>()
+                    .Select(rank => (rank, range: service.GetValueRange(type, rank)))
+                    .Select(value => $"{value.rank}: {value.range.Minimum} to {value.range.Maximum}");
+                resultBuilder.AppendLine($"- {type} - {string.Join(" - ", ranges)} - Step: {service.GetValueStep(type)}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Perfume");
+            for (byte level = 0; level <= service.MaxLevel; level++)
+            {
+                resultBuilder.AppendLine($"- +{level} - {service.GetPerfumeCost(level)}");
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task RuneCarvingDocumentation()
+        {
+            var service = new RuneCarvingService.RuneCarvingService();
+
+            var resultBuilder = new StringBuilder("# Rune Carving Table");
+            resultBuilder.AppendLine();
+            for (byte level = 0; level < service.MaxLevel; level++)
+            {
+                resultBuilder.AppendLine(
+                    $"- +{level} to +{level + 1} - Success: {service.GetSuccessRate(level)}% - Damage: {service.GetDamageRate(level)}% - Gold: {service.GetGoldCost(level)} - Rune power: {service.GetPowerRate(level)}%");
+            }
+
+            foreach (var gear in Enum.GetValues<RuneCarvingService.RuneGear>())
+            {
+                resultBuilder.AppendLine();
+                resultBuilder.AppendLine($"## {gear}, {service.GetMaxPassives(gear)} passive runes and {service.MaxPowers} powers");
+                for (byte level = 0; level < service.MaxLevel; level++)
+                {
+                    var materials = Enum.GetValues<RuneCarvingService.RuneCarvingMaterial>()
+                        .Select(material => (material, amount: service.GetMaterialCost(gear, level, material)))
+                        .Where(cost => cost.amount > 0)
+                        .Select(cost => $"{cost.material}: {cost.amount}");
+                    resultBuilder.AppendLine($"- +{level} to +{level + 1} - {string.Join(" - ", materials)}");
+                }
+
+                resultBuilder.AppendLine();
+                foreach (var rune in new[] { false, true }.SelectMany(power => service.GetRunes(gear, power)))
+                {
+                    var values = Enumerable.Range(1, service.MaxRuneLevel).Select(runeLevel => service.GetValue(rune, (byte)runeLevel));
+                    resultBuilder.AppendLine($"- {rune} - {(service.IsPower(rune) ? "Chance" : "Value")}: {string.Join(", ", values)}");
+                }
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task ShellUpgradeDocumentation()
+        {
+            var service = new ShellUpgradeService.ShellUpgradeService();
+            var grades = Enum.GetValues<ShellUpgradeService.ShellOptionGrade>();
+
+            var resultBuilder = new StringBuilder("# Shell Upgrade Table");
+            resultBuilder.AppendLine();
+            for (byte level = 0; level < service.GetMaxLevel(ShellUpgradeService.ShellOptionGrade.S); level++)
+            {
+                var materials = string.Join(" - ", Enum.GetValues<ShellUpgradeService.ShellUpgradeMaterial>()
+                    .Select(material => (material, amount: service.GetMaterialCost(level, material)))
+                    .Where(cost => cost.amount > 0)
+                    .Select(cost => $"{cost.material}: {cost.amount}"));
+                var weights = string.Join(" - ", grades.Select(grade => $"{grade}: {service.GetGradeWeight(level, grade)}%"));
+                resultBuilder.AppendLine(
+                    $"- +{level} to +{level + 1} - Success: {service.GetSuccessRate(level)}% - Major failure: {service.GetMajorFailureRate(level)}% - Gold: {service.GetGoldCost(level)} - {materials} - {weights}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Highest level");
+            foreach (var grade in grades)
+            {
+                resultBuilder.AppendLine($"- {grade} - +{service.GetMaxLevel(grade)}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Gain of a weapon option");
+            foreach (var option in Enum.GetValues<WeaponShellOptionType>())
+            {
+                resultBuilder.AppendLine($"- {option} - {service.GetGain(option)}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Gain of an armour option");
+            foreach (var option in Enum.GetValues<ArmorShellOptionType>())
+            {
+                resultBuilder.AppendLine($"- {option} - {service.GetGain(option)}");
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
         public Task SpPerfectionDocumentation()
         {
             var spPerfectionService = new SpPerfectionService.SpPerfectionService();

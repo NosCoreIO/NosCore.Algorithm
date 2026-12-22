@@ -16,6 +16,8 @@ namespace NosCore.Algorithm
         internal const byte MaxSpUpgrade = 20;
         internal const byte MaxEquipmentUpgrade = 13;
         internal const byte MaxTattooLevel = 9;
+        internal const byte MaxFairyUpgradeLevel = 9;
+        internal const byte MaxRuneCarvingLevel = 21;
         internal const short PityGaugeMaximum = 1000;
         internal const byte MaxShellOptionLevel = 12;
         internal const byte MinShellValueLevel = 30;

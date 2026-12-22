@@ -1,0 +1,118 @@
+﻿# Rune Carving Table
+- +0 to +1 - Success: 100% - Damage: 0% - Gold: 3000 - Rune power: 0%
+- +1 to +2 - Success: 90% - Damage: 0% - Gold: 16000 - Rune power: 0%
+- +2 to +3 - Success: 79% - Damage: 4% - Gold: 99000 - Rune power: 95%
+- +3 to +4 - Success: 65% - Damage: 5% - Gold: 55000 - Rune power: 0%
+- +4 to +5 - Success: 45% - Damage: 6% - Gold: 110000 - Rune power: 0%
+- +5 to +6 - Success: 25% - Damage: 7% - Gold: 280000 - Rune power: 95%
+- +6 to +7 - Success: 20% - Damage: 8% - Gold: 220000 - Rune power: 0%
+- +7 to +8 - Success: 15% - Damage: 9% - Gold: 310000 - Rune power: 0%
+- +8 to +9 - Success: 7% - Damage: 10% - Gold: 500000 - Rune power: 95%
+- +9 to +10 - Success: 7% - Damage: 12% - Gold: 450000 - Rune power: 0%
+- +10 to +11 - Success: 5% - Damage: 14% - Gold: 560000 - Rune power: 0%
+- +11 to +12 - Success: 4% - Damage: 15% - Gold: 790000 - Rune power: 95%
+- +12 to +13 - Success: 4% - Damage: 20% - Gold: 700000 - Rune power: 0%
+- +13 to +14 - Success: 3% - Damage: 20% - Gold: 880000 - Rune power: 0%
+- +14 to +15 - Success: 1% - Damage: 25% - Gold: 1100000 - Rune power: 95%
+- +15 to +16 - Success: 2.5% - Damage: 21% - Gold: 1320000 - Rune power: 0%
+- +16 to +17 - Success: 2% - Damage: 22% - Gold: 1584000 - Rune power: 0%
+- +17 to +18 - Success: 0.7% - Damage: 25% - Gold: 1916000 - Rune power: 95%
+- +18 to +19 - Success: 1.6% - Damage: 23% - Gold: 1742000 - Rune power: 0%
+- +19 to +20 - Success: 1.2% - Damage: 24% - Gold: 1916000 - Rune power: 0%
+- +20 to +21 - Success: 0.4% - Damage: 25% - Gold: 2108000 - Rune power: 95%
+
+## Weapon, 5 passive runes and 2 powers
+- +0 to +1 - LoaRunicPowder: 15 - MoritiusObsidian: 15
+- +1 to +2 - LoaRunicPowder: 15 - MoritiusObsidian: 15
+- +2 to +3 - LoaRunicPowder: 15 - MoritiusObsidian: 15 - BlackTitaniumBar: 20 - MagicDivineCrystal: 1
+- +3 to +4 - LoaRunicPowder: 15 - MoritiusObsidian: 15
+- +4 to +5 - LoaRunicPowder: 15 - MoritiusObsidian: 15
+- +5 to +6 - LoaRunicPowder: 30 - MoritiusObsidian: 30 - BlackTitaniumBar: 19 - MagicDivineCrystal: 1
+- +6 to +7 - LoaRunicPowder: 30 - MoritiusObsidian: 30
+- +7 to +8 - LoaRunicPowder: 30 - MoritiusObsidian: 30
+- +8 to +9 - LoaRunicPowder: 30 - MoritiusObsidian: 30 - BlackTitaniumBar: 18 - MagicDivineCrystal: 1 - BeastKingHornFragment: 1
+- +9 to +10 - LoaRunicPowder: 30 - MoritiusObsidian: 30
+- +10 to +11 - LoaRunicPowder: 30 - MoritiusObsidian: 30
+- +11 to +12 - LoaRunicPowder: 30 - MoritiusObsidian: 30 - BlackTitaniumBar: 17 - BeastKingHornFragment: 1 - BelialRunestone: 1
+- +12 to +13 - LoaRunicPowder: 30 - MoritiusObsidian: 30
+- +13 to +14 - LoaRunicPowder: 30 - MoritiusObsidian: 30
+- +14 to +15 - LoaRunicPowder: 30 - MoritiusObsidian: 30 - BlackTitaniumBar: 16 - BeastKingHornFragment: 1 - BelialRunestone: 2
+- +15 to +16 - LoaRunicPowder: 30 - MoritiusObsidian: 30 - PaimonShadowSliver: 20
+- +16 to +17 - LoaRunicPowder: 30 - MoritiusObsidian: 30 - PaimonShadowSliver: 21
+- +17 to +18 - LoaRunicPowder: 30 - MoritiusObsidian: 30 - BlackTitaniumBar: 15 - PaimonShadowSliver: 33 - PaimonSoulSliver: 3 - CorruptedCelestialSpireFragment: 1
+- +18 to +19 - LoaRunicPowder: 30 - MoritiusObsidian: 30 - PaimonShadowSliver: 25
+- +19 to +20 - LoaRunicPowder: 30 - MoritiusObsidian: 30 - PaimonShadowSliver: 26
+- +20 to +21 - LoaRunicPowder: 30 - MoritiusObsidian: 30 - BlackTitaniumBar: 15 - PaimonShadowSliver: 40 - PaimonSoulSliver: 6 - CorruptedCelestialSpireFragment: 1
+
+- WeaponAttackIncreased - Value: 20, 40, 80, 150, 200, 250
+- WeaponHitRateIncreased - Value: 20, 40, 70, 110, 150, 190
+- WeaponConcentrationIncreased - Value: 1, 3, 5, 7, 15, 22
+- WeaponMonsterDamageIncreased - Value: 3, 6, 9, 12, 16, 20
+- WeaponSpecialistElementIncreased - Value: 1, 2, 3, 4, 5, 6
+- WeaponFairyElementIncreased - Value: 3, 6, 9, 12, 16, 20
+- WeaponDragonDamageIncreased - Value: 3, 6, 9, 12, 16, 20
+- WeaponCriticalChanceIncreased - Value: 1, 2, 4, 6, 8, 10
+- WeaponSpecialistAttackIncreased - Value: 1, 2, 3, 4, 5, 6
+- WeaponHitRateIncreasedPercent - Value: 1, 2, 4, 7, 10, 13
+- WeaponConcentrationIncreasedPercent - Value: 1, 2, 4, 7, 10, 13
+- WeaponAttackIncreasedPercent - Value: 1, 2, 4, 7, 10, 13
+- WeaponNosMateAttackIncreased - Value: 3, 6, 9, 12, 18, 25
+- WeaponCelestialLairDamageIncreased - Value: 3, 6, 9, 12, 16, 20
+- WeaponCriticalDamageIncreased - Value: 3, 6, 9, 12, 18, 25
+- WeaponApocalypsePower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponReflectionPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponWolfPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponKnockBackPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponExplosionPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponAgilityPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponLightningPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponCursePower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponBearPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponFrostPower - Chance: 1, 2, 3, 4, 5, 6
+
+## Armor, 3 passive runes and 2 powers
+- +0 to +1 - DragonGem: 15 - RunicDragonPowder: 30
+- +1 to +2 - DragonGem: 15 - RunicDragonPowder: 30
+- +2 to +3 - DragonGem: 15 - RunicDragonPowder: 30 - Dratanium: 10 - IceDragonEnergy: 1 - FireDragonEnergy: 1 - MoonlightDragonEnergy: 1 - SkyDragonEnergy: 1
+- +3 to +4 - DragonGem: 15 - RunicDragonPowder: 30
+- +4 to +5 - DragonGem: 15 - RunicDragonPowder: 30
+- +5 to +6 - DragonGem: 15 - RunicDragonPowder: 30 - Dratanium: 13 - IceDragonEnergy: 1 - MoonlightDragonEnergy: 1
+- +6 to +7 - DragonGem: 15 - RunicDragonPowder: 30
+- +7 to +8 - DragonGem: 15 - RunicDragonPowder: 30
+- +8 to +9 - DragonGem: 15 - RunicDragonPowder: 30 - Dratanium: 16 - FireDragonEnergy: 1 - AncientDragonRunestone: 1
+- +9 to +10 - DragonGem: 15 - RunicDragonPowder: 30
+- +10 to +11 - DragonGem: 15 - RunicDragonPowder: 30
+- +11 to +12 - DragonGem: 15 - RunicDragonPowder: 30 - Dratanium: 19 - SkyDragonEnergy: 1 - AncientDragonRunestone: 1
+- +12 to +13 - DragonGem: 15 - RunicDragonPowder: 30
+- +13 to +14 - DragonGem: 15 - RunicDragonPowder: 30
+- +14 to +15 - DragonGem: 15 - RunicDragonPowder: 30 - Dratanium: 22 - AncientDragonRunestone: 1 - CorruptedCelestialSpireFragment: 1
+- +15 to +16 - DragonGem: 15 - RunicDragonPowder: 30
+- +16 to +17 - DragonGem: 15 - RunicDragonPowder: 30
+- +17 to +18 - DragonGem: 15 - RunicDragonPowder: 30 - Dratanium: 25 - AncientDragonRunestone: 1 - CorruptedCelestialSpireFragment: 1
+- +18 to +19 - DragonGem: 15 - RunicDragonPowder: 30
+- +19 to +20 - DragonGem: 15 - RunicDragonPowder: 30
+- +20 to +21 - DragonGem: 15 - RunicDragonPowder: 30 - Dratanium: 28 - AncientDragonRunestone: 1 - CorruptedCelestialSpireFragment: 1
+
+- ArmorSpecialistHpMpIncreased - Value: 1, 2, 3, 4, 5, 6
+- ArmorSpecialistDefenceIncreased - Value: 1, 2, 3, 4, 5, 6
+- ArmorResistancesIncreased - Value: 3, 5, 7, 10, 15, 20
+- ArmorDefenceIncreased - Value: 40, 80, 120, 150, 220, 300
+- ArmorDefenceIncreasedPercent - Value: 4, 8, 12, 16, 20, 25
+- ArmorHpIncreasedPercent - Value: 1, 2, 4, 7, 10, 13
+- ArmorMpIncreasedPercent - Value: 1, 2, 4, 7, 10, 13
+- ArmorDodgeIncreased - Value: 10, 20, 40, 70, 100, 150
+- ArmorDodgeIncreasedPercent - Value: 1, 2, 4, 6, 8, 12
+- ArmorElementalDamageTakenReduced - Value: 1, 2, 4, 6, 8, 12
+- ArmorCriticalDamageTakenReduced - Value: 4, 7, 10, 15, 20, 25
+- ArmorCriticalChanceTakenReduced - Value: 1, 3, 5, 7, 10, 15
+- ArmorDebuffResistance - Value: 1, 2, 4, 6, 8, 12
+- ArmorCleansingArmourPower - Chance: 1, 1, 2, 2, 3, 4
+- ArmorRegenerationPower - Chance: 1, 1, 2, 2, 3, 4
+- ArmorFlamePower - Chance: 1, 1, 2, 2, 3, 4
+- ArmorPurityPower - Chance: 1, 1, 2, 2, 3, 4
+- ArmorResistancePower - Chance: 1, 1, 2, 2, 3, 4
+- ArmorBloodPower - Chance: 1, 1, 2, 2, 3, 4
+- ArmorConversionPower - Chance: 1, 1, 2, 2, 3, 4
+- ArmorUnyieldingPower - Chance: 1, 1, 2, 2, 3, 4
+- ArmorInstinctPower - Chance: 1, 1, 2, 2, 3, 4
+- ArmorHealingPower - Chance: 1, 1, 2, 2, 3, 4
