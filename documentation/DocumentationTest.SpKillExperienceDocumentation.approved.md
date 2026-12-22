@@ -97,4 +97,4 @@
 - Level 96 - Job XP x 1 - Wearer's job XP /2
 - Level 97 - Job XP x 1 - Wearer's job XP /2
 - Level 98 - Job XP x 1 - Wearer's job XP /2
-- Level 99 - Job XP x 1 - Wearer's job XP /2
+- Level 99 - Job XP x 1 - Wearer's job XP /1

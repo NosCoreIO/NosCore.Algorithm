@@ -55,6 +55,6 @@ namespace NosCore.Algorithm.SpExperienceService
         public int GetKillMultiplier(byte level) => level < 10 ? 10 : level < 19 ? 5 : 1;
 
         /// <inheritdoc />
-        public int GetJobExperienceDivisor(byte level) => level > 19 ? 2 : 1;
+        public int GetJobExperienceDivisor(byte level) => level is > 19 and < Constants.MaxLevel ? 2 : 1;
     }
 }

@@ -27,7 +27,7 @@ namespace NosCore.Algorithm.SpExperienceService
         int GetKillMultiplier(byte level);
 
         /// <summary>
-        /// Gets what the wearer's job experience from a kill is divided by while the card is worn
+        /// Gets what the wearer's job experience from a kill is divided by while the card is worn; a card at the last level, which earns nothing more, leaves it whole
         /// </summary>
         /// <param name="level">The specialist card level</param>
         /// <returns>The divisor</returns>
