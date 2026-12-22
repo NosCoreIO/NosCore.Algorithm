@@ -500,7 +500,6 @@ fabric.properties
 /build/net*.*
 /documentation/*.received.md
 /documentation/*.received.txt
-/documentation/*.approved.txt
 build_output.txt
 # Vim swap files
 *.swp

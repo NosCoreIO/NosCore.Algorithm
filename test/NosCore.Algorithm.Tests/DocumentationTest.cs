@@ -7,18 +7,18 @@
 using System;
 using System.Linq;
 using System.Text;
-using ApprovalTests;
-using ApprovalTests.Writers;
+using System.Threading.Tasks;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using NosCore.Shared.Enumerations;
+using VerifyMSTest;
 
 namespace NosCore.Algorithm.Tests
 {
     [TestClass]
-    public class DocumentationTest
+    public class DocumentationTest : VerifyBase
     {
         [TestMethod]
-        public void ExperienceDocumentation()
+        public Task ExperienceDocumentation()
         {
             var experienceService = new ExperienceService.ExperienceService();
 
@@ -31,11 +31,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Level {level,2} - XP: {experienceService.GetExperience(level)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void HeroExperienceDocumentation()
+        public Task HeroExperienceDocumentation()
         {
             var heroExperienceService = new HeroExperienceService.HeroExperienceService();
 
@@ -48,11 +48,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Level {level,2} - XP: {heroExperienceService.GetHeroExperience(level)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void SpExperienceDocumentation()
+        public Task SpExperienceDocumentation()
         {
             var experienceService = new SpExperienceService.SpExperienceService();
 
@@ -69,11 +69,11 @@ namespace NosCore.Algorithm.Tests
                         $"- Level {level,2} - XP: {experienceService.GetSpExperience(level, i == 1)}");
                 }
             }
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void FairyExperienceDocumentation()
+        public Task FairyExperienceDocumentation()
         {
             var experienceService = new FairyExperienceService.FairyExperienceService();
 
@@ -86,12 +86,12 @@ namespace NosCore.Algorithm.Tests
                     $"- {level,2}% -> {level + 1,2}% - XP: {experienceService.GetFairyExperience(level)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
 
         [TestMethod]
-        public void HpDocumentation()
+        public Task HpDocumentation()
         {
             var experienceService = new HpService.HpService();
 
@@ -108,11 +108,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void MpDocumentation()
+        public Task MpDocumentation()
         {
             var experienceService = new MpService.MpService();
 
@@ -129,11 +129,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void DamageDocumentation()
+        public Task DamageDocumentation()
         {
             var damageService = new DamageService.DamageService();
 
@@ -149,11 +149,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void SpKillExperienceDocumentation()
+        public Task SpKillExperienceDocumentation()
         {
             var experienceService = new SpExperienceService.SpExperienceService();
 
@@ -164,11 +164,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Level {level,2} - Job XP x{experienceService.GetKillMultiplier(level),2} - Wearer's job XP /{experienceService.GetJobExperienceDivisor(level)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void MonsterKillReputationDocumentation()
+        public Task MonsterKillReputationDocumentation()
         {
             var reputationService = new ReputationService.ReputationService();
 
@@ -179,11 +179,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Monster level {level,2} - Reputation: {reputationService.GetMonsterKillReputation(level),2}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void ReputationDocumentation()
+        public Task ReputationDocumentation()
         {
             var reputationService = new ReputationService.ReputationService();
 
@@ -202,11 +202,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void DignityDocumentation()
+        public Task DignityDocumentation()
         {
             var dignityService = new DignityService.DignityService();
 
@@ -222,11 +222,11 @@ namespace NosCore.Algorithm.Tests
                 Assert.AreEqual(dignity, actualFromMin);
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void SecondaryDamageDocumentation()
+        public Task SecondaryDamageDocumentation()
         {
             var secondaryDamageService = new SecondaryDamageService.SecondaryDamageService();
 
@@ -242,11 +242,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void MonsterGoldDocumentation()
+        public Task MonsterGoldDocumentation()
         {
             var monsterGoldService = new MonsterGoldService.MonsterGoldService();
 
@@ -258,11 +258,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Monster level {level}: {min} - {max} gold");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void RecoveryRateDocumentation()
+        public Task RecoveryRateDocumentation()
         {
             var recoveryRateService = new RecoveryRateService.RecoveryRateService();
 
@@ -280,11 +280,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void SpeedDocumentation()
+        public Task SpeedDocumentation()
         {
             var speedService = new SpeedService.SpeedService();
 
@@ -295,11 +295,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- {@class} : {speedService.GetSpeed(@class)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void HitRateDocumentation()
+        public Task HitRateDocumentation()
         {
             var hitRateService = new HitRateService.HitRateService();
 
@@ -315,11 +315,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void SecondaryHitRateDocumentation()
+        public Task SecondaryHitRateDocumentation()
         {
             var secondaryHitRateService = new SecondaryHitRateService.SecondaryHitRateService();
 
@@ -335,11 +335,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void JobExperienceDocumentation()
+        public Task JobExperienceDocumentation()
         {
             var jobExperienceService = new JobExperienceService.JobExperienceService();
 
@@ -355,11 +355,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void SkillPointDocumentation()
+        public Task SkillPointDocumentation()
         {
             var skillPointService = new SkillPointService.SkillPointService();
 
@@ -375,11 +375,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void HitDodgeDocumentation()
+        public Task HitDodgeDocumentation()
         {
             var hitDodgeService = new HitDodgeService.HitDodgeService();
 
@@ -395,11 +395,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void DistanceDodgeDocumentation()
+        public Task DistanceDodgeDocumentation()
         {
             var distanceDodgeService = new DistanceDodgeService.DistanceDodgeService();
 
@@ -415,11 +415,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void DistanceDefenceDocumentation()
+        public Task DistanceDefenceDocumentation()
         {
             var distanceDefenceService = new DistanceDefenceService.DistanceDefenceService();
 
@@ -435,11 +435,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void MagicDefenceDocumentation()
+        public Task MagicDefenceDocumentation()
         {
             var magicDefenceService = new MagicDefenceService.MagicDefenceService();
 
@@ -455,11 +455,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void CloseDefenceDocumentation()
+        public Task CloseDefenceDocumentation()
         {
             var closeDefenceService = new CloseDefenceService.CloseDefenceService();
 
@@ -475,11 +475,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void SumDocumentation()
+        public Task SumDocumentation()
         {
             var sumService = new SumService.SumService();
 
@@ -491,11 +491,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Sum {i + 1} - Rate: {sumService.GetSuccessRate(i)}% - Cost: {sumService.GetPrice(i)} - Sand: {sumService.GetSandCost(i)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void GambleDocumentation()
+        public Task GambleDocumentation()
         {
             GambleService.IGambleService service = new GambleService.GambleService();
 
@@ -508,11 +508,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Rarity {rarity}: below {service.GetThreshold(rarity)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void DropRarityDocumentation()
+        public Task DropRarityDocumentation()
         {
             DropRarityService.IDropRarityService service = new DropRarityService.DropRarityService();
 
@@ -531,11 +531,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Rarity {rarity}: {share}%");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void SpUpgradeDocumentation()
+        public Task SpUpgradeDocumentation()
         {
             var spUpgradeService = new SpUpgradeService.SpUpgradeService();
 
@@ -547,11 +547,11 @@ namespace NosCore.Algorithm.Tests
                     $"- +{upgrade} to +{upgrade + 1} - Success: {spUpgradeService.GetSuccessRate(upgrade)}% - Event card success: {spUpgradeService.GetEventSuccessRate(upgrade)}% - Soul destroyed: {spUpgradeService.GetDestructionRate(upgrade)}% - Gold: {spUpgradeService.GetGoldCost(upgrade)} - Feathers: {spUpgradeService.GetFeatherCost(upgrade)} - Full moons: {spUpgradeService.GetFullMoonCost(upgrade)} - Souls: {spUpgradeService.GetSoulCost(upgrade)} - Dragon Gems: {spUpgradeService.GetDragonGemCost(upgrade)} - Dimensiolith Shards (other dimensions): {spUpgradeService.GetShardCost(upgrade)} - Job level: {spUpgradeService.GetMinimumJobLevel(upgrade)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void EquipmentUpgradeDocumentation()
+        public Task EquipmentUpgradeDocumentation()
         {
             var equipmentUpgradeService = new EquipmentUpgradeService.EquipmentUpgradeService();
 
@@ -563,11 +563,11 @@ namespace NosCore.Algorithm.Tests
                     $"- +{upgrade} to +{upgrade + 1} - Success: {equipmentUpgradeService.GetSuccessRate(upgrade)}% - Fixed: {equipmentUpgradeService.GetFixedRate(upgrade)}% - Failure: {equipmentUpgradeService.GetFailureRate(upgrade)}% - Gold: {equipmentUpgradeService.GetGoldCost(upgrade)} - Cella Powder: {equipmentUpgradeService.GetCellaCost(upgrade)} - {equipmentUpgradeService.GetGemType(upgrade)}: {equipmentUpgradeService.GetGemCost(upgrade)} - Dimensiolith Shards: {equipmentUpgradeService.GetShardCost(upgrade)} - Pity gauge per miss: {equipmentUpgradeService.GetPityGaugeGain(upgrade)}/{equipmentUpgradeService.PityGaugeMaximum}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void TattooUpgradeDocumentation()
+        public Task TattooUpgradeDocumentation()
         {
             var tattooUpgradeService = new TattooUpgradeService.TattooUpgradeService();
 
@@ -581,11 +581,11 @@ namespace NosCore.Algorithm.Tests
                     $"- +{level} to +{level + 1} - Success: {tattooUpgradeService.GetSuccessRate(level)}% - Major failure: {tattooUpgradeService.GetMajorFailureRate(level)}% - Failure: {tattooUpgradeService.GetFailureRate(level)}% - Gold: {tattooUpgradeService.GetGoldCost(level)} - {materials}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void SpPerfectionDocumentation()
+        public Task SpPerfectionDocumentation()
         {
             var spPerfectionService = new SpPerfectionService.SpPerfectionService();
 
@@ -605,11 +605,11 @@ namespace NosCore.Algorithm.Tests
                     $"- {points} points - Attack: {spPerfectionService.GetAttackBonus(points)} - Defence: {spPerfectionService.GetDefenceBonus(points)} - HP/MP: {spPerfectionService.GetHpMpBonus(points)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void CellonDocumentation()
+        public Task CellonDocumentation()
         {
             var cellonService = new CellonService.CellonService();
 
@@ -624,7 +624,7 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
@@ -637,7 +637,7 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
-        public void PartnerSkillRankDocumentation()
+        public Task PartnerSkillRankDocumentation()
         {
             var partnerSkillRankService = new PartnerSkillRankService.PartnerSkillRankService();
 
@@ -648,11 +648,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Rank {rank} - Weight: {partnerSkillRankService.GetWeight(rank)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void PartnerSkillMultiplierDocumentation()
+        public Task PartnerSkillMultiplierDocumentation()
         {
             var partnerSkillMultiplierService = new PartnerSkillMultiplierService.PartnerSkillMultiplierService();
             var partnerSkillRankService = new PartnerSkillRankService.PartnerSkillRankService();
@@ -664,11 +664,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Rank {rank} - Multiplier: {partnerSkillMultiplierService.GetMultiplier(rank):0.##}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void PartnerAgilityDocumentation()
+        public Task PartnerAgilityDocumentation()
         {
             var partnerAgilityService = new PartnerAgilityService.PartnerAgilityService();
 
@@ -683,11 +683,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Player level {playerLevel,2} - {string.Join(", ", gains)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void ShellDocumentation()
+        public Task ShellDocumentation()
         {
             var shellService = new ShellService.ShellService();
 
@@ -739,7 +739,7 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Level {level,2}: {string.Join(" ", Enumerable.Range(0, 9).Select(r => shellService.GetPerfumeCost(level, (byte)r, true)))}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
@@ -765,7 +765,7 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
-        public void MateExperienceDocumentation()
+        public Task MateExperienceDocumentation()
         {
             var mateExperienceService = new MateExperienceService.MateExperienceService();
 
@@ -778,11 +778,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Level {level,2} - Pet: {mateExperienceService.GetPetExperience(level)} - Partner: {mateExperienceService.GetPartnerExperience(level)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void FamilyExperienceDocumentation()
+        public Task FamilyExperienceDocumentation()
         {
             var familyExperienceService = new FamilyExperienceService.FamilyExperienceService();
 
@@ -795,11 +795,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Level {level,2} - XP: {familyExperienceService.GetFamilyExperience(level)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void FamilyUpgradeDocumentation()
+        public Task FamilyUpgradeDocumentation()
         {
             var familyUpgradeService = new FamilyUpgradeService.FamilyUpgradeService();
 
@@ -812,11 +812,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Level {level} - Warehouse slots: {familyUpgradeService.GetWarehouseSize(level),2} Member limit: {familyUpgradeService.GetMemberLimit(level)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void BankDocumentation()
+        public Task BankDocumentation()
         {
             var bankService = new BankService.BankService();
 
@@ -827,11 +827,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- {(byte)reputation,2} {reputation,-16} - Rank: {bankService.GetRank(reputation),-8} Withdrawal fee: {bankService.GetWithdrawalFee(reputation)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void BazaarDocumentation()
+        public Task BazaarDocumentation()
         {
             var bazaarFeeService = new BazaarFeeService.BazaarFeeService();
 
@@ -845,11 +845,11 @@ namespace NosCore.Algorithm.Tests
                     $"- {price,10} - Listing fee: {bazaarFeeService.GetListingFee(price, false),7} With medal: {bazaarFeeService.GetListingFee(price, true),5} - Sale tax: {bazaarFeeService.GetSaleTax(price, false),9} With medal: {bazaarFeeService.GetSaleTax(price, true)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void PvpDeathReputationDocumentation()
+        public Task PvpDeathReputationDocumentation()
         {
             var reputationService = new ReputationService.ReputationService();
 
@@ -861,11 +861,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Level {level,2} - Under 50000: {reputationService.GetPvpDeathLoss(49999, level)} From 50000: {reputationService.GetPvpDeathLoss(50000, level),4}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void InstantCombatRewardDocumentation()
+        public Task InstantCombatRewardDocumentation()
         {
             var rewardService = new InstantCombatRewardService.InstantCombatRewardService();
 
@@ -876,11 +876,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Level {level,2} - Reputation: {rewardService.GetReputation(level),5} Gold: {rewardService.GetGold(level),6} SP points: {rewardService.GetSpAdditionPoints(level),5}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void IceBreakerRewardDocumentation()
+        public Task IceBreakerRewardDocumentation()
         {
             var rewardService = new IceBreakerRewardService.IceBreakerRewardService();
 
@@ -896,11 +896,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Level {level,2} - Reputation: {rewardService.GetReputation(level),4}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void DignityLossDocumentation()
+        public Task DignityLossDocumentation()
         {
             var dignityService = new DignityService.DignityService();
 
@@ -911,11 +911,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- {level,2} - Loss: {dignityService.GetDignityLoss(level)} - On death: {dignityService.GetDeathDignityLoss(level)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void DignityShopPriceDocumentation()
+        public Task DignityShopPriceDocumentation()
         {
             var dignityService = new DignityService.DignityService();
 
@@ -926,11 +926,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- {dignity,-11} - Price: x{dignityService.GetShopPriceMultiplier(dignity)} - In Glacernon: x{dignityService.GetShopPriceMultiplier(dignity, true)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void LowLevelBoostDocumentation()
+        public Task LowLevelBoostDocumentation()
         {
             var lowLevelBoostService = new LowLevelBoostService.LowLevelBoostService();
 
@@ -942,11 +942,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Level {level,2} - XP: x{lowLevelBoostService.GetExperienceBoost(level)} Job XP: x{lowLevelBoostService.GetJobExperienceBoost(level)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void ExperienceShareDocumentation()
+        public Task ExperienceShareDocumentation()
         {
             var experienceShareService = new ExperienceShareService.ExperienceShareService();
 
@@ -960,11 +960,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Level {group[0]} with {string.Join(", ", group.Skip(1).Select(level => $"level {level}").DefaultIfEmpty("nobody"))} - Share: {experienceShareService.GetExperienceShare(group[0], levelSum):P2}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void MonsterLevelDamageDocumentation()
+        public Task MonsterLevelDamageDocumentation()
         {
             var monsterLevelDamageService = new MonsterLevelDamageService.MonsterLevelDamageService();
 
@@ -975,11 +975,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Monster level {level}: +{monsterLevelDamageService.GetExtraDamage(level)} damage");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void LevelPenaltyDocumentation()
+        public Task LevelPenaltyDocumentation()
         {
             var levelPenaltyService = new LevelPenaltyService.LevelPenaltyService();
 
@@ -993,11 +993,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Player {difference,3} level(s) above the monster - XP: x{levelPenaltyService.GetExperiencePenalty(playerLevel, monsterLevel)} Gold: x{levelPenaltyService.GetGoldPenalty(playerLevel, monsterLevel)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void TimeSpacePenaltyDocumentation()
+        public Task TimeSpacePenaltyDocumentation()
         {
             var timeSpacePenaltyService = new TimeSpacePenaltyService.TimeSpacePenaltyService();
 
@@ -1013,11 +1013,11 @@ namespace NosCore.Algorithm.Tests
                     $"- {difference,3} level(s) above the minimum - Penalty: {timeSpacePenaltyService.GetPointPenalty(level, levelMinimum)}%");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void TimeSpaceExperienceDocumentation()
+        public Task TimeSpaceExperienceDocumentation()
         {
             var timeSpaceExperienceService = new TimeSpaceExperienceService.TimeSpaceExperienceService();
 
@@ -1039,11 +1039,11 @@ namespace NosCore.Algorithm.Tests
                     $"- {monstersKilled,3} monster(s) killed - Job XP: {timeSpaceExperienceService.GetJobExperience(monstersKilled),3}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void TimeSpaceScoreDocumentation()
+        public Task TimeSpaceScoreDocumentation()
         {
             var timeSpaceScoreService = new TimeSpaceScoreService.TimeSpaceScoreService();
 
@@ -1060,11 +1060,11 @@ namespace NosCore.Algorithm.Tests
                     $"- {difference,2} level(s) above the killer - Points for a chain of 0 to 5: {string.Join(", ", points)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void TimeSpaceClearPointsDocumentation()
+        public Task TimeSpaceClearPointsDocumentation()
         {
             var timeSpaceScoreService = new TimeSpaceScoreService.TimeSpaceScoreService();
             var timeSpacePenaltyService = new TimeSpacePenaltyService.TimeSpacePenaltyService();
@@ -1100,11 +1100,11 @@ namespace NosCore.Algorithm.Tests
                     $"- Penalty {penalty,3}% - Points: {timeSpacePenaltyService.GetPointsAfterPenalty(1655, penalty),4}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void RarityPointDocumentation()
+        public Task RarityPointDocumentation()
         {
             var rarityPointService = new RarityPointService.RarityPointService();
 
@@ -1119,11 +1119,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void SpecialistPointDocumentation()
+        public Task SpecialistPointDocumentation()
         {
             var specialistPointService = new SpecialistPointService.SpecialistPointService();
 
@@ -1181,10 +1181,10 @@ namespace NosCore.Algorithm.Tests
                 Assert.IsTrue(specialistPointService.GetHpMpLevel(points) >= specialistPointService.GetHpMpLevel((short)(points - 1)));
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
         [TestMethod]
-        public void MateHpMpDocumentation()
+        public Task MateHpMpDocumentation()
         {
             var hpService = new MateHpService.MateHpService();
             var mpService = new MateMpService.MateMpService();
@@ -1215,11 +1215,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void MonsterStatDocumentation()
+        public Task MonsterStatDocumentation()
         {
             var service = new MonsterStatService.MonsterStatService(new MateHpService.MateHpService(), new MateMpService.MateMpService());
 
@@ -1255,11 +1255,11 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void MateStatDocumentation()
+        public Task MateStatDocumentation()
         {
             var service = new MateStatService.MateStatService();
             var melee = MonsterStatService.MonsterAttackClass.Melee;
@@ -1311,10 +1311,10 @@ namespace NosCore.Algorithm.Tests
                 }
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
         [TestMethod]
-        public void UpgradeBonusDocumentation()
+        public Task UpgradeBonusDocumentation()
         {
             var service = new UpgradeBonusService.UpgradeBonusService();
             Assert.AreEqual(2.0, service.GetUpgradeBonus(10));
@@ -1329,11 +1329,11 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Ahead by {lead}: {service.GetUpgradeBonus(lead)}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
 
         [TestMethod]
-        public void DodgeChanceDocumentation()
+        public Task DodgeChanceDocumentation()
         {
             var service = new DodgeChanceService.DodgeChanceService();
 
@@ -1346,7 +1346,7 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Dodge {dodge}: {service.GetDodgeChance(dodge, 100):0.##}");
             }
 
-            Approvals.Verify(WriterFactory.CreateTextWriter(resultBuilder.ToString(), "md"));
+            return Verify(resultBuilder.ToString(), "md");
         }
     }
 }
