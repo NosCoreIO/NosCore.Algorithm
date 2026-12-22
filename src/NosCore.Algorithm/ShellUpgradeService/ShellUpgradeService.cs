@@ -77,10 +77,11 @@ namespace NosCore.Algorithm.ShellUpgradeService
             WeaponShellOptionType.IncreasedFireElement or WeaponShellOptionType.IncreasedWaterElement
                 or WeaponShellOptionType.IncreasedLightElement or WeaponShellOptionType.IncreasedShadowElement => 80,
             WeaponShellOptionType.IncreasedAllElements => 100,
-            WeaponShellOptionType.ReducedMpConsumption or WeaponShellOptionType.IncreasedGold => 2,
+            WeaponShellOptionType.ReducedMpConsumption or WeaponShellOptionType.IncreasedGold
+                or WeaponShellOptionType.IncreasedSlDefence => 2,
             WeaponShellOptionType.HpRecoveryPerKill or WeaponShellOptionType.MpRecoveryPerKill => 100,
-            WeaponShellOptionType.IncreasedSlDamage or WeaponShellOptionType.IncreasedSlDefence
-                or WeaponShellOptionType.IncreasedSlElement or WeaponShellOptionType.IncreasedSlEnergy
+            WeaponShellOptionType.IncreasedSlDamage or WeaponShellOptionType.IncreasedSlElement
+                or WeaponShellOptionType.IncreasedSlEnergy
                 or WeaponShellOptionType.IncreasedSlAll => 1,
             WeaponShellOptionType.PvpIncreasedDamage or WeaponShellOptionType.PvpDamageAtFifteenPercent => 5,
             WeaponShellOptionType.PvpAlwaysHit or WeaponShellOptionType.PvpIgnoreFireResistance or WeaponShellOptionType.PvpIgnoreWaterResistance
@@ -98,6 +99,10 @@ namespace NosCore.Algorithm.ShellUpgradeService
             ArmorShellOptionType.RecoverDamageTakenAsHp or ArmorShellOptionType.ReducedDignityLoss
                 or ArmorShellOptionType.ReducedProductionPointConsumption or ArmorShellOptionType.IncreasedMinigameRewards
                 or ArmorShellOptionType.IncreasedItemRecovery => 20,
+            // The 8 sits oddly beside the 80 of the other three, but it is what the client shows the player.
+            ArmorShellOptionType.IncreasedHpRecoveryWhileResting or ArmorShellOptionType.IncreasedNaturalHpRecovery
+                or ArmorShellOptionType.IncreasedMpRecoveryWhileResting => 80,
+            ArmorShellOptionType.IncreasedNaturalMpRecovery => 8,
             ArmorShellOptionType.PvpIncreasedOverallDefence => 10,
             ArmorShellOptionType.PvpDodgeMelee or ArmorShellOptionType.PvpDodgeRanged or ArmorShellOptionType.PvpDodgeMagic
                 or ArmorShellOptionType.PvpDodgeAll => 1,
