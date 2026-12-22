@@ -58,6 +58,9 @@ namespace NosCore.Algorithm.HeroExperienceService
         /// <inheritdoc />
         public byte MaxLevel => Constants.MaxHeroLevel;
 
+        /// <inheritdoc />
+        public byte MinCharacterLevel => Constants.MinHeroCharacterLevel;
+
         /// <summary>
         /// Gets the total experience required for a hero to reach a specific level
         /// </summary>

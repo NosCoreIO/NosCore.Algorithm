@@ -22,5 +22,10 @@ namespace NosCore.Algorithm.HeroExperienceService
         /// Gets the highest hero level; levels above it have no entry in the table
         /// </summary>
         byte MaxLevel { get; }
+
+        /// <summary>
+        /// Gets the character level from which a character can have hero levels
+        /// </summary>
+        byte MinCharacterLevel { get; }
     }
 }
