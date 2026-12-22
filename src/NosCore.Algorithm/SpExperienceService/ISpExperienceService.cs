@@ -32,5 +32,10 @@ namespace NosCore.Algorithm.SpExperienceService
         /// <param name="level">The specialist card level</param>
         /// <returns>The divisor</returns>
         int GetJobExperienceDivisor(byte level);
+
+        /// <summary>
+        /// Gets the highest specialist card level; levels above it have no entry in the table
+        /// </summary>
+        byte MaxLevel { get; }
     }
 }

@@ -11,7 +11,7 @@ namespace NosCore.Algorithm.SpExperienceService
     /// </summary>
     public class SpExperienceService : ISpExperienceService
     {
-        private readonly long[,] _spXpData = new long[2, Constants.MaxLevel];
+        private readonly long[,] _spXpData = new long[2, Constants.MaxSpLevel];
 
         /// <summary>
         /// Initializes a new instance of the SpExperienceService and pre-calculates experience requirements for all specialist card levels
@@ -55,6 +55,9 @@ namespace NosCore.Algorithm.SpExperienceService
         public int GetKillMultiplier(byte level) => level < 10 ? 10 : level < 19 ? 5 : 1;
 
         /// <inheritdoc />
-        public int GetJobExperienceDivisor(byte level) => level is > 19 and < Constants.MaxLevel ? 2 : 1;
+        public int GetJobExperienceDivisor(byte level) => level is > 19 and < Constants.MaxSpLevel ? 2 : 1;
+
+        /// <inheritdoc />
+        public byte MaxLevel => Constants.MaxSpLevel;
     }
 }

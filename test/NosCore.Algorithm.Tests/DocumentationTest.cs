@@ -41,6 +41,8 @@ namespace NosCore.Algorithm.Tests
 
             var resultBuilder = new StringBuilder("# Hero Experience Table");
             resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"Hero levels open at character level {heroExperienceService.MinCharacterLevel}.");
+            resultBuilder.AppendLine();
 
             for (byte level = 1; level <= heroExperienceService.MaxLevel; level++)
             {
@@ -63,7 +65,7 @@ namespace NosCore.Algorithm.Tests
             {
                 resultBuilder.AppendLine();
                 resultBuilder.AppendLine($"## {(i == 0 ? "Primary" : "Secondary")} SP");
-                for (byte level = 1; level < 100; level++)
+                for (byte level = 1; level <= experienceService.MaxLevel; level++)
                 {
                     resultBuilder.AppendLine(
                         $"- Level {level,2} - XP: {experienceService.GetSpExperience(level, i == 1)}");
@@ -159,7 +161,7 @@ namespace NosCore.Algorithm.Tests
 
             var resultBuilder = new StringBuilder("# SP Kill Experience Table");
             resultBuilder.AppendLine();
-            for (byte level = 1; level < 100; level++)
+            for (byte level = 1; level <= experienceService.MaxLevel; level++)
             {
                 resultBuilder.AppendLine($"- Level {level,2} - Job XP x{experienceService.GetKillMultiplier(level),2} - Wearer's job XP /{experienceService.GetJobExperienceDivisor(level)}");
             }

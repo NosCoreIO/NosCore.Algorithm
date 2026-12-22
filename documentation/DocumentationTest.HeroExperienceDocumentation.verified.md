@@ -1,4 +1,6 @@
 # Hero Experience Table
+Hero levels open at character level 85.
+
 - Level  1 - XP: 949560
 - Level  2 - XP: 1068540
 - Level  3 - XP: 1197000
