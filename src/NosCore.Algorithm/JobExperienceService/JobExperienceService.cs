@@ -28,7 +28,7 @@ namespace NosCore.Algorithm.JobExperienceService
 
             for (var i = 1; i < Constants.MaxJobLevel; i++)
             {
-                if (i < 20)
+                if (i < Constants.MaxAdventurerJobLevel)
                 {
                     _jobXpData[(byte)CharacterClassType.Adventurer, i] = _jobXpData[(byte)CharacterClassType.Adventurer, i - 1] + 700;
                 }
@@ -42,7 +42,8 @@ namespace NosCore.Algorithm.JobExperienceService
         }
 
         /// <inheritdoc />
-        public byte MaxLevel => Constants.MaxJobLevel;
+        public byte GetMaxLevel(CharacterClassType entityClass) =>
+            entityClass == CharacterClassType.Adventurer ? Constants.MaxAdventurerJobLevel : Constants.MaxJobLevel;
 
         /// <summary>
         /// Gets the total job experience required for a character class to reach a specific job level

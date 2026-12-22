@@ -4,6 +4,8 @@
 // |_|\__|\__/ |___/ \__/\__/|_|_\___|
 // -----------------------------------
 
+using System;
+
 namespace NosCore.Algorithm.LevelPenaltyService
 {
     /// <summary>
@@ -41,5 +43,13 @@ namespace NosCore.Algorithm.LevelPenaltyService
                 _ => 0
             };
         }
+
+        /// <inheritdoc />
+        public double GetJobExperiencePenalty(byte playerLevel, byte monsterLevel) =>
+            monsterLevel >= Constants.MinMonsterLevelForFullJobExperience ? 1 : GetExperiencePenalty(playerLevel, monsterLevel);
+
+        /// <inheritdoc />
+        public bool GivesFairyExperience(byte playerLevel, byte monsterLevel) =>
+            Math.Abs(playerLevel - monsterLevel) <= Constants.MaxLevelGapForFairyExperience;
     }
 }

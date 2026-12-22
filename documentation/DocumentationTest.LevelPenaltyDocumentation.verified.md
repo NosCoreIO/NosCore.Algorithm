@@ -1,4 +1,4 @@
-﻿# Level Penalty Table
+# Level Penalty Table
 - Player  -5 level(s) above the monster - XP: x1 Gold: x1
 - Player  -4 level(s) above the monster - XP: x1 Gold: x1
 - Player  -3 level(s) above the monster - XP: x1 Gold: x1
@@ -40,3 +40,22 @@
 - Player  33 level(s) above the monster - XP: x0.1 Gold: x0
 - Player  34 level(s) above the monster - XP: x0.1 Gold: x0
 - Player  35 level(s) above the monster - XP: x0.1 Gold: x0
+
+## Job experience of a level 99 player's kill
+- Monster level 65 - Job XP: x0.1
+- Monster level 66 - Job XP: x0.1
+- Monster level 67 - Job XP: x0.1
+- Monster level 68 - Job XP: x0.1
+- Monster level 69 - Job XP: x0.1
+- Monster level 70 - Job XP: x1
+- Monster level 71 - Job XP: x1
+- Monster level 72 - Job XP: x1
+- Monster level 73 - Job XP: x1
+- Monster level 74 - Job XP: x1
+- Monster level 75 - Job XP: x1
+
+## Fairy experience of a level 50 player's kill
+- Monster level 34 - No
+- Monster level 35 - Yes
+- Monster level 65 - Yes
+- Monster level 66 - No

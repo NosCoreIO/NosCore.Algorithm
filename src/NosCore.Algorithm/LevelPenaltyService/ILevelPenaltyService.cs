@@ -26,5 +26,21 @@ namespace NosCore.Algorithm.LevelPenaltyService
         /// <param name="monsterLevel">The monster's level</param>
         /// <returns>A multiplier between 0 and 1</returns>
         double GetGoldPenalty(byte playerLevel, byte monsterLevel);
+
+        /// <summary>
+        /// Gets the job experience multiplier for killing a monster, which high-level monsters give whole whatever the gap
+        /// </summary>
+        /// <param name="playerLevel">The player's level</param>
+        /// <param name="monsterLevel">The killed monster's level</param>
+        /// <returns>The multiplier</returns>
+        double GetJobExperiencePenalty(byte playerLevel, byte monsterLevel);
+
+        /// <summary>
+        /// Tells whether a kill earns the player's fairy any experience, which takes a monster near the player's level
+        /// </summary>
+        /// <param name="playerLevel">The player's level</param>
+        /// <param name="monsterLevel">The killed monster's level</param>
+        /// <returns>Whether the fairy earns experience</returns>
+        bool GivesFairyExperience(byte playerLevel, byte monsterLevel);
     }
 }
