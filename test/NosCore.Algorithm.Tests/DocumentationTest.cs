@@ -659,7 +659,8 @@ namespace NosCore.Algorithm.Tests
                 foreach (var rune in new[] { false, true }.SelectMany(power => service.GetRunes(gear, power)))
                 {
                     var values = Enumerable.Range(1, service.MaxRuneLevel).Select(runeLevel => service.GetValue(rune, (byte)runeLevel));
-                    resultBuilder.AppendLine($"- {rune} - {(service.IsPower(rune) ? "Chance" : "Value")}: {string.Join(", ", values)}");
+                    var damage = service.GetPowerDamage(rune, 1) is var perLevel and > 0 ? $" - Damage per character level: {perLevel}" : "";
+                    resultBuilder.AppendLine($"- {rune} - {(service.IsPower(rune) ? "Chance" : "Value")}: {string.Join(", ", values)}{damage}");
                 }
             }
 

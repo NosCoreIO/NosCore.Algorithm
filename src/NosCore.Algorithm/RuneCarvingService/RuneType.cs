@@ -79,7 +79,7 @@ namespace NosCore.Algorithm.RuneCarvingService
         /// <summary>
         /// More damage to the monsters of Act 8
         /// </summary>
-        WeaponCelestialLairDamageIncreased = 14,
+        WeaponAct8DamageIncreased = 14,
 
         /// <summary>
         /// More critical damage

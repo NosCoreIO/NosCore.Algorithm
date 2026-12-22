@@ -60,7 +60,7 @@ namespace NosCore.Algorithm.RuneCarvingService
             [RuneType.WeaponConcentrationIncreasedPercent] = new short[] { 1, 2, 4, 7, 10, 13 },
             [RuneType.WeaponAttackIncreasedPercent] = new short[] { 1, 2, 4, 7, 10, 13 },
             [RuneType.WeaponNosMateAttackIncreased] = new short[] { 3, 6, 9, 12, 18, 25 },
-            [RuneType.WeaponCelestialLairDamageIncreased] = new short[] { 3, 6, 9, 12, 16, 20 },
+            [RuneType.WeaponAct8DamageIncreased] = new short[] { 3, 6, 9, 12, 16, 20 },
             [RuneType.WeaponCriticalDamageIncreased] = new short[] { 3, 6, 9, 12, 18, 25 },
             [RuneType.ArmorSpecialistHpMpIncreased] = new short[] { 1, 2, 3, 4, 5, 6 },
             [RuneType.ArmorSpecialistDefenceIncreased] = new short[] { 1, 2, 3, 4, 5, 6 },
@@ -124,6 +124,17 @@ namespace NosCore.Algorithm.RuneCarvingService
         /// <inheritdoc />
         public short GetValue(RuneType rune, byte runeLevel) =>
             (IsPower(rune) ? IsArmorRune(rune) ? ArmorPowerChance : WeaponPowerChance : PassiveValue[rune])[runeLevel - 1];
+
+        /// <inheritdoc />
+        public int GetPowerDamage(RuneType rune, byte characterLevel) => characterLevel * rune switch
+        {
+            RuneType.WeaponApocalypsePower => 18,
+            RuneType.WeaponWolfPower => 15,
+            RuneType.WeaponExplosionPower => 17,
+            RuneType.WeaponLightningPower => 18,
+            RuneType.WeaponBearPower => 23,
+            _ => 0,
+        };
 
         private static bool IsArmorRune(RuneType rune) => (short)rune > FirstArmorRune;
     }

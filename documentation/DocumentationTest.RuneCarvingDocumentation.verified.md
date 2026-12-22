@@ -57,17 +57,17 @@
 - WeaponConcentrationIncreasedPercent - Value: 1, 2, 4, 7, 10, 13
 - WeaponAttackIncreasedPercent - Value: 1, 2, 4, 7, 10, 13
 - WeaponNosMateAttackIncreased - Value: 3, 6, 9, 12, 18, 25
-- WeaponCelestialLairDamageIncreased - Value: 3, 6, 9, 12, 16, 20
+- WeaponAct8DamageIncreased - Value: 3, 6, 9, 12, 16, 20
 - WeaponCriticalDamageIncreased - Value: 3, 6, 9, 12, 18, 25
-- WeaponApocalypsePower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponApocalypsePower - Chance: 1, 2, 3, 4, 5, 6 - Damage per character level: 18
 - WeaponReflectionPower - Chance: 1, 2, 3, 4, 5, 6
-- WeaponWolfPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponWolfPower - Chance: 1, 2, 3, 4, 5, 6 - Damage per character level: 15
 - WeaponKnockBackPower - Chance: 1, 2, 3, 4, 5, 6
-- WeaponExplosionPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponExplosionPower - Chance: 1, 2, 3, 4, 5, 6 - Damage per character level: 17
 - WeaponAgilityPower - Chance: 1, 2, 3, 4, 5, 6
-- WeaponLightningPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponLightningPower - Chance: 1, 2, 3, 4, 5, 6 - Damage per character level: 18
 - WeaponCursePower - Chance: 1, 2, 3, 4, 5, 6
-- WeaponBearPower - Chance: 1, 2, 3, 4, 5, 6
+- WeaponBearPower - Chance: 1, 2, 3, 4, 5, 6 - Damage per character level: 23
 - WeaponFrostPower - Chance: 1, 2, 3, 4, 5, 6
 
 ## Armor, 3 passive runes and 2 powers

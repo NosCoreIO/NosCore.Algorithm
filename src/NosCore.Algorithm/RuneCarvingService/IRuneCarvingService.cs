@@ -94,5 +94,13 @@ namespace NosCore.Algorithm.RuneCarvingService
         /// <param name="runeLevel">The level of the rune, from 1</param>
         /// <returns>The value</returns>
         short GetValue(RuneType rune, byte runeLevel);
+
+        /// <summary>
+        /// Gets the damage a rune power deals on top of the hit that triggers it, 0 for a power that deals none
+        /// </summary>
+        /// <param name="rune">The rune power</param>
+        /// <param name="characterLevel">The level of the attacker</param>
+        /// <returns>The damage</returns>
+        int GetPowerDamage(RuneType rune, byte characterLevel);
     }
 }
