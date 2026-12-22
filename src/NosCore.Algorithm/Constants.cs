@@ -8,7 +8,7 @@ namespace NosCore.Algorithm
         internal const byte MaxLevel = 99;
         internal const byte MaxFairyLevel = 80;
         internal const byte MaxJobLevel = 80;
-        internal const byte MaxHeroLevel = 60;
+        internal const byte MaxHeroLevel = 99;
         internal const byte MaxMateLevel = 99;
         internal const byte MaxFamilyLevel = 30;
         internal const byte MaxFamilyUpgradeLevel = 2;

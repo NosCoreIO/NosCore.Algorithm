@@ -42,7 +42,7 @@ namespace NosCore.Algorithm.Tests
             var resultBuilder = new StringBuilder("# Hero Experience Table");
             resultBuilder.AppendLine();
 
-            for (byte level = 1; level < 61; level++)
+            for (byte level = 1; level <= heroExperienceService.MaxLevel; level++)
             {
                 resultBuilder.AppendLine(
                     $"- Level {level,2} - XP: {heroExperienceService.GetHeroExperience(level)}");
