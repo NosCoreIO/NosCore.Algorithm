@@ -1,0 +1,109 @@
+﻿# Shell Upgrade Table
+- +0 to +1 - Success: 80% - Major failure: 0% - Gold: 100000 - SimpleShellPowder: 10 - C: 40% - B: 60% - A: 0% - S: 0%
+- +1 to +2 - Success: 70% - Major failure: 10% - Gold: 150000 - SimpleShellPowder: 10 - C: 40% - B: 60% - A: 0% - S: 0%
+- +2 to +3 - Success: 50% - Major failure: 25% - Gold: 200000 - ShellPowder: 10 - ShellStabiliser: 1 - C: 35% - B: 60% - A: 5% - S: 0%
+- +3 to +4 - Success: 40% - Major failure: 35% - Gold: 200000 - ShellPowder: 10 - ShellStabiliser: 1 - C: 35% - B: 60% - A: 5% - S: 0%
+- +4 to +5 - Success: 20% - Major failure: 60% - Gold: 300000 - ImprovedShellPowder: 5 - ShellStabiliser: 1 - C: 30% - B: 45% - A: 15% - S: 10%
+- +5 to +6 - Success: 15% - Major failure: 65% - Gold: 300000 - ImprovedShellPowder: 5 - ShellStabiliser: 1 - C: 30% - B: 45% - A: 15% - S: 10%
+- +6 to +7 - Success: 5% - Major failure: 75% - Gold: 500000 - LegendaryShellPowder: 1 - ShellStabiliser: 1 - C: 22% - B: 33% - A: 30% - S: 15%
+- +7 to +8 - Success: 3% - Major failure: 82% - Gold: 500000 - LegendaryShellPowder: 1 - ShellStabiliser: 1 - C: 22% - B: 33% - A: 30% - S: 15%
+
+## Highest level
+- C - +2
+- B - +4
+- A - +6
+- S - +8
+
+## Gain of a weapon option
+- EnhancedDamage - 40
+- IncreasedDamage - 3
+- MinorBleeding - 1
+- Bleeding - 1
+- HeavyBleeding - 1
+- Blackout - 1
+- Freeze - 1
+- DeadlyBlackout - 1
+- IncreasedDamageToPlants - 2
+- IncreasedDamageToAnimals - 4
+- IncreasedDamageToMonsters - 2
+- IncreasedDamageToUndead - 4
+- IncreasedDamageToSmallAnimals - 4
+- IncreasedDamageToMapBosses - 4
+- IncreasedCriticalChance - 1
+- IncreasedCriticalDamage - 10
+- UndisturbedWhenCasting - 1000
+- IncreasedFireElement - 80
+- IncreasedWaterElement - 80
+- IncreasedLightElement - 80
+- IncreasedShadowElement - 80
+- IncreasedAllElements - 100
+- ReducedMpConsumption - 2
+- HpRecoveryPerKill - 100
+- MpRecoveryPerKill - 100
+- IncreasedSlDamage - 1
+- IncreasedSlDefence - 1
+- IncreasedSlElement - 1
+- IncreasedSlEnergy - 1
+- IncreasedSlAll - 1
+- IncreasedGold - 2
+- IncreasedCombatExperience - 4
+- IncreasedJobExperience - 4
+- PvpIncreasedDamage - 5
+- PvpReducedEnemyDefence - 4
+- PvpReducedEnemyFireResistance - 4
+- PvpReducedEnemyWaterResistance - 4
+- PvpReducedEnemyLightResistance - 4
+- PvpReducedEnemyShadowResistance - 4
+- PvpReducedEnemyAllResistances - 4
+- PvpAlwaysHit - 0
+- PvpDamageAtFifteenPercent - 5
+- PvpDrainMp - 4
+- PvpIgnoreFireResistance - 0
+- PvpIgnoreWaterResistance - 0
+- PvpIgnoreLightResistance - 0
+- PvpIgnoreShadowResistance - 0
+- SpRecoveryPerKill - 0
+
+## Gain of an armour option
+- EnhancedMeleeDefence - 100
+- EnhancedRangedDefence - 100
+- EnhancedMagicDefence - 100
+- IncreasedOverallDefence - 8
+- ReducedMinorBleeding - 4
+- ReducedBleeding - 4
+- ReducedAllBleeding - 4
+- ReducedBlackout - 4
+- ReducedAllBlackouts - 4
+- ReducedHandOfDeath - 4
+- ReducedFreeze - 4
+- ReducedBlind - 4
+- ReducedBind - 4
+- ReducedWeakenDefence - 4
+- ReducedShock - 4
+- ReducedParalysis - 4
+- ReducedAllNegativeEffects - 3
+- IncreasedHpRecoveryWhileResting - 4
+- IncreasedNaturalHpRecovery - 4
+- IncreasedMpRecoveryWhileResting - 4
+- IncreasedNaturalMpRecovery - 4
+- RecoverDamageTakenAsHp - 20
+- ReducedCriticalChanceReceived - 4
+- IncreasedFireResistance - 4
+- IncreasedWaterResistance - 4
+- IncreasedLightResistance - 4
+- IncreasedShadowResistance - 4
+- IncreasedAllResistances - 4
+- ReducedDignityLoss - 20
+- ReducedProductionPointConsumption - 20
+- IncreasedMinigameRewards - 20
+- IncreasedItemRecovery - 20
+- PvpIncreasedOverallDefence - 10
+- PvpDodgeMelee - 1
+- PvpDodgeRanged - 1
+- PvpDodgeMagic - 1
+- PvpDodgeAll - 1
+- PvpProtectionAgainstManaDamage - 1000
+- PvpImmuneToFire - 0
+- PvpImmuneToWater - 0
+- PvpImmuneToLight - 0
+- PvpImmuneToShadow - 0
