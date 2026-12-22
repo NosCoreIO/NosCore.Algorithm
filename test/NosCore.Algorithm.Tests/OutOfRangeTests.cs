@@ -170,7 +170,7 @@ namespace NosCore.Algorithm.Tests
             var job = new JobExperienceService.JobExperienceService();
 
             Assert.AreEqual(99, experience.MaxLevel);
-            Assert.AreEqual(60, hero.MaxLevel);
+            Assert.AreEqual(99, hero.MaxLevel);
             Assert.AreEqual(80, job.MaxLevel);
             Assert.IsTrue(experience.GetExperience(experience.MaxLevel) > 0);
             Assert.IsTrue(hero.GetHeroExperience(hero.MaxLevel) > 0);

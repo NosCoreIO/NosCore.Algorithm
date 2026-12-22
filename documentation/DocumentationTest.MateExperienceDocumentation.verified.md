@@ -95,6 +95,6 @@
 - Level 94 - Pet: 72875950 - Partner: 291503800
 - Level 95 - Pet: 78866350 - Partner: 315465400
 - Level 96 - Pet: 84982200 - Partner: 339928800
-- Level 97 - Pet: 91224800 - Partner: 364899200
-- Level 98 - Pet: 97595450 - Partner: 390381800
-- Level 99 - Pet: 104095450 - Partner: 416381800
+- Level 97 - Pet: 92185200 - Partner: 368740800
+- Level 98 - Pet: 99535950 - Partner: 398143800
+- Level 99 - Pet: 107035950 - Partner: 428143800
