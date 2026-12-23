@@ -12,6 +12,8 @@ namespace NosCore.Algorithm.RecoveryRateService
     /// <inheritdoc />
     public class RecoveryRateService : IRecoveryRateService
     {
+        private const int NaturalHealingPercent = 20;
+
         private static readonly Dictionary<CharacterClassType, (int Hp, int Mp)> RestingRates = new()
         {
             [CharacterClassType.Adventurer] = (30, 10),
@@ -30,15 +32,16 @@ namespace NosCore.Algorithm.RecoveryRateService
         /// <inheritdoc />
         /// <remarks>
         /// The factor is one half up to level 20 and steps down in bands after it. Multiply before
-        /// dividing, or the band is lost to integer truncation.
+        /// dividing, or the band is lost to integer truncation. Natural Healing is only known to raise the
+        /// last band from 20% to 40%, with its beginner course; 20 points in every band is an assumption.
         /// </remarks>
-        public int GetStandingRate(int restingRate, byte level)
+        public int GetStandingRate(int restingRate, byte level, bool hasNaturalHealing)
         {
             var percent = level <= 20 ? 50
                 : level <= 40 ? 40
                 : level <= 60 ? 30
                 : 20;
-            return restingRate * percent / 100;
+            return restingRate * (percent + (hasNaturalHealing ? NaturalHealingPercent : 0)) / 100;
         }
     }
 }

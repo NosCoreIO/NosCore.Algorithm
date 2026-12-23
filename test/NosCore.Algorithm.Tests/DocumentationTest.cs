@@ -9,6 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using NosCore.Algorithm.MateExperienceService;
 using NosCore.Shared.Enumerations;
 using VerifyMSTest;
 
@@ -286,7 +287,7 @@ namespace NosCore.Algorithm.Tests
                 for (byte level = 1; level < 100; level++)
                 {
                     resultBuilder.AppendLine(
-                        $"- Level {level} - Standing HP: {recoveryRateService.GetStandingRate(hp, level)} - Standing MP: {recoveryRateService.GetStandingRate(mp, level)}");
+                        $"- Level {level} - Standing HP: {recoveryRateService.GetStandingRate(hp, level, false)} - Standing MP: {recoveryRateService.GetStandingRate(mp, level, false)} - With Natural Healing: {recoveryRateService.GetStandingRate(hp, level, true)} HP, {recoveryRateService.GetStandingRate(mp, level, true)} MP");
                 }
             }
 
@@ -1625,9 +1626,13 @@ namespace NosCore.Algorithm.Tests
             var resultBuilder = new StringBuilder("# Shared Experience Table");
             resultBuilder.AppendLine();
             resultBuilder.AppendLine($"- Fairy - {new FairyExperienceService.FairyExperienceService().KillExperience} for each kill");
-            foreach (var bonus in new[] { 0, 50, 100 })
+            foreach (var pet in Enum.GetValues<TeamMateState>())
             {
-                resultBuilder.AppendLine($"- Kill worth 1600 with a {bonus}% bonus - Pet: {mates.GetPetKillExperience(1600, bonus)}, partner: {mates.GetPartnerKillExperience(1600, bonus)}");
+                foreach (var partner in Enum.GetValues<TeamMateState>())
+                {
+                    var split = mates.SplitKillExperience(1000, pet, partner);
+                    resultBuilder.AppendLine($"- Kill worth 1000, pet {pet}, partner {partner} - Player: {split.Owner}, pet: {split.Pet}, partner: {split.Partner}");
+                }
             }
 
             resultBuilder.AppendLine();

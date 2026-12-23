@@ -14,15 +14,17 @@ namespace NosCore.Algorithm.MateExperienceService
     /// <remarks>
     /// A pet needs a twentieth of the player's curve and a partner a fifth. Both divisors come from the
     /// XpLoad field of sc_p and sc_n, which match to the unit across eleven levels between 1
-    /// and 88.
+    /// and 88. A living pet adds a tenth to a kill and a living partner a quarter; the pet's share is then
+    /// 5% and the partner's 15%. The share of a knocked out mate is taken all the same, and lost.
     /// </remarks>
     public class MateExperienceService : IMateExperienceService
     {
         private const int PetDivisor = 20;
         private const int PartnerDivisor = 5;
-        private const int KillShareDivisor = 16;
-        private const int PetKillShare = 1;
-        private const int PartnerKillShare = 3;
+        private const int PetKillBonusPercent = 10;
+        private const int PartnerKillBonusPercent = 25;
+        private const int PetKillSharePercent = 5;
+        private const int PartnerKillSharePercent = 15;
 
         private readonly ExperienceService.ExperienceService _playerExperience = new();
 
@@ -46,8 +48,9 @@ namespace NosCore.Algorithm.MateExperienceService
             return At(level) / PartnerDivisor;
         }
 
-        private static long KillShare(long experience, int share, int bonusPercent) =>
-            experience * share * (100 + bonusPercent) / (100 * KillShareDivisor);
+        // However small the kill, a mate takes at least one point of it.
+        private static long KillShare(long experience, TeamMateState mate, int percent) =>
+            mate == TeamMateState.Absent || experience == 0 ? 0 : Math.Max(1, experience * percent / 100);
 
         private long At(byte level)
         {
@@ -55,9 +58,17 @@ namespace NosCore.Algorithm.MateExperienceService
         }
 
         /// <inheritdoc />
-        public long GetPetKillExperience(long killExperience, int bonusPercent) => KillShare(killExperience, PetKillShare, bonusPercent);
-
-        /// <inheritdoc />
-        public long GetPartnerKillExperience(long killExperience, int bonusPercent) => KillShare(killExperience, PartnerKillShare, bonusPercent);
+        public KillExperienceSplit SplitKillExperience(double killExperience, TeamMateState pet, TeamMateState partner)
+        {
+            var bonusPercent = (pet == TeamMateState.Alive ? PetKillBonusPercent : 0)
+                + (partner == TeamMateState.Alive ? PartnerKillBonusPercent : 0);
+            var total = (long)(killExperience * (100 + bonusPercent) / 100);
+            var petShare = KillShare(total, pet, PetKillSharePercent);
+            var partnerShare = KillShare(total, partner, PartnerKillSharePercent);
+            return new KillExperienceSplit(
+                Math.Max(0, total - petShare - partnerShare),
+                pet == TeamMateState.Alive ? petShare : 0,
+                partner == TeamMateState.Alive ? partnerShare : 0);
+        }
     }
 }

@@ -1,8 +1,14 @@
 ﻿# Shared Experience Table
 - Fairy - 1 for each kill
-- Kill worth 1600 with a 0% bonus - Pet: 100, partner: 300
-- Kill worth 1600 with a 50% bonus - Pet: 150, partner: 450
-- Kill worth 1600 with a 100% bonus - Pet: 200, partner: 600
+- Kill worth 1000, pet Absent, partner Absent - Player: 1000, pet: 0, partner: 0
+- Kill worth 1000, pet Absent, partner KnockedOut - Player: 850, pet: 0, partner: 0
+- Kill worth 1000, pet Absent, partner Alive - Player: 1063, pet: 0, partner: 187
+- Kill worth 1000, pet KnockedOut, partner Absent - Player: 950, pet: 0, partner: 0
+- Kill worth 1000, pet KnockedOut, partner KnockedOut - Player: 800, pet: 0, partner: 0
+- Kill worth 1000, pet KnockedOut, partner Alive - Player: 1001, pet: 0, partner: 187
+- Kill worth 1000, pet Alive, partner Absent - Player: 1045, pet: 55, partner: 0
+- Kill worth 1000, pet Alive, partner KnockedOut - Player: 880, pet: 55, partner: 0
+- Kill worth 1000, pet Alive, partner Alive - Player: 1081, pet: 67, partner: 202
 
 ## Family experience when a member reaches a level
 A boost multiplies it by 2. Every other level gives none.
