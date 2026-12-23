@@ -16,5 +16,13 @@ namespace NosCore.Algorithm.MonsterGoldService
         /// <param name="monsterLevel">The monster's level</param>
         /// <returns>The minimum and maximum gold, both inclusive</returns>
         (int Min, int Max) GetGoldDrop(byte monsterLevel);
+
+        /// <summary>
+        /// Gets the chance of a monster near the player's level dropping gold when killed
+        /// </summary>
+        /// <param name="monsterLevel">The monster's level</param>
+        /// <param name="chasesOnSight">Whether the monster goes after players it sees, which takes a hostile one that can walk</param>
+        /// <returns>A chance between 0 and 1</returns>
+        double GetGoldDropChance(byte monsterLevel, bool chasesOnSight);
     }
 }

@@ -260,6 +260,14 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"- Monster level {level}: {min} - {max} gold");
             }
 
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Chance of dropping gold");
+            foreach (var level in new byte[] { 1, 31, 32, 99 })
+            {
+                resultBuilder.AppendLine(
+                    $"- Monster level {level} - Chases players on sight: {monsterGoldService.GetGoldDropChance(level, true) * 100}% Doesn't: {monsterGoldService.GetGoldDropChance(level, false) * 100}%");
+            }
+
             return Verify(resultBuilder.ToString(), "md");
         }
 
@@ -1176,6 +1184,15 @@ namespace NosCore.Algorithm.Tests
             {
                 resultBuilder.AppendLine($"- Monster level {monsterLevel} - {(levelPenaltyService.GivesFairyExperience(50, monsterLevel) ? "Yes" : "No")}");
             }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Champion experience of a champion level 30 player's kill");
+            for (byte monsterHeroLevel = 9; monsterHeroLevel <= 51; monsterHeroLevel++)
+            {
+                resultBuilder.AppendLine($"- Monster champion level {monsterHeroLevel} - Champion XP: x{levelPenaltyService.GetHeroLevelPenalty(30, monsterHeroLevel)}");
+            }
+
+            resultBuilder.AppendLine($"- Monster without a champion level - Champion XP: x{levelPenaltyService.GetHeroLevelPenalty(30, 0)}");
 
             return Verify(resultBuilder.ToString(), "md");
         }

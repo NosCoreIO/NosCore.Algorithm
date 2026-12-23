@@ -42,5 +42,13 @@ namespace NosCore.Algorithm.LevelPenaltyService
         /// <param name="monsterLevel">The killed monster's level</param>
         /// <returns>Whether the fairy earns experience</returns>
         bool GivesFairyExperience(byte playerLevel, byte monsterLevel);
+
+        /// <summary>
+        /// Gets the multiplier the gap between two champion levels applies to champion experience, on top of the one between levels
+        /// </summary>
+        /// <param name="playerHeroLevel">The player's champion level</param>
+        /// <param name="monsterHeroLevel">The monster's champion level, 0 for a monster without one, which has no such gap</param>
+        /// <returns>A multiplier between 0 and 1</returns>
+        double GetHeroLevelPenalty(byte playerHeroLevel, byte monsterHeroLevel);
     }
 }
