@@ -26,8 +26,9 @@ namespace NosCore.Algorithm.RecoveryRateService
         /// <summary>
         /// Gets the rate recovered per tick while standing, derived from the resting rate
         /// </summary>
-        /// <param name="restingRate">The resting HP or MP rate</param>
+        /// <param name="restingRate">The resting HP or MP rate, the flat recovery bonuses included</param>
         /// <param name="level">The character level</param>
-        int GetStandingRate(int restingRate, byte level);
+        /// <param name="hasNaturalHealing">Whether the character learned a Natural Healing course</param>
+        int GetStandingRate(int restingRate, byte level, bool hasNaturalHealing);
     }
 }

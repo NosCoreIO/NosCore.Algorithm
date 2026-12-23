@@ -26,19 +26,12 @@ namespace NosCore.Algorithm.MateExperienceService
         long GetPartnerExperience(byte level);
 
         /// <summary>
-        /// Gets the experience a team pet earns when its owner defeats a monster
+        /// Raises the experience of a kill for the mates in the team and shares it out
         /// </summary>
-        /// <param name="killExperience">The experience the kill is worth</param>
-        /// <param name="bonusPercent">The extra experience, in percent</param>
-        /// <returns>The experience earned</returns>
-        long GetPetKillExperience(long killExperience, int bonusPercent);
-
-        /// <summary>
-        /// Gets the experience a team partner earns when its owner defeats a monster
-        /// </summary>
-        /// <param name="killExperience">The experience the kill is worth</param>
-        /// <param name="bonusPercent">The extra experience, in percent</param>
-        /// <returns>The experience earned</returns>
-        long GetPartnerKillExperience(long killExperience, int bonusPercent);
+        /// <param name="killExperience">The experience the monster is worth to the player alone</param>
+        /// <param name="pet">The state of the player's pet</param>
+        /// <param name="partner">The state of the player's partner</param>
+        /// <returns>The part of each</returns>
+        KillExperienceSplit SplitKillExperience(double killExperience, TeamMateState pet, TeamMateState partner);
     }
 }
