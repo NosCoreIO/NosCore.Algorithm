@@ -11,17 +11,16 @@ namespace NosCore.Algorithm.PartnerAgilityService
     /// </summary>
     public class PartnerAgilityService : IPartnerAgilityService
     {
-        // Whether the live game still uses these steps is not confirmed.
-        private const byte FullGainLevelGap = 15;
-        private const byte HalfGainLevelGap = 30;
+        private const byte Gain = 2;
+
+        // A monster 36 levels below the owner still gave agility in the traces and one 37 below no longer did.
+        private const byte MaxLevelGap = 36;
 
         /// <inheritdoc />
         public byte MaxAgility => Constants.MaxPartnerAgility;
 
         /// <inheritdoc />
         public byte GetAgilityGain(byte playerLevel, byte monsterLevel) =>
-            playerLevel < monsterLevel + FullGainLevelGap ? (byte)2
-            : playerLevel < monsterLevel + HalfGainLevelGap ? (byte)1
-            : (byte)0;
+            playerLevel <= monsterLevel + MaxLevelGap ? Gain : (byte)0;
     }
 }
