@@ -27,21 +27,35 @@ namespace NosCore.Algorithm.GlacernonWarService
         int MonsterKillProgress { get; }
 
         /// <summary>
-        /// Gets the contribution points a defeated player earns
-        /// </summary>
-        int PointsPerKill { get; }
-
-        /// <summary>
         /// Gets the contribution points a defeat costs
         /// </summary>
         int PointsLostPerDeath { get; }
 
         /// <summary>
-        /// Tells whether defeating a player earns contribution points
+        /// Gets the contribution points that entering a Glacernon raid costs
+        /// </summary>
+        int RaidEntryCost { get; }
+
+        /// <summary>
+        /// Gets the contribution points that reviving on the spot in a Glacernon raid costs
+        /// </summary>
+        int RaidRevivalCost { get; }
+
+        /// <summary>
+        /// Gets the contribution points a defeated player earns
         /// </summary>
         /// <param name="killerLevel">The winner's level</param>
+        /// <param name="killerHeroLevel">The winner's champion level</param>
         /// <param name="victimLevel">The defeated player's level</param>
-        /// <returns>Whether their levels are close enough</returns>
-        bool GivesPoints(byte killerLevel, byte victimLevel);
+        /// <param name="victimHeroLevel">The defeated player's champion level</param>
+        /// <returns>The points, 0 when the two are too far apart or only one is a champion</returns>
+        int GetPlayerKillPoints(byte killerLevel, byte killerHeroLevel, byte victimLevel, byte victimHeroLevel);
+
+        /// <summary>
+        /// Gets the contribution points a defeated monster earns
+        /// </summary>
+        /// <param name="area">Where the monster was defeated</param>
+        /// <returns>The points</returns>
+        int GetMonsterKillPoints(GlacernonArea area);
     }
 }

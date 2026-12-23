@@ -113,9 +113,14 @@ namespace NosCore.Algorithm
         internal const int GlacernonPlayerKillProgress = 100;
         // No packet trace shows the bar moving after a monster kill, so this weight is a guess.
         internal const int GlacernonMonsterKillProgress = 5;
-        internal const int GlacernonPointsPerKill = 2;
+        internal const int GlacernonPointsPerKill = 100;
         internal const int GlacernonPointsLostPerDeath = 1;
         internal const byte GlacernonPointsLevelGap = 10;
+        internal const byte GlacernonPointsChampionLevelGap = 20;
+        internal const int GlacernonTundraMonsterPoints = 30;
+        internal const int GlacernonUnknownLandMonsterPoints = 75;
+        internal const int GlacernonRaidEntryCost = 500;
+        internal const int GlacernonRaidRevivalCost = 1_000;
         internal const long DailyMinilandPoints = 2_000;
         internal const int MinilandReputationPerVisit = 2;
         internal const long MinigameRewardCost = 100;

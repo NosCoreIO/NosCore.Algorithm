@@ -1683,7 +1683,23 @@ namespace NosCore.Algorithm.Tests
             var resultBuilder = new StringBuilder("# Glacernon War Table");
             resultBuilder.AppendLine();
             resultBuilder.AppendLine($"- Full bar: {war.FullProgress}, defeated player: +{war.PlayerKillProgress}, defeated monster: +{war.MonsterKillProgress}");
-            resultBuilder.AppendLine($"- Contribution points: +{war.PointsPerKill} for a player up to {Enumerable.Range(0, 99).Last(gap => war.GivesPoints(99, (byte)(99 - gap)))} levels away, -{war.PointsLostPerDeath} for a defeat");
+            resultBuilder.AppendLine($"- Contribution points: -{war.PointsLostPerDeath} for a defeat, -{war.RaidEntryCost} to enter a raid, -{war.RaidRevivalCost} to revive in one");
+            foreach (var area in Enum.GetValues<GlacernonWarService.GlacernonArea>())
+            {
+                resultBuilder.AppendLine($"- Contribution points for a monster, {area}: +{war.GetMonsterKillPoints(area)}");
+            }
+
+            foreach (var gap in new[] { -11, -10, 0, 10, 11 })
+            {
+                resultBuilder.AppendLine($"- Contribution points for a player {gap,3} levels away, neither a champion: +{war.GetPlayerKillPoints(80, 0, (byte)(80 + gap), 0)}");
+            }
+
+            foreach (var gap in new[] { -21, -20, 0, 1, 5, 6, 10, 11, 20, 21 })
+            {
+                resultBuilder.AppendLine($"- Contribution points for a player {gap,3} champion levels away: +{war.GetPlayerKillPoints(99, 40, 99, (byte)(40 + gap))}");
+            }
+
+            resultBuilder.AppendLine($"- Contribution points between a champion and another player: +{war.GetPlayerKillPoints(99, 1, 99, 0)} and +{war.GetPlayerKillPoints(99, 0, 99, 1)}");
 
             return Verify(resultBuilder.ToString(), "md");
         }

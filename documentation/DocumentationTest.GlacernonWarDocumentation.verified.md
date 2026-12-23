@@ -1,3 +1,22 @@
 ﻿# Glacernon War Table
 - Full bar: 10000, defeated player: +100, defeated monster: +5
-- Contribution points: +2 for a player up to 10 levels away, -1 for a defeat
+- Contribution points: -1 for a defeat, -500 to enter a raid, -1000 to revive in one
+- Contribution points for a monster, Other: +0
+- Contribution points for a monster, BitorenTundra: +30
+- Contribution points for a monster, UnknownLand: +75
+- Contribution points for a player -11 levels away, neither a champion: +0
+- Contribution points for a player -10 levels away, neither a champion: +100
+- Contribution points for a player   0 levels away, neither a champion: +100
+- Contribution points for a player  10 levels away, neither a champion: +100
+- Contribution points for a player  11 levels away, neither a champion: +0
+- Contribution points for a player -21 champion levels away: +0
+- Contribution points for a player -20 champion levels away: +100
+- Contribution points for a player   0 champion levels away: +100
+- Contribution points for a player   1 champion levels away: +150
+- Contribution points for a player   5 champion levels away: +150
+- Contribution points for a player   6 champion levels away: +200
+- Contribution points for a player  10 champion levels away: +200
+- Contribution points for a player  11 champion levels away: +250
+- Contribution points for a player  20 champion levels away: +250
+- Contribution points for a player  21 champion levels away: +0
+- Contribution points between a champion and another player: +0 and +0
