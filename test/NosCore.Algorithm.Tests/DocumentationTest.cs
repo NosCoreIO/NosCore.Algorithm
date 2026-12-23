@@ -1562,6 +1562,28 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public Task MonsterMissChanceDocumentation()
+        {
+            var service = new MonsterMissChanceService.MonsterMissChanceService();
+
+            var resultBuilder = new StringBuilder("# Monster Miss Chance Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("Chance in percent that a monster's melee or ranged hit misses, by the target's dodge above the monster's hit rate and the target's level above the monster's.");
+            foreach (var levels in new[] { -10, 0, 5, 10, 20, 30 })
+            {
+                resultBuilder.AppendLine();
+                resultBuilder.AppendLine($"## {levels} levels");
+                for (var dodge = -100; dodge <= 300; dodge += 50)
+                {
+                    resultBuilder.AppendLine($"- Dodge {dodge}: {service.GetMissChance(300 + dodge, 300, 50, 50 + levels):0.##}");
+                }
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
         public Task ElementDocumentation()
         {
             var elementService = new ElementService.ElementService();
