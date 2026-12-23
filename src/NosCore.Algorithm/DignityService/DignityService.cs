@@ -63,20 +63,20 @@ namespace NosCore.Algorithm.DignityService
         /// Gets the dignity lost on dying or failing a time-space
         /// </summary>
         /// <param name="level">The character's level</param>
-        /// <returns>The dignity lost, equal to the level up to a cap</returns>
+        /// <returns>The dignity lost: nothing below level 10, otherwise equal to the level up to a cap</returns>
         public short GetDignityLoss(byte level)
         {
-            return Math.Min(level, Constants.MaxDignityLoss);
+            return level < Constants.MinDignityLossLevel ? (short)0 : Math.Min(level, Constants.MaxDignityLoss);
         }
 
         /// <summary>
         /// Gets the dignity lost on dying on a normal map, which costs nothing at low levels
         /// </summary>
         /// <param name="level">The character's level</param>
-        /// <returns>The dignity lost: nothing below level 10, otherwise the same as <see cref="GetDignityLoss"/></returns>
+        /// <returns>The dignity lost, the same as <see cref="GetDignityLoss"/></returns>
         public short GetDeathDignityLoss(byte level)
         {
-            return level < Constants.MinDeathDignityLossLevel ? (short)0 : GetDignityLoss(level);
+            return GetDignityLoss(level);
         }
 
         /// <summary>
@@ -120,6 +120,12 @@ namespace NosCore.Algorithm.DignityService
         /// <inheritdoc />
         public bool GivesDignity(byte level, byte monsterLevel) =>
             level > Constants.MaxLevelWithoutKillDignity && level < monsterLevel;
+
+        /// <inheritdoc />
+        public bool CanGainDignity(byte level) => level >= Constants.MinDignityGainLevel;
+
+        /// <inheritdoc />
+        public short QuestGain => Constants.QuestDignity;
 
         /// <inheritdoc />
         public short GetTimeSpaceGain(bool firstClear) => firstClear ? Constants.FirstClearDignity : Constants.RepeatClearDignity;

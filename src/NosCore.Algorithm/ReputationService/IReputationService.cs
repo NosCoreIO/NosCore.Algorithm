@@ -41,5 +41,13 @@ namespace NosCore.Algorithm.ReputationService
         /// <param name="monsterLevel">The level of the monster</param>
         /// <returns>The reputation earned</returns>
         long GetMonsterKillReputation(byte monsterLevel);
+
+        /// <summary>
+        /// Gets the reputation a player earns for clearing a time-space again
+        /// </summary>
+        /// <param name="firstClearReputation">The reputation the first clear pays</param>
+        /// <param name="levelPenalty">The percentage of the score lost for being above the time-space's level, from 0 to 100</param>
+        /// <returns>A fifth of the first clear's reputation, or nothing when the player is far too high for it</returns>
+        long GetRepeatClearReputation(long firstClearReputation, byte levelPenalty);
     }
 }

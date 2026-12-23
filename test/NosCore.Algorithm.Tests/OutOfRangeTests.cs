@@ -71,9 +71,31 @@ namespace NosCore.Algorithm.Tests
         [DataRow((byte)10, (short)10)]
         [DataRow((byte)11, (short)11)]
         [DataRow((byte)99, (short)50)]
-        public void DyingCostsNoDignityBelowLevelTen(byte level, short loss)
+        public void DyingOrFailingCostsNoDignityBelowLevelTen(byte level, short loss)
         {
+            Assert.AreEqual(loss, new DignityService.DignityService().GetDignityLoss(level));
             Assert.AreEqual(loss, new DignityService.DignityService().GetDeathDignityLoss(level));
+        }
+
+        [TestMethod]
+        [DataRow((byte)1, false)]
+        [DataRow((byte)10, false)]
+        [DataRow((byte)11, true)]
+        [DataRow((byte)99, true)]
+        public void DignityIsGainedFromLevelElevenOn(byte level, bool gains)
+        {
+            Assert.AreEqual(gains, new DignityService.DignityService().CanGainDignity(level));
+        }
+
+        [TestMethod]
+        [DataRow(100L, (byte)0, 20L)]
+        [DataRow(100L, (byte)18, 20L)]
+        [DataRow(100L, (byte)67, 20L)]
+        [DataRow(100L, (byte)68, 0L)]
+        [DataRow(100L, (byte)100, 0L)]
+        public void ARepeatClearPaysAFifthUnlessThePlayerIsFarTooHigh(long firstClear, byte levelPenalty, long reputation)
+        {
+            Assert.AreEqual(reputation, new ReputationService.ReputationService().GetRepeatClearReputation(firstClear, levelPenalty));
         }
 
         [TestMethod]

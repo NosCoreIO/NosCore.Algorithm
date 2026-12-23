@@ -1,13 +1,13 @@
-# Dignity Loss Table
--  1 - Loss: 1 - On death: 0
--  2 - Loss: 2 - On death: 0
--  3 - Loss: 3 - On death: 0
--  4 - Loss: 4 - On death: 0
--  5 - Loss: 5 - On death: 0
--  6 - Loss: 6 - On death: 0
--  7 - Loss: 7 - On death: 0
--  8 - Loss: 8 - On death: 0
--  9 - Loss: 9 - On death: 0
+﻿# Dignity Loss Table
+-  1 - Loss: 0 - On death: 0
+-  2 - Loss: 0 - On death: 0
+-  3 - Loss: 0 - On death: 0
+-  4 - Loss: 0 - On death: 0
+-  5 - Loss: 0 - On death: 0
+-  6 - Loss: 0 - On death: 0
+-  7 - Loss: 0 - On death: 0
+-  8 - Loss: 0 - On death: 0
+-  9 - Loss: 0 - On death: 0
 - 10 - Loss: 10 - On death: 10
 - 11 - Loss: 11 - On death: 11
 - 12 - Loss: 12 - On death: 12
