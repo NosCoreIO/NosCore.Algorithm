@@ -103,7 +103,7 @@ jobs:
 
     - name: Upload Release Asset
       if: steps.check-tag.outputs.match == 'true'
-      uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3
+      uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3
       with:
         tag_name: ${{ steps.check-tag.outputs.version }}
         files: ${{ steps.build_artifact.outputs.ARTIFACT_PATH }}
