@@ -13,5 +13,8 @@ namespace NosCore.Algorithm.GambleService
 
         /// <inheritdoc />
         public double GetThreshold(sbyte rarity) => rarity is <= 0 or > Constants.MaxGambleRarity ? 0 : Threshold[rarity];
+
+        /// <inheritdoc />
+        public double BlessingAmuletMultiplier => Constants.BlessingAmuletMultiplier;
     }
 }

@@ -24,5 +24,21 @@ namespace NosCore.Algorithm.MateExperienceService
         /// <param name="level">The partner level</param>
         /// <returns>The experience required</returns>
         long GetPartnerExperience(byte level);
+
+        /// <summary>
+        /// Gets the experience a team pet earns when its owner defeats a monster
+        /// </summary>
+        /// <param name="killExperience">The experience the kill is worth</param>
+        /// <param name="bonusPercent">The extra experience, in percent</param>
+        /// <returns>The experience earned</returns>
+        long GetPetKillExperience(long killExperience, int bonusPercent);
+
+        /// <summary>
+        /// Gets the experience a team partner earns when its owner defeats a monster
+        /// </summary>
+        /// <param name="killExperience">The experience the kill is worth</param>
+        /// <param name="bonusPercent">The extra experience, in percent</param>
+        /// <returns>The experience earned</returns>
+        long GetPartnerKillExperience(long killExperience, int bonusPercent);
     }
 }

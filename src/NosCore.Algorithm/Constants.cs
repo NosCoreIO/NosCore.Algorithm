@@ -77,6 +77,51 @@ namespace NosCore.Algorithm
         internal const long BazaarMaxPriceWithoutMedal = 1_000_000;
         internal const long PvpReputationProtection = 50_000;
         internal const long PvpReputationLossPerLevel = 50;
+        internal const byte JobCreationLevel = 56;
+        internal const byte MartialArtistCreationLevel = 81;
+        internal const byte OpenClassCreationLevel = 80;
+        internal const byte MateFoodLevelGap = 5;
+        internal const byte TalentArenaLevelGap = 5;
+        internal const byte MinRuneCarvingWeaponLevel = 80;
+        internal const double SparedRuneMaterialsRate = 0.5;
+        internal const byte PartyBonusDamagePercent = 11;
+        internal const byte LateBlowExperienceDivisor = 3;
+        internal const byte FairyKillExperience = 1;
+        internal const byte MaxLevelWithoutFamilyExperience = 20;
+        // A history trace holds experience lines of 1 000, 5 000, 10 000, 50 000 and 100 000 only, and
+        // none of 600, 800 or 1 200 beside its level 30, 40 and 60 lines, so this amount is suspect.
+        internal const byte FamilyExperiencePerLevel = 20;
+        internal const byte FamilyExperienceBoost = 2;
+        internal const int ReputationShopRollRange = 100;
+        internal const double BlessingAmuletMultiplier = 1.1;
+        internal const byte MaxSpeedOnFoot = 59;
+        internal const byte MateTrainingRate = 10;
+        internal const byte TimeSpaceRoomClearedPoints = 50;
+        internal const short FirstClearDignity = 100;
+        internal const short RepeatClearDignity = 50;
+        internal const short LoserModeDignityCost = 10;
+        internal const short MaxLoyalty = 3000;
+        internal const short NewMateLoyalty = 1000;
+        // No game source gives the loyalty gains and losses below; they are a best guess until measured.
+        internal const short FoodLoyaltyGain = 100;
+        internal const short MinilandLoyaltyGain = 100;
+        internal const byte HitLoyaltyLossRate = 2;
+        internal const short MinHitLoyaltyLoss = 1;
+        internal const short MaxHitLoyaltyLoss = 5;
+        internal const short KnockOutLoyaltyLoss = 50;
+        internal const int GlacernonFullProgress = 10_000;
+        internal const int GlacernonPlayerKillProgress = 100;
+        // No packet trace shows the bar moving after a monster kill, so this weight is a guess.
+        internal const int GlacernonMonsterKillProgress = 5;
+        internal const int GlacernonPointsPerKill = 2;
+        internal const int GlacernonPointsLostPerDeath = 1;
+        internal const byte GlacernonPointsLevelGap = 10;
+        internal const long DailyMinilandPoints = 2_000;
+        internal const int MinilandReputationPerVisit = 2;
+        internal const long MinigameRewardCost = 100;
+        internal const int MinigameDurabilityCost = 10;
+        internal const int MinigameDurabilityCostPerLevel = 5;
+        internal const int MinMinigameCouponRepair = 300;
         internal static readonly int ClassCount = Enum.GetNames(typeof(CharacterClassType)).Length;
     }
 }

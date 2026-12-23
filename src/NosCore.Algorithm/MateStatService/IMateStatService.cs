@@ -84,5 +84,10 @@ namespace NosCore.Algorithm.MateStatService
         /// Gets the highest attack or defence upgrade a pet reaches by training
         /// </summary>
         byte MaxTrainingLevel { get; }
+
+        /// <summary>
+        /// Gets the chance, in percent, that a blow traded with a training dummy raises a pet
+        /// </summary>
+        byte TrainingRate { get; }
     }
 }

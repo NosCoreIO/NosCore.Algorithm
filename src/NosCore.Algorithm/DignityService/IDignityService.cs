@@ -63,5 +63,17 @@ namespace NosCore.Algorithm.DignityService
         /// <param name="monsterLevel">The killed monster's level</param>
         /// <returns>Whether the kill restores dignity</returns>
         bool GivesDignity(byte level, byte monsterLevel);
+
+        /// <summary>
+        /// Gets the dignity a cleared time-space gives back
+        /// </summary>
+        /// <param name="firstClear">Whether the character had never cleared it before</param>
+        /// <returns>The dignity gained</returns>
+        short GetTimeSpaceGain(bool firstClear);
+
+        /// <summary>
+        /// Gets the dignity entering a time-space in loser mode costs
+        /// </summary>
+        short LoserModeCost { get; }
     }
 }

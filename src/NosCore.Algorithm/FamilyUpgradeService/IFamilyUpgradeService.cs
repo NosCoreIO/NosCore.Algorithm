@@ -24,5 +24,10 @@ namespace NosCore.Algorithm.FamilyUpgradeService
         /// <param name="level">The member upgrade level, 0 before any upgrade</param>
         /// <returns>The maximum number of members</returns>
         byte GetMemberLimit(byte level);
+
+        /// <summary>
+        /// Gets the highest level of a capacity upgrade
+        /// </summary>
+        byte MaxLevel { get; }
     }
 }

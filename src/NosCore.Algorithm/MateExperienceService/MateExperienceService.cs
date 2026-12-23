@@ -20,6 +20,9 @@ namespace NosCore.Algorithm.MateExperienceService
     {
         private const int PetDivisor = 20;
         private const int PartnerDivisor = 5;
+        private const int KillShareDivisor = 16;
+        private const int PetKillShare = 1;
+        private const int PartnerKillShare = 3;
 
         private readonly ExperienceService.ExperienceService _playerExperience = new();
 
@@ -43,9 +46,18 @@ namespace NosCore.Algorithm.MateExperienceService
             return At(level) / PartnerDivisor;
         }
 
+        private static long KillShare(long experience, int share, int bonusPercent) =>
+            experience * share * (100 + bonusPercent) / (100 * KillShareDivisor);
+
         private long At(byte level)
         {
             return _playerExperience.GetExperience(Math.Clamp(level, (byte)1, Constants.MaxMateLevel));
         }
+
+        /// <inheritdoc />
+        public long GetPetKillExperience(long killExperience, int bonusPercent) => KillShare(killExperience, PetKillShare, bonusPercent);
+
+        /// <inheritdoc />
+        public long GetPartnerKillExperience(long killExperience, int bonusPercent) => KillShare(killExperience, PartnerKillShare, bonusPercent);
     }
 }

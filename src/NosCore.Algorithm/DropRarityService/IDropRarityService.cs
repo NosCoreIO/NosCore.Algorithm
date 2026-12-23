@@ -22,5 +22,17 @@ namespace NosCore.Algorithm.DropRarityService
         /// <param name="roll">The roll, in [0, <see cref="RollRange"/>)</param>
         /// <returns>The rarity, from -2 to 7; a roll above every threshold keeps rarity 0</returns>
         sbyte GetRarity(double roll);
+
+        /// <summary>
+        /// Gets the exclusive upper bound of the roll for equipment bought with reputation
+        /// </summary>
+        int ReputationShopRollRange { get; }
+
+        /// <summary>
+        /// Gets the rarity of equipment bought with reputation
+        /// </summary>
+        /// <param name="roll">The roll, in [0, <see cref="ReputationShopRollRange"/>)</param>
+        /// <returns>The rarity, from 1 to 7</returns>
+        sbyte GetReputationShopRarity(int roll);
     }
 }

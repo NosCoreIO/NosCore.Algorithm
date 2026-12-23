@@ -4,6 +4,8 @@
 // |_|\__|\__/ |___/ \__/\__/|_|_\___|
 // -----------------------------------
 
+using NosCore.Shared.Enumerations;
+
 namespace NosCore.Algorithm.LevelRequirementService
 {
     /// <summary>
@@ -23,5 +25,23 @@ namespace NosCore.Algorithm.LevelRequirementService
 
         /// <inheritdoc />
         public byte ComplimentLevel => Constants.MinComplimentLevel;
+
+        /// <inheritdoc />
+        public byte GetCreationLevel(CharacterClassType characterClass, bool allClassesOpen) => characterClass switch
+        {
+            CharacterClassType.Adventurer => 1,
+            _ when allClassesOpen => Constants.OpenClassCreationLevel,
+            CharacterClassType.MartialArtist => Constants.MartialArtistCreationLevel,
+            _ => Constants.JobCreationLevel
+        };
+
+        /// <inheritdoc />
+        public bool CanFeedPet(byte petLevel, byte ownerLevel) => petLevel + Constants.MateFoodLevelGap < ownerLevel;
+
+        /// <inheritdoc />
+        public bool CanFeedPartner(byte partnerLevel, byte ownerLevel) => partnerLevel + Constants.MateFoodLevelGap <= ownerLevel;
+
+        /// <inheritdoc />
+        public byte TalentArenaLevelGap => Constants.TalentArenaLevelGap;
     }
 }

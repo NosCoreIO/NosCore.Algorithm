@@ -1137,6 +1137,17 @@ namespace NosCore.Algorithm.Tests
             resultBuilder.AppendLine($"- Martial artist creation - A level {levelRequirementService.MartialArtistAccountLevel} character on the account");
             resultBuilder.AppendLine($"- Compliments - Level {levelRequirementService.ComplimentLevel}");
             resultBuilder.AppendLine($"- Pet training - Up to +{mateStatService.MaxTrainingLevel}");
+            resultBuilder.AppendLine($"- Pet training - {mateStatService.TrainingRate}% chance a blow raises it");
+            resultBuilder.AppendLine($"- Pet level-up food - Up to {99 - levels.Last(level => levelRequirementService.CanFeedPet(level, 99))} levels below the owner");
+            resultBuilder.AppendLine($"- Partner level-up food - Up to {99 - levels.Last(level => levelRequirementService.CanFeedPartner(level, 99))} levels below the owner");
+            resultBuilder.AppendLine($"- Arena of Talents - Teams and opponents within {levelRequirementService.TalentArenaLevelGap} levels");
+            resultBuilder.AppendLine($"- Rune carving - Level {new RuneCarvingService.RuneCarvingService().MinWeaponLevel} main weapon, a failure under a scroll spares the materials {new RuneCarvingService.RuneCarvingService().SparedMaterialsRate * 100}% of the time");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Creation level");
+            foreach (var characterClass in Enum.GetValues<CharacterClassType>())
+            {
+                resultBuilder.AppendLine($"- {characterClass} - Level {levelRequirementService.GetCreationLevel(characterClass, false)}, {levelRequirementService.GetCreationLevel(characterClass, true)} when every class is open");
+            }
 
             return Verify(resultBuilder.ToString(), "md");
         }
@@ -1546,6 +1557,144 @@ namespace NosCore.Algorithm.Tests
             {
                 resultBuilder.AppendLine($"- Dodge {dodge}: {service.GetDodgeChance(dodge, 100):0.##}");
             }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task ElementDocumentation()
+        {
+            var elementService = new ElementService.ElementService();
+            string[] elements = ["None", "Fire", "Water", "Light", "Shadow"];
+
+            var resultBuilder = new StringBuilder("# Element Multiplier Table");
+            resultBuilder.AppendLine();
+            for (byte attack = 0; attack < elements.Length; attack++)
+            {
+                resultBuilder.AppendLine($"- {elements[attack]} attack - {string.Join(", ", elements.Select((target, index) => $"{target}: {elementService.GetMultiplier(attack, (byte)index)}"))}");
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task PartyBonusDocumentation()
+        {
+            var shares = new ExperienceShareService.ExperienceShareService();
+
+            var resultBuilder = new StringBuilder("# Party Experience Bonus Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"- A member counts from {Enumerable.Range(0, 101).First(percent => shares.CountsForPartyBonus(percent, 100))}% of the monster's HP");
+            resultBuilder.AppendLine($"- First blow landed by somebody else - Experience divided by {shares.LateBlowDivisor}");
+            for (var fighters = 0; fighters <= 4; fighters++)
+            {
+                resultBuilder.AppendLine($"- {fighters} member(s) counting - x{shares.GetPartyBonus(fighters)}");
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task KillExperienceDocumentation()
+        {
+            var mates = new MateExperienceService.MateExperienceService();
+            var families = new FamilyExperienceService.FamilyExperienceService();
+
+            var resultBuilder = new StringBuilder("# Shared Experience Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"- Fairy - {new FairyExperienceService.FairyExperienceService().KillExperience} for each kill");
+            foreach (var bonus in new[] { 0, 50, 100 })
+            {
+                resultBuilder.AppendLine($"- Kill worth 1600 with a {bonus}% bonus - Pet: {mates.GetPetKillExperience(1600, bonus)}, partner: {mates.GetPartnerKillExperience(1600, bonus)}");
+            }
+
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Family experience when a member reaches a level");
+            resultBuilder.AppendLine($"A boost multiplies it by {families.BoostMultiplier}. Every other level gives none.");
+            foreach (var level in Enumerable.Range(1, 99).Select(level => (byte)level).Where(level => families.GetLevelUpExperience(level) > 0))
+            {
+                resultBuilder.AppendLine($"- Level {level} - {families.GetLevelUpExperience(level)}");
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task ReputationShopRarityDocumentation()
+        {
+            var service = new DropRarityService.DropRarityService();
+
+            var resultBuilder = new StringBuilder("# Reputation Shop Rarity Table");
+            resultBuilder.AppendLine();
+            foreach (var share in Enumerable.Range(0, service.ReputationShopRollRange).GroupBy(service.GetReputationShopRarity).OrderBy(group => group.Key))
+            {
+                resultBuilder.AppendLine($"- Rarity {share.Key}: {share.Count()}%");
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task LoyaltyDocumentation()
+        {
+            var loyalty = new LoyaltyService.LoyaltyService();
+
+            var resultBuilder = new StringBuilder("# Loyalty Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"- Highest: {loyalty.MaxLoyalty}, new mate: {loyalty.NewMateLoyalty}");
+            resultBuilder.AppendLine($"- Meal: +{loyalty.FoodGain}, rest in the Miniland: +{loyalty.MinilandGain}");
+            resultBuilder.AppendLine($"- Hit taken: {loyalty.HitLossRate}% chance of -{loyalty.MinHitLoss} to -{loyalty.MaxHitLoss}, knocked out: -{loyalty.KnockOutLoss}");
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task GlacernonWarDocumentation()
+        {
+            var war = new GlacernonWarService.GlacernonWarService();
+
+            var resultBuilder = new StringBuilder("# Glacernon War Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"- Full bar: {war.FullProgress}, defeated player: +{war.PlayerKillProgress}, defeated monster: +{war.MonsterKillProgress}");
+            resultBuilder.AppendLine($"- Contribution points: +{war.PointsPerKill} for a player up to {Enumerable.Range(0, 99).Last(gap => war.GivesPoints(99, (byte)(99 - gap)))} levels away, -{war.PointsLostPerDeath} for a defeat");
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task MinilandPointDocumentation()
+        {
+            var points = new MinilandPointService.MinilandPointService();
+
+            var resultBuilder = new StringBuilder("# Miniland Point Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"- Points after the daily reset: {points.DailyPoints}");
+            resultBuilder.AppendLine($"- Reputation for each visit: {points.ReputationPerVisit}");
+            resultBuilder.AppendLine($"- Durability missing before a coupon repairs: {points.MinCouponRepair}");
+            foreach (var reduction in new[] { -50, 0, 25, 100, 120 })
+            {
+                resultBuilder.AppendLine($"- Reward cost with a {reduction}% reduction: {points.GetRewardCost(reduction)}");
+            }
+
+            for (byte level = 0; level <= 5; level++)
+            {
+                resultBuilder.AppendLine($"- Durability lost for a level {level} reward: {points.GetDurabilityCost(level)}");
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task FlatBonusDocumentation()
+        {
+            var dignity = new DignityService.DignityService();
+
+            var resultBuilder = new StringBuilder("# Flat Bonus Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine($"- Time-space dignity - First clear: +{dignity.GetTimeSpaceGain(true)}, later clears: +{dignity.GetTimeSpaceGain(false)}, loser mode: -{dignity.LoserModeCost}");
+            resultBuilder.AppendLine($"- Time-space room cleared - {new TimeSpaceScoreService.TimeSpaceScoreService().RoomClearedPoints} points");
+            resultBuilder.AppendLine($"- Blessing amulet - Gamble thresholds x{new GambleService.GambleService().BlessingAmuletMultiplier}");
+            resultBuilder.AppendLine($"- Highest speed on foot - {new SpeedService.SpeedService().MaxSpeedOnFoot}");
 
             return Verify(resultBuilder.ToString(), "md");
         }

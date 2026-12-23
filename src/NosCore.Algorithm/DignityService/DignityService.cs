@@ -120,5 +120,11 @@ namespace NosCore.Algorithm.DignityService
         /// <inheritdoc />
         public bool GivesDignity(byte level, byte monsterLevel) =>
             level > Constants.MaxLevelWithoutKillDignity && level < monsterLevel;
+
+        /// <inheritdoc />
+        public short GetTimeSpaceGain(bool firstClear) => firstClear ? Constants.FirstClearDignity : Constants.RepeatClearDignity;
+
+        /// <inheritdoc />
+        public short LoserModeCost => Constants.LoserModeDignityCost;
     }
 }
