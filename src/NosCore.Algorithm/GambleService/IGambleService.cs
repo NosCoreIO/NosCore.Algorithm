@@ -27,5 +27,10 @@ namespace NosCore.Algorithm.GambleService
         /// <param name="rarity">The rarity, from 1 to <see cref="MaxRarity"/></param>
         /// <returns>The threshold, 0 for a rarity the gamble never gives</returns>
         double GetThreshold(sbyte rarity);
+
+        /// <summary>
+        /// Gets the multiplier a blessing amulet applies to every threshold
+        /// </summary>
+        double BlessingAmuletMultiplier { get; }
     }
 }

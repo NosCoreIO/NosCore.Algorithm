@@ -137,5 +137,11 @@ namespace NosCore.Algorithm.RuneCarvingService
         };
 
         private static bool IsArmorRune(RuneType rune) => (short)rune > FirstArmorRune;
+
+        /// <inheritdoc />
+        public byte MinWeaponLevel => Constants.MinRuneCarvingWeaponLevel;
+
+        /// <inheritdoc />
+        public double SparedMaterialsRate => Constants.SparedRuneMaterialsRate;
     }
 }

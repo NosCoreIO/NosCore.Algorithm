@@ -4,6 +4,8 @@
 // |_|\__|\__/ |___/ \__/\__/|_|_\___|
 // -----------------------------------
 
+using NosCore.Shared.Enumerations;
+
 namespace NosCore.Algorithm.LevelRequirementService
 {
     /// <summary>
@@ -35,5 +37,34 @@ namespace NosCore.Algorithm.LevelRequirementService
         /// Gets the level from which a character can compliment others
         /// </summary>
         byte ComplimentLevel { get; }
+
+        /// <summary>
+        /// Gets the level a new character starts at
+        /// </summary>
+        /// <param name="characterClass">The class it is created with</param>
+        /// <param name="allClassesOpen">Whether the server lets every class be created from the start</param>
+        /// <returns>The starting level</returns>
+        byte GetCreationLevel(CharacterClassType characterClass, bool allClassesOpen);
+
+        /// <summary>
+        /// Tells whether level-up food still raises a pet
+        /// </summary>
+        /// <param name="petLevel">The pet's level</param>
+        /// <param name="ownerLevel">The owner's level</param>
+        /// <returns>Whether the pet can eat it</returns>
+        bool CanFeedPet(byte petLevel, byte ownerLevel);
+
+        /// <summary>
+        /// Tells whether level-up food still raises a partner
+        /// </summary>
+        /// <param name="partnerLevel">The partner's level</param>
+        /// <param name="ownerLevel">The owner's level</param>
+        /// <returns>Whether the partner can eat it</returns>
+        bool CanFeedPartner(byte partnerLevel, byte ownerLevel);
+
+        /// <summary>
+        /// Gets the widest gap between the levels of an Arena of Talents team, and between the average levels of two teams that meet
+        /// </summary>
+        byte TalentArenaLevelGap { get; }
     }
 }

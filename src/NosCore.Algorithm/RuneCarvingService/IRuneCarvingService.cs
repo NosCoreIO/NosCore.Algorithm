@@ -102,5 +102,15 @@ namespace NosCore.Algorithm.RuneCarvingService
         /// <param name="characterLevel">The level of the attacker</param>
         /// <returns>The damage</returns>
         int GetPowerDamage(RuneType rune, byte characterLevel);
+
+        /// <summary>
+        /// Gets the level from which a main weapon can be carved; champion gear can be whatever its level
+        /// </summary>
+        byte MinWeaponLevel { get; }
+
+        /// <summary>
+        /// Gets the chance that a carving that fails under a scroll spares its materials
+        /// </summary>
+        double SparedMaterialsRate { get; }
     }
 }

@@ -19,5 +19,10 @@ namespace NosCore.Algorithm.SpeedService
         /// <param name="entityClass">The character class type</param>
         /// <returns>The base speed value</returns>
         byte GetSpeed(CharacterClassType entityClass);
+
+        /// <summary>
+        /// Gets the highest speed anyone reaches on foot
+        /// </summary>
+        byte MaxSpeedOnFoot { get; }
     }
 }

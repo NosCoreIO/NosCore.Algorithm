@@ -55,5 +55,8 @@ namespace NosCore.Algorithm.MateStatService
 
         /// <inheritdoc />
         public byte MaxTrainingLevel => Constants.MaxMateTrainingLevel;
+
+        /// <inheritdoc />
+        public byte TrainingRate => Constants.MateTrainingRate;
     }
 }

@@ -37,5 +37,8 @@ namespace NosCore.Algorithm.SpeedService
         {
             return _data[entityClass];
         }
+
+        /// <inheritdoc />
+        public byte MaxSpeedOnFoot => Constants.MaxSpeedOnFoot;
     }
 }

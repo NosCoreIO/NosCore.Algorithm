@@ -28,5 +28,8 @@ namespace NosCore.Algorithm.FamilyUpgradeService
         {
             return MemberLimits[Math.Min(level, Constants.MaxFamilyUpgradeLevel)];
         }
+
+        /// <inheritdoc />
+        public byte MaxLevel => Constants.MaxFamilyUpgradeLevel;
     }
 }

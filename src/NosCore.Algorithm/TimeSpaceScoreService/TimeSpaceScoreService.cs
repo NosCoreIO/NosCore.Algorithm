@@ -31,5 +31,8 @@ namespace NosCore.Algorithm.TimeSpaceScoreService
             return points + Constants.TimeSpacePointsPerPercentOfClockLeft
                 * Math.Clamp(percentOfClockLeft, 0, Constants.MaxTimeSpacePercentOfClockLeft);
         }
+
+        /// <inheritdoc />
+        public int RoomClearedPoints => Constants.TimeSpaceRoomClearedPoints;
     }
 }

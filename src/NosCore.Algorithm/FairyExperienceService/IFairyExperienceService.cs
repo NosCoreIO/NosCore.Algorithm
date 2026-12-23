@@ -17,5 +17,10 @@ namespace NosCore.Algorithm.FairyExperienceService
         /// <param name="level">The fairy level</param>
         /// <returns>The experience required</returns>
         int GetFairyExperience(byte level);
+
+        /// <summary>
+        /// Gets the experience a worn fairy earns for one kill
+        /// </summary>
+        int KillExperience { get; }
     }
 }

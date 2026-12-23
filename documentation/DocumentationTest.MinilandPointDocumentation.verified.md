@@ -1,0 +1,15 @@
+﻿# Miniland Point Table
+- Points after the daily reset: 2000
+- Reputation for each visit: 2
+- Durability missing before a coupon repairs: 300
+- Reward cost with a -50% reduction: 150
+- Reward cost with a 0% reduction: 100
+- Reward cost with a 25% reduction: 75
+- Reward cost with a 100% reduction: 0
+- Reward cost with a 120% reduction: 0
+- Durability lost for a level 0 reward: 10
+- Durability lost for a level 1 reward: 15
+- Durability lost for a level 2 reward: 20
+- Durability lost for a level 3 reward: 25
+- Durability lost for a level 4 reward: 30
+- Durability lost for a level 5 reward: 35

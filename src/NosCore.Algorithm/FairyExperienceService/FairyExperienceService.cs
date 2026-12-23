@@ -34,5 +34,8 @@ namespace NosCore.Algorithm.FairyExperienceService
         {
             return _fairyXpData[level];
         }
+
+        /// <inheritdoc />
+        public int KillExperience => Constants.FairyKillExperience;
     }
 }

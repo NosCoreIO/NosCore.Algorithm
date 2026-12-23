@@ -34,5 +34,12 @@ namespace NosCore.Algorithm.FamilyExperienceService
         {
             return level >= 1 && level <= FamilyXpData.Length ? FamilyXpData[level - 1] : uint.MaxValue;
         }
+
+        /// <inheritdoc />
+        public int GetLevelUpExperience(byte level) =>
+            level > Constants.MaxLevelWithoutFamilyExperience && level % 10 == 0 ? level * Constants.FamilyExperiencePerLevel : 0;
+
+        /// <inheritdoc />
+        public int BoostMultiplier => Constants.FamilyExperienceBoost;
     }
 }

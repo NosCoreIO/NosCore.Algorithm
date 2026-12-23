@@ -31,5 +31,10 @@ namespace NosCore.Algorithm.TimeSpaceScoreService
         /// <param name="percentOfClockLeft">The whole percent of the clock left when the run ended, 0 for a run without a clock</param>
         /// <returns>The points before the level penalty</returns>
         int GetClearPoints(int runningScore, bool allMonstersKilled, bool allRoomsExplored, bool allNpcsKept, int percentOfClockLeft);
+
+        /// <summary>
+        /// Gets the points clearing a room adds to the running score
+        /// </summary>
+        int RoomClearedPoints { get; }
     }
 }
