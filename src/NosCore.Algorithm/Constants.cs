@@ -17,6 +17,9 @@ namespace NosCore.Algorithm
         internal const byte MaxMateTrainingLevel = 10;
         internal const byte MinMonsterLevelForFullJobExperience = 70;
         internal const byte MaxLevelGapForFairyExperience = 15;
+        internal const byte MaxGenerousGoldMonsterLevel = 31;
+        internal const double GenerousGoldDropChance = 0.5;
+        internal const double GoldDropChance = 0.03;
         internal const byte MaxEasyCaptureLevel = 19;
         internal const byte EasyCaptureRate = 90;
         internal const byte CaptureRate = 50;

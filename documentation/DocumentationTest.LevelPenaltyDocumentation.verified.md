@@ -1,4 +1,4 @@
-# Level Penalty Table
+﻿# Level Penalty Table
 - Player  -5 level(s) above the monster - XP: x1 Gold: x1
 - Player  -4 level(s) above the monster - XP: x1 Gold: x1
 - Player  -3 level(s) above the monster - XP: x1 Gold: x1
@@ -59,3 +59,49 @@
 - Monster level 35 - Yes
 - Monster level 65 - Yes
 - Monster level 66 - No
+
+## Champion experience of a champion level 30 player's kill
+- Monster champion level 9 - Champion XP: x0
+- Monster champion level 10 - Champion XP: x0
+- Monster champion level 11 - Champion XP: x0.1
+- Monster champion level 12 - Champion XP: x0.1
+- Monster champion level 13 - Champion XP: x0.1
+- Monster champion level 14 - Champion XP: x0.1
+- Monster champion level 15 - Champion XP: x0.1
+- Monster champion level 16 - Champion XP: x0.1
+- Monster champion level 17 - Champion XP: x0.1
+- Monster champion level 18 - Champion XP: x0.1
+- Monster champion level 19 - Champion XP: x0.1
+- Monster champion level 20 - Champion XP: x0.2
+- Monster champion level 21 - Champion XP: x0.3
+- Monster champion level 22 - Champion XP: x0.4
+- Monster champion level 23 - Champion XP: x0.5
+- Monster champion level 24 - Champion XP: x0.7
+- Monster champion level 25 - Champion XP: x0.9
+- Monster champion level 26 - Champion XP: x1
+- Monster champion level 27 - Champion XP: x1
+- Monster champion level 28 - Champion XP: x1
+- Monster champion level 29 - Champion XP: x1
+- Monster champion level 30 - Champion XP: x1
+- Monster champion level 31 - Champion XP: x1
+- Monster champion level 32 - Champion XP: x1
+- Monster champion level 33 - Champion XP: x1
+- Monster champion level 34 - Champion XP: x1
+- Monster champion level 35 - Champion XP: x1
+- Monster champion level 36 - Champion XP: x1
+- Monster champion level 37 - Champion XP: x0.9
+- Monster champion level 38 - Champion XP: x0.7
+- Monster champion level 39 - Champion XP: x0.5
+- Monster champion level 40 - Champion XP: x0.3
+- Monster champion level 41 - Champion XP: x0.1
+- Monster champion level 42 - Champion XP: x0.1
+- Monster champion level 43 - Champion XP: x0.1
+- Monster champion level 44 - Champion XP: x0.1
+- Monster champion level 45 - Champion XP: x0.1
+- Monster champion level 46 - Champion XP: x0.1
+- Monster champion level 47 - Champion XP: x0.1
+- Monster champion level 48 - Champion XP: x0.1
+- Monster champion level 49 - Champion XP: x0.1
+- Monster champion level 50 - Champion XP: x0
+- Monster champion level 51 - Champion XP: x0
+- Monster without a champion level - Champion XP: x1

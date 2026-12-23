@@ -51,5 +51,33 @@ namespace NosCore.Algorithm.LevelPenaltyService
         /// <inheritdoc />
         public bool GivesFairyExperience(byte playerLevel, byte monsterLevel) =>
             Math.Abs(playerLevel - monsterLevel) <= Constants.MaxLevelGapForFairyExperience;
+
+        /// <inheritdoc />
+        public double GetHeroLevelPenalty(byte playerHeroLevel, byte monsterHeroLevel)
+        {
+            if (monsterHeroLevel == 0)
+            {
+                return 1;
+            }
+
+            return (playerHeroLevel - monsterHeroLevel) switch
+            {
+                <= -20 => 0,
+                <= -11 => 0.1,
+                -10 => 0.3,
+                -9 => 0.5,
+                -8 => 0.7,
+                -7 => 0.9,
+                <= 4 => 1,
+                5 => 0.9,
+                6 => 0.7,
+                7 => 0.5,
+                8 => 0.4,
+                9 => 0.3,
+                10 => 0.2,
+                <= 19 => 0.1,
+                _ => 0
+            };
+        }
     }
 }
