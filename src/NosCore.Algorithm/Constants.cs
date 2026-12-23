@@ -14,6 +14,7 @@ namespace NosCore.Algorithm
         internal const byte MinComplimentLevel = 31;
         internal const byte MaxFreeRevivalLevel = 20;
         internal const byte MaxLevelWithoutKillDignity = 20;
+        internal const byte MinDignityGainLevel = 11;
         internal const byte MaxMateTrainingLevel = 10;
         internal const byte MinMonsterLevelForFullJobExperience = 70;
         internal const byte MaxLevelGapForFairyExperience = 15;
@@ -48,7 +49,7 @@ namespace NosCore.Algorithm
         internal const byte MaxPartnerAgility = 100;
         internal const short MaxDignityLoss = 50;
         // Deaths up to level 9 cost no dignity and from level 11 they do; level 10 is assumed to cost it.
-        internal const byte MinDeathDignityLossLevel = 10;
+        internal const byte MinDignityLossLevel = 10;
         internal const byte TimeSpacePenaltyPerLevel = 2;
         internal const byte MaxTimeSpacePenalty = 100;
         internal const byte TimeSpaceKillPointsAtSameLevel = 3;
@@ -97,9 +98,13 @@ namespace NosCore.Algorithm
         internal const byte MaxSpeedOnFoot = 59;
         internal const byte MateTrainingRate = 10;
         internal const byte TimeSpaceRoomClearedPoints = 50;
+        internal const short QuestDignity = 50;
         internal const short FirstClearDignity = 100;
         internal const short RepeatClearDignity = 50;
         internal const short LoserModeDignityCost = 10;
+        internal const byte RepeatClearReputationPercent = 20;
+        // The reputation is known to be paid at 18 and gone at 68; the exact limit in between is not known.
+        internal const byte MinPenaltyWithoutRepeatReputation = 68;
         internal const short MaxLoyalty = 3000;
         internal const short NewMateLoyalty = 1000;
         // No game source gives the loyalty gains and losses below; they are a best guess until measured.

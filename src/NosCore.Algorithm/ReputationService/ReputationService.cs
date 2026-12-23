@@ -117,5 +117,13 @@ namespace NosCore.Algorithm.ReputationService
         {
             return monsterLevel / 3;
         }
+
+        /// <inheritdoc />
+        public long GetRepeatClearReputation(long firstClearReputation, byte levelPenalty)
+        {
+            return levelPenalty < Constants.MinPenaltyWithoutRepeatReputation
+                ? firstClearReputation * Constants.RepeatClearReputationPercent / 100
+                : 0;
+        }
     }
 }

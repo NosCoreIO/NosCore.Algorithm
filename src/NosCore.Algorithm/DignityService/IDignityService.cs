@@ -31,14 +31,14 @@ namespace NosCore.Algorithm.DignityService
         /// Gets the dignity lost on dying or failing a time-space
         /// </summary>
         /// <param name="level">The character's level</param>
-        /// <returns>The dignity lost, equal to the level up to a cap</returns>
+        /// <returns>The dignity lost: nothing below level 10, otherwise equal to the level up to a cap</returns>
         short GetDignityLoss(byte level);
 
         /// <summary>
         /// Gets the dignity lost on dying on a normal map, which costs nothing at low levels
         /// </summary>
         /// <param name="level">The character's level</param>
-        /// <returns>The dignity lost: nothing below level 10, otherwise the same as <see cref="GetDignityLoss"/></returns>
+        /// <returns>The dignity lost, the same as <see cref="GetDignityLoss"/></returns>
         short GetDeathDignityLoss(byte level);
 
         /// <summary>
@@ -63,6 +63,18 @@ namespace NosCore.Algorithm.DignityService
         /// <param name="monsterLevel">The killed monster's level</param>
         /// <returns>Whether the kill restores dignity</returns>
         bool GivesDignity(byte level, byte monsterLevel);
+
+        /// <summary>
+        /// Tells whether completed quests and cleared time-spaces give dignity, which they start doing at level 11
+        /// </summary>
+        /// <param name="level">The character's level</param>
+        /// <returns>Whether the character can gain dignity from them</returns>
+        bool CanGainDignity(byte level);
+
+        /// <summary>
+        /// Gets the dignity a completed quest gives back
+        /// </summary>
+        short QuestGain { get; }
 
         /// <summary>
         /// Gets the dignity a cleared time-space gives back
