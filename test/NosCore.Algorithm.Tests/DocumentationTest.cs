@@ -1669,8 +1669,8 @@ namespace NosCore.Algorithm.Tests
             var resultBuilder = new StringBuilder("# Loyalty Table");
             resultBuilder.AppendLine();
             resultBuilder.AppendLine($"- Highest: {loyalty.MaxLoyalty}, new mate: {loyalty.NewMateLoyalty}");
-            resultBuilder.AppendLine($"- Meal: +{loyalty.FoodGain}, rest in the Miniland: +{loyalty.MinilandGain}");
-            resultBuilder.AppendLine($"- Hit taken: {loyalty.HitLossRate}% chance of -{loyalty.MinHitLoss} to -{loyalty.MaxHitLoss}, knocked out: -{loyalty.KnockOutLoss}");
+            resultBuilder.AppendLine($"- Meal: +{loyalty.FoodGain}, 10 seconds in a Miniland: +{loyalty.MinilandGain}");
+            resultBuilder.AppendLine($"- 10 seconds of a fight: -{loyalty.FightLoss}, knocked out: -{loyalty.KnockOutLoss}");
 
             return Verify(resultBuilder.ToString(), "md");
         }
