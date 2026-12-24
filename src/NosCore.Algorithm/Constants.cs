@@ -107,12 +107,10 @@ namespace NosCore.Algorithm
         internal const byte MinPenaltyWithoutRepeatReputation = 68;
         internal const short MaxLoyalty = 3000;
         internal const short NewMateLoyalty = 1000;
-        // No game source gives the loyalty gains and losses below; they are a best guess until measured.
+        // No game source gives the loyalty a meal gives; it is a best guess until measured.
         internal const short FoodLoyaltyGain = 100;
         internal const short MinilandLoyaltyGain = 100;
-        internal const byte HitLoyaltyLossRate = 2;
-        internal const short MinHitLoyaltyLoss = 1;
-        internal const short MaxHitLoyaltyLoss = 5;
+        internal const short FightLoyaltyLoss = 1;
         internal const short KnockOutLoyaltyLoss = 50;
         internal const int GlacernonFullProgress = 10_000;
         internal const int GlacernonPlayerKillProgress = 100;

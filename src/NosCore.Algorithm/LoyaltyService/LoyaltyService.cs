@@ -22,13 +22,7 @@ namespace NosCore.Algorithm.LoyaltyService
         public short MinilandGain => Constants.MinilandLoyaltyGain;
 
         /// <inheritdoc />
-        public byte HitLossRate => Constants.HitLoyaltyLossRate;
-
-        /// <inheritdoc />
-        public short MinHitLoss => Constants.MinHitLoyaltyLoss;
-
-        /// <inheritdoc />
-        public short MaxHitLoss => Constants.MaxHitLoyaltyLoss;
+        public short FightLoss => Constants.FightLoyaltyLoss;
 
         /// <inheritdoc />
         public short KnockOutLoss => Constants.KnockOutLoyaltyLoss;

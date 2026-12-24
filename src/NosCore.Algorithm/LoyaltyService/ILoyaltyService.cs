@@ -7,7 +7,7 @@
 namespace NosCore.Algorithm.LoyaltyService
 {
     /// <summary>
-    /// Service for the loyalty of pets and partners
+    /// Service for the loyalty of pets; a partner keeps what it has
     /// </summary>
     public interface ILoyaltyService
     {
@@ -27,27 +27,17 @@ namespace NosCore.Algorithm.LoyaltyService
         short FoodGain { get; }
 
         /// <summary>
-        /// Gets the loyalty a mate wins back each time its rest in the Miniland counts
+        /// Gets the loyalty a pet wins back every 10 seconds while its owner is in a Miniland
         /// </summary>
         short MinilandGain { get; }
 
         /// <summary>
-        /// Gets the chance, in percent, that a hit taken costs loyalty
+        /// Gets the loyalty a pet loses every 10 seconds while it fights
         /// </summary>
-        byte HitLossRate { get; }
+        short FightLoss { get; }
 
         /// <summary>
-        /// Gets the least loyalty such a hit costs
-        /// </summary>
-        short MinHitLoss { get; }
-
-        /// <summary>
-        /// Gets the most loyalty such a hit costs
-        /// </summary>
-        short MaxHitLoss { get; }
-
-        /// <summary>
-        /// Gets the loyalty being knocked out costs
+        /// Gets the loyalty being knocked out costs a pet
         /// </summary>
         short KnockOutLoss { get; }
     }

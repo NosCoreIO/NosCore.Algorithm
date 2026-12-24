@@ -1,4 +1,4 @@
 ﻿# Loyalty Table
 - Highest: 3000, new mate: 1000
-- Meal: +100, rest in the Miniland: +100
-- Hit taken: 2% chance of -1 to -5, knocked out: -50
+- Meal: +100, 10 seconds in a Miniland: +100
+- 10 seconds of a fight: -1, knocked out: -50
