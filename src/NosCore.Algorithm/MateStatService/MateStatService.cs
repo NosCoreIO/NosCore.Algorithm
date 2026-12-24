@@ -36,22 +36,15 @@ namespace NosCore.Algorithm.MateStatService
 
         /// <inheritdoc />
         public int GetMinimumDamage(byte race, byte level, MonsterAttackClass attackClass, MateGrowth growth) =>
-            MonsterCurves.MinimumDamage(race, level, level, attackClass, AttackGrowth(attackClass, growth));
+            MonsterCurves.MinimumDamage(race, level, level, attackClass, growth.ForAttack(attackClass));
 
         /// <inheritdoc />
         public int GetMaximumDamage(byte race, byte level, MonsterAttackClass attackClass, MateGrowth growth) =>
-            MonsterCurves.MaximumDamage(race, level, level, attackClass, AttackGrowth(attackClass, growth));
+            MonsterCurves.MaximumDamage(race, level, level, attackClass, growth.ForAttack(attackClass));
 
         /// <inheritdoc />
         public int GetHitRate(byte race, byte level, MonsterAttackClass attackClass, MateGrowth growth) =>
             MonsterCurves.HitRate(race, level, level, attackClass, growth.Ranged);
-
-        private static int AttackGrowth(MonsterAttackClass attackClass, MateGrowth growth) => attackClass switch
-        {
-            MonsterAttackClass.Ranged => growth.Ranged,
-            MonsterAttackClass.Magic => growth.Magic,
-            _ => growth.Melee,
-        };
 
         /// <inheritdoc />
         public byte MaxTrainingLevel => Constants.MaxMateTrainingLevel;

@@ -7,7 +7,7 @@
 namespace NosCore.Algorithm.MonsterStatService
 {
     /// <summary>
-    /// The race curves shared by monsters and pets. A pet adds its growth factor, in tenths per level above the
+    /// The race curves shared by monsters, pets and partners. A pet adds its growth factor, in tenths per level above the
     /// first, to the level share of each curve: half of it for the defences, all of it for dodge, damage and hit rate.
     /// </summary>
     internal static class MonsterCurves
@@ -18,6 +18,16 @@ namespace NosCore.Algorithm.MonsterStatService
         private const int WeaponMaximumDamagePerLevel = 5;
         private const int WeaponHitRatePerLevel = 4;
         private const int MagicHitRate = 70;
+
+        // What a level 0 weapon or armour is worth. The race constants below include it, so a partner wearing none loses it.
+        private const int ArmorCloseDefence = 10;
+        private const int ArmorDistanceDefence = 11;
+        private const int ArmorMagicDefence = 10;
+        private const int ArmorDodge = 20;
+        private const int WeaponMinimumDamage = 17;
+        private const int WeaponMaximumDamage = 23;
+        private const int WeaponHitRate = 16;
+
         private const int DefenceGrowthDivisor = 20;
         private const int AttackGrowthDivisor = 10;
 
@@ -63,19 +73,19 @@ namespace NosCore.Algorithm.MonsterStatService
                 new(0, 1, 0, 17), new(0, 1, 0, 23)),
         ];
 
-        public static int CloseDefence(byte race, byte level, byte armorLevel, int meleeGrowth = 0) =>
-            For(race).Close.At(level, meleeGrowth, DefenceGrowthDivisor) + (ArmorDefencePerLevel * armorLevel) + FloorDivide((2 * armorLevel) + 10, 25);
+        public static int CloseDefence(byte race, byte level, byte? armorLevel, int meleeGrowth = 0) =>
+            For(race).Close.At(level, meleeGrowth, DefenceGrowthDivisor) + (armorLevel is { } armor ? (ArmorDefencePerLevel * armor) + FloorDivide((2 * armor) + 10, 25) : -ArmorCloseDefence);
 
-        public static int DistanceDefence(byte race, byte level, byte armorLevel, int rangedGrowth = 0) =>
-            For(race).Distance.At(level, rangedGrowth, DefenceGrowthDivisor) + (ArmorDefencePerLevel * armorLevel) + FloorDivide((9 * armorLevel) + 20, 25);
+        public static int DistanceDefence(byte race, byte level, byte? armorLevel, int rangedGrowth = 0) =>
+            For(race).Distance.At(level, rangedGrowth, DefenceGrowthDivisor) + (armorLevel is { } armor ? (ArmorDefencePerLevel * armor) + FloorDivide((9 * armor) + 20, 25) : -ArmorDistanceDefence);
 
-        public static int MagicDefence(byte race, byte level, byte armorLevel, int magicGrowth = 0) =>
-            For(race).Magic.At(level, magicGrowth, DefenceGrowthDivisor) + (ArmorDefencePerLevel * armorLevel) + FloorDivide(armorLevel + 5, 25);
+        public static int MagicDefence(byte race, byte level, byte? armorLevel, int magicGrowth = 0) =>
+            For(race).Magic.At(level, magicGrowth, DefenceGrowthDivisor) + (armorLevel is { } armor ? (ArmorDefencePerLevel * armor) + FloorDivide(armor + 5, 25) : -ArmorMagicDefence);
 
-        public static int Dodge(byte race, byte level, byte armorLevel, int rangedGrowth = 0) =>
-            For(race).Dodge.At(level, rangedGrowth, AttackGrowthDivisor) + (ArmorDodgePerLevel * armorLevel);
+        public static int Dodge(byte race, byte level, byte? armorLevel, int rangedGrowth = 0) =>
+            For(race).Dodge.At(level, rangedGrowth, AttackGrowthDivisor) + (armorLevel is { } armor ? ArmorDodgePerLevel * armor : -ArmorDodge);
 
-        public static int MinimumDamage(byte race, byte level, byte weaponLevel, MonsterAttackClass attackClass, int growth = 0)
+        public static int MinimumDamage(byte race, byte level, byte? weaponLevel, MonsterAttackClass attackClass, int growth = 0)
         {
             var curves = For(race);
             var curve = attackClass switch
@@ -84,10 +94,10 @@ namespace NosCore.Algorithm.MonsterStatService
                 MonsterAttackClass.Magic => curves.MagicMinimum,
                 _ => curves.MeleeMinimum,
             };
-            return curve.At(level, growth, AttackGrowthDivisor) + (WeaponMinimumDamagePerLevel * weaponLevel) + WeaponUpgradeBonus(weaponLevel);
+            return curve.At(level, growth, AttackGrowthDivisor) + (weaponLevel is { } weapon ? (WeaponMinimumDamagePerLevel * weapon) + WeaponUpgradeBonus(weapon) : -WeaponMinimumDamage);
         }
 
-        public static int MaximumDamage(byte race, byte level, byte weaponLevel, MonsterAttackClass attackClass, int growth = 0)
+        public static int MaximumDamage(byte race, byte level, byte? weaponLevel, MonsterAttackClass attackClass, int growth = 0)
         {
             var curves = For(race);
             var curve = attackClass switch
@@ -96,17 +106,18 @@ namespace NosCore.Algorithm.MonsterStatService
                 MonsterAttackClass.Magic => curves.MagicMaximum,
                 _ => curves.MeleeMaximum,
             };
-            return curve.At(level, growth, AttackGrowthDivisor) + (WeaponMaximumDamagePerLevel * weaponLevel) - WeaponUpgradeBonus(weaponLevel);
+            return curve.At(level, growth, AttackGrowthDivisor) + (weaponLevel is { } weapon ? (WeaponMaximumDamagePerLevel * weapon) - WeaponUpgradeBonus(weapon) : -WeaponMaximumDamage);
         }
 
-        public static int HitRate(byte race, byte level, byte weaponLevel, MonsterAttackClass attackClass, int rangedGrowth = 0)
+        public static int HitRate(byte race, byte level, byte? weaponLevel, MonsterAttackClass attackClass, int rangedGrowth = 0)
         {
             var curves = For(race);
+            var weaponShare = weaponLevel is { } weapon ? WeaponHitRatePerLevel * weapon : -WeaponHitRate;
             return attackClass switch
             {
                 MonsterAttackClass.Magic => MagicHitRate,
-                MonsterAttackClass.Ranged => (2 * curves.MeleeHitRate.LevelShare(level, rangedGrowth, AttackGrowthDivisor)) + (WeaponHitRatePerLevel * weaponLevel) + curves.RangedHitRateConstant,
-                _ => curves.MeleeHitRate.At(level, rangedGrowth, AttackGrowthDivisor) + (WeaponHitRatePerLevel * weaponLevel),
+                MonsterAttackClass.Ranged => (2 * curves.MeleeHitRate.LevelShare(level, rangedGrowth, AttackGrowthDivisor)) + weaponShare + curves.RangedHitRateConstant,
+                _ => curves.MeleeHitRate.At(level, rangedGrowth, AttackGrowthDivisor) + weaponShare,
             };
         }
 

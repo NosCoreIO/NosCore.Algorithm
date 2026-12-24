@@ -1526,6 +1526,57 @@ namespace NosCore.Algorithm.Tests
 
             return Verify(resultBuilder.ToString(), "md");
         }
+
+        [TestMethod]
+        public Task PartnerStatDocumentation()
+        {
+            var service = new PartnerStatService.PartnerStatService();
+            var worn = new MonsterStatService.MonsterStatService(new MateHpService.MateHpService(), new MateMpService.MateMpService());
+            var melee = MonsterStatService.MonsterAttackClass.Melee;
+            var ranged = MonsterStatService.MonsterAttackClass.Ranged;
+
+            // A level 86 race 2 melee partner growing 10/4/12 with nothing worn.
+            var swordsman = new MateStatService.MateGrowth(10, 4, 12);
+            Assert.AreEqual(222, service.GetDamage(2, 86, melee, swordsman));
+            Assert.AreEqual(129, service.GetHitRate(2, 86, melee, swordsman));
+            Assert.AreEqual(111, service.GetCloseDefence(2, 86, swordsman));
+            Assert.AreEqual(64, service.GetDistanceDefence(2, 86, swordsman));
+            Assert.AreEqual(90, service.GetMagicDefence(2, 86, swordsman));
+            Assert.AreEqual(129, service.GetDodge(2, 86, swordsman));
+
+            // A level 33 race 3 archer growing 8/12/6, whose level 15 weapon and armour keep their worth as it grows.
+            var archer = new MateStatService.MateGrowth(8, 12, 6);
+            var none = new MateStatService.MateGrowth(0, 0, 0);
+            Assert.AreEqual(144, service.GetDamage(3, 33, ranged, archer) + worn.GetMinimumDamage(3, 24, 15, ranged) - service.GetDamage(3, 24, ranged, none));
+            Assert.AreEqual(176, service.GetDamage(3, 33, ranged, archer) + worn.GetMaximumDamage(3, 24, 15, ranged) - service.GetDamage(3, 24, ranged, none));
+            Assert.AreEqual(236, service.GetHitRate(3, 33, ranged, archer) + worn.GetHitRate(3, 24, 15, ranged) - service.GetHitRate(3, 24, ranged, none));
+            Assert.AreEqual(74, service.GetCloseDefence(3, 33, archer) + worn.GetCloseDefence(3, 24, 15) - service.GetCloseDefence(3, 24, none));
+            Assert.AreEqual(87, service.GetDistanceDefence(3, 33, archer) + worn.GetDistanceDefence(3, 24, 15) - service.GetDistanceDefence(3, 24, none));
+            Assert.AreEqual(70, service.GetMagicDefence(3, 33, archer) + worn.GetMagicDefence(3, 24, 15) - service.GetMagicDefence(3, 24, none));
+            Assert.AreEqual(160, service.GetDodge(3, 33, archer) + worn.GetDodge(3, 24, 15) - service.GetDodge(3, 24, none));
+
+            var resultBuilder = new StringBuilder("# Partner Stat Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("Race 3 with nothing worn, for a few growth factors (melee/ranged/magic).");
+            MateStatService.MateGrowth[] growths = { new(0, 0, 0), new(10, 0, 0), new(0, 10, 0), new(0, 0, 10) };
+            byte[] levels = { 1, 2, 10, 20, 40, 60, 80, 99 };
+            foreach (var growth in growths)
+            {
+                resultBuilder.AppendLine();
+                resultBuilder.AppendLine($"## Growth {growth.Melee}/{growth.Ranged}/{growth.Magic}");
+                foreach (var level in levels)
+                {
+                    var classes = string.Join(" - ", Enum.GetValues<MonsterStatService.MonsterAttackClass>().Select(attackClass =>
+                        $"{attackClass}: {service.GetDamage(3, level, attackClass, growth)} hit {service.GetHitRate(3, level, attackClass, growth)}"));
+                    resultBuilder.AppendLine(
+                        $"- Level {level,2} - Defence: {service.GetCloseDefence(3, level, growth)}/{service.GetDistanceDefence(3, level, growth)}/{service.GetMagicDefence(3, level, growth)} - Dodge: {service.GetDodge(3, level, growth)} - {classes}");
+                }
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
         [TestMethod]
         public Task UpgradeBonusDocumentation()
         {
