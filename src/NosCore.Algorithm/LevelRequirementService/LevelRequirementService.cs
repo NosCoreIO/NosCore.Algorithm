@@ -30,9 +30,16 @@ namespace NosCore.Algorithm.LevelRequirementService
         public byte GetCreationLevel(CharacterClassType characterClass, bool allClassesOpen) => characterClass switch
         {
             CharacterClassType.Adventurer => 1,
-            _ when allClassesOpen => Constants.OpenClassCreationLevel,
-            CharacterClassType.MartialArtist => Constants.MartialArtistCreationLevel,
+            _ when allClassesOpen || characterClass == CharacterClassType.MartialArtist => Constants.HighCreationLevel,
             _ => Constants.JobCreationLevel
+        };
+
+        /// <inheritdoc />
+        public byte GetCreationJobLevel(CharacterClassType characterClass, bool allClassesOpen) => characterClass switch
+        {
+            CharacterClassType.Adventurer => 1,
+            _ when allClassesOpen => Constants.HighCreationJobLevel,
+            _ => Constants.JobCreationJobLevel
         };
 
         /// <inheritdoc />

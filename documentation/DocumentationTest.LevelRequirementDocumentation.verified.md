@@ -11,8 +11,8 @@
 - Rune carving - Level 80 main weapon, a failure under a scroll spares the materials 50% of the time
 
 ## Creation level
-- Adventurer - Level 1, 1 when every class is open
-- Swordsman - Level 56, 80 when every class is open
-- Archer - Level 56, 80 when every class is open
-- Mage - Level 56, 80 when every class is open
-- MartialArtist - Level 81, 80 when every class is open
+- Adventurer - Level 1 and job level 1, 1 and 1 when every class is open
+- Swordsman - Level 56 and job level 50, 81 and 80 when every class is open
+- Archer - Level 56 and job level 50, 81 and 80 when every class is open
+- Mage - Level 56 and job level 50, 81 and 80 when every class is open
+- MartialArtist - Level 81 and job level 50, 81 and 80 when every class is open
