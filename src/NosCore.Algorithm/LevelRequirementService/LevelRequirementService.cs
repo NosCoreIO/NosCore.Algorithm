@@ -21,6 +21,9 @@ namespace NosCore.Algorithm.LevelRequirementService
         public bool RevivesForFree(byte level) => level <= Constants.MaxFreeRevivalLevel;
 
         /// <inheritdoc />
+        public bool GivesUpForFree(byte level) => level <= Constants.MaxFreeGiveUpLevel;
+
+        /// <inheritdoc />
         public byte MartialArtistAccountLevel => Constants.MinAccountLevelForMartialArtist;
 
         /// <inheritdoc />

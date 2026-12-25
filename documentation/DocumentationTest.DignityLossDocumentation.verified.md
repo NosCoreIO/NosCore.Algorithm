@@ -1,103 +1,103 @@
 ﻿# Dignity Loss Table
--  1 - Loss: 0 - On death: 0
--  2 - Loss: 0 - On death: 0
--  3 - Loss: 0 - On death: 0
--  4 - Loss: 0 - On death: 0
--  5 - Loss: 0 - On death: 0
--  6 - Loss: 0 - On death: 0
--  7 - Loss: 0 - On death: 0
--  8 - Loss: 0 - On death: 0
--  9 - Loss: 0 - On death: 0
-- 10 - Loss: 10 - On death: 10
-- 11 - Loss: 11 - On death: 11
-- 12 - Loss: 12 - On death: 12
-- 13 - Loss: 13 - On death: 13
-- 14 - Loss: 14 - On death: 14
-- 15 - Loss: 15 - On death: 15
-- 16 - Loss: 16 - On death: 16
-- 17 - Loss: 17 - On death: 17
-- 18 - Loss: 18 - On death: 18
-- 19 - Loss: 19 - On death: 19
-- 20 - Loss: 20 - On death: 20
-- 21 - Loss: 21 - On death: 21
-- 22 - Loss: 22 - On death: 22
-- 23 - Loss: 23 - On death: 23
-- 24 - Loss: 24 - On death: 24
-- 25 - Loss: 25 - On death: 25
-- 26 - Loss: 26 - On death: 26
-- 27 - Loss: 27 - On death: 27
-- 28 - Loss: 28 - On death: 28
-- 29 - Loss: 29 - On death: 29
-- 30 - Loss: 30 - On death: 30
-- 31 - Loss: 31 - On death: 31
-- 32 - Loss: 32 - On death: 32
-- 33 - Loss: 33 - On death: 33
-- 34 - Loss: 34 - On death: 34
-- 35 - Loss: 35 - On death: 35
-- 36 - Loss: 36 - On death: 36
-- 37 - Loss: 37 - On death: 37
-- 38 - Loss: 38 - On death: 38
-- 39 - Loss: 39 - On death: 39
-- 40 - Loss: 40 - On death: 40
-- 41 - Loss: 41 - On death: 41
-- 42 - Loss: 42 - On death: 42
-- 43 - Loss: 43 - On death: 43
-- 44 - Loss: 44 - On death: 44
-- 45 - Loss: 45 - On death: 45
-- 46 - Loss: 46 - On death: 46
-- 47 - Loss: 47 - On death: 47
-- 48 - Loss: 48 - On death: 48
-- 49 - Loss: 49 - On death: 49
-- 50 - Loss: 50 - On death: 50
-- 51 - Loss: 50 - On death: 50
-- 52 - Loss: 50 - On death: 50
-- 53 - Loss: 50 - On death: 50
-- 54 - Loss: 50 - On death: 50
-- 55 - Loss: 50 - On death: 50
-- 56 - Loss: 50 - On death: 50
-- 57 - Loss: 50 - On death: 50
-- 58 - Loss: 50 - On death: 50
-- 59 - Loss: 50 - On death: 50
-- 60 - Loss: 50 - On death: 50
-- 61 - Loss: 50 - On death: 50
-- 62 - Loss: 50 - On death: 50
-- 63 - Loss: 50 - On death: 50
-- 64 - Loss: 50 - On death: 50
-- 65 - Loss: 50 - On death: 50
-- 66 - Loss: 50 - On death: 50
-- 67 - Loss: 50 - On death: 50
-- 68 - Loss: 50 - On death: 50
-- 69 - Loss: 50 - On death: 50
-- 70 - Loss: 50 - On death: 50
-- 71 - Loss: 50 - On death: 50
-- 72 - Loss: 50 - On death: 50
-- 73 - Loss: 50 - On death: 50
-- 74 - Loss: 50 - On death: 50
-- 75 - Loss: 50 - On death: 50
-- 76 - Loss: 50 - On death: 50
-- 77 - Loss: 50 - On death: 50
-- 78 - Loss: 50 - On death: 50
-- 79 - Loss: 50 - On death: 50
-- 80 - Loss: 50 - On death: 50
-- 81 - Loss: 50 - On death: 50
-- 82 - Loss: 50 - On death: 50
-- 83 - Loss: 50 - On death: 50
-- 84 - Loss: 50 - On death: 50
-- 85 - Loss: 50 - On death: 50
-- 86 - Loss: 50 - On death: 50
-- 87 - Loss: 50 - On death: 50
-- 88 - Loss: 50 - On death: 50
-- 89 - Loss: 50 - On death: 50
-- 90 - Loss: 50 - On death: 50
-- 91 - Loss: 50 - On death: 50
-- 92 - Loss: 50 - On death: 50
-- 93 - Loss: 50 - On death: 50
-- 94 - Loss: 50 - On death: 50
-- 95 - Loss: 50 - On death: 50
-- 96 - Loss: 50 - On death: 50
-- 97 - Loss: 50 - On death: 50
-- 98 - Loss: 50 - On death: 50
-- 99 - Loss: 50 - On death: 50
+-  1 - Loss: 0 - On death: 0 - Giving up a time-space: 0
+-  2 - Loss: 0 - On death: 0 - Giving up a time-space: 0
+-  3 - Loss: 0 - On death: 0 - Giving up a time-space: 0
+-  4 - Loss: 0 - On death: 0 - Giving up a time-space: 0
+-  5 - Loss: 0 - On death: 0 - Giving up a time-space: 0
+-  6 - Loss: 0 - On death: 0 - Giving up a time-space: 0
+-  7 - Loss: 0 - On death: 0 - Giving up a time-space: 0
+-  8 - Loss: 0 - On death: 0 - Giving up a time-space: 0
+-  9 - Loss: 0 - On death: 0 - Giving up a time-space: 0
+- 10 - Loss: 10 - On death: 10 - Giving up a time-space: 20
+- 11 - Loss: 11 - On death: 11 - Giving up a time-space: 20
+- 12 - Loss: 12 - On death: 12 - Giving up a time-space: 20
+- 13 - Loss: 13 - On death: 13 - Giving up a time-space: 20
+- 14 - Loss: 14 - On death: 14 - Giving up a time-space: 20
+- 15 - Loss: 15 - On death: 15 - Giving up a time-space: 20
+- 16 - Loss: 16 - On death: 16 - Giving up a time-space: 20
+- 17 - Loss: 17 - On death: 17 - Giving up a time-space: 20
+- 18 - Loss: 18 - On death: 18 - Giving up a time-space: 20
+- 19 - Loss: 19 - On death: 19 - Giving up a time-space: 20
+- 20 - Loss: 20 - On death: 20 - Giving up a time-space: 20
+- 21 - Loss: 21 - On death: 21 - Giving up a time-space: 20
+- 22 - Loss: 22 - On death: 22 - Giving up a time-space: 20
+- 23 - Loss: 23 - On death: 23 - Giving up a time-space: 20
+- 24 - Loss: 24 - On death: 24 - Giving up a time-space: 20
+- 25 - Loss: 25 - On death: 25 - Giving up a time-space: 20
+- 26 - Loss: 26 - On death: 26 - Giving up a time-space: 20
+- 27 - Loss: 27 - On death: 27 - Giving up a time-space: 20
+- 28 - Loss: 28 - On death: 28 - Giving up a time-space: 20
+- 29 - Loss: 29 - On death: 29 - Giving up a time-space: 20
+- 30 - Loss: 30 - On death: 30 - Giving up a time-space: 20
+- 31 - Loss: 31 - On death: 31 - Giving up a time-space: 20
+- 32 - Loss: 32 - On death: 32 - Giving up a time-space: 20
+- 33 - Loss: 33 - On death: 33 - Giving up a time-space: 20
+- 34 - Loss: 34 - On death: 34 - Giving up a time-space: 20
+- 35 - Loss: 35 - On death: 35 - Giving up a time-space: 20
+- 36 - Loss: 36 - On death: 36 - Giving up a time-space: 20
+- 37 - Loss: 37 - On death: 37 - Giving up a time-space: 20
+- 38 - Loss: 38 - On death: 38 - Giving up a time-space: 20
+- 39 - Loss: 39 - On death: 39 - Giving up a time-space: 20
+- 40 - Loss: 40 - On death: 40 - Giving up a time-space: 20
+- 41 - Loss: 41 - On death: 41 - Giving up a time-space: 20
+- 42 - Loss: 42 - On death: 42 - Giving up a time-space: 20
+- 43 - Loss: 43 - On death: 43 - Giving up a time-space: 20
+- 44 - Loss: 44 - On death: 44 - Giving up a time-space: 20
+- 45 - Loss: 45 - On death: 45 - Giving up a time-space: 20
+- 46 - Loss: 46 - On death: 46 - Giving up a time-space: 20
+- 47 - Loss: 47 - On death: 47 - Giving up a time-space: 20
+- 48 - Loss: 48 - On death: 48 - Giving up a time-space: 20
+- 49 - Loss: 49 - On death: 49 - Giving up a time-space: 20
+- 50 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 51 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 52 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 53 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 54 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 55 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 56 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 57 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 58 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 59 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 60 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 61 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 62 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 63 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 64 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 65 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 66 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 67 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 68 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 69 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 70 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 71 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 72 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 73 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 74 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 75 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 76 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 77 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 78 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 79 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 80 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 81 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 82 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 83 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 84 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 85 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 86 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 87 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 88 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 89 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 90 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 91 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 92 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 93 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 94 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 95 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 96 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 97 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 98 - Loss: 50 - On death: 50 - Giving up a time-space: 20
+- 99 - Loss: 50 - On death: 50 - Giving up a time-space: 20
 
 ## Dignity from a kill
 - Level 20 against a level 21 monster - No

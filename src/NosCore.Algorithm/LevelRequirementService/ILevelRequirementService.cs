@@ -29,6 +29,13 @@ namespace NosCore.Algorithm.LevelRequirementService
         bool RevivesForFree(byte level);
 
         /// <summary>
+        /// Tells whether a character gives up a time-space that has started without paying for it
+        /// </summary>
+        /// <param name="level">The character's level</param>
+        /// <returns>Whether giving up is free</returns>
+        bool GivesUpForFree(byte level);
+
+        /// <summary>
         /// Gets the level a character of the account needs before a martial artist can be created
         /// </summary>
         byte MartialArtistAccountLevel { get; }

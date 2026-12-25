@@ -877,7 +877,7 @@ namespace NosCore.Algorithm.Tests
             resultBuilder.AppendLine();
             for (byte level = 1; level < 100; level++)
             {
-                resultBuilder.AppendLine($"- {level,2} - Loss: {dignityService.GetDignityLoss(level)} - On death: {dignityService.GetDeathDignityLoss(level)}");
+                resultBuilder.AppendLine($"- {level,2} - Loss: {dignityService.GetDignityLoss(level)} - On death: {dignityService.GetDeathDignityLoss(level)} - Giving up a time-space: {dignityService.GetGiveUpDignityLoss(level)}");
             }
 
             resultBuilder.AppendLine();
@@ -967,6 +967,7 @@ namespace NosCore.Algorithm.Tests
             resultBuilder.AppendLine();
             resultBuilder.AppendLine($"- Class change - Level {levels.First(level => levelRequirementService.CanChangeClass(level, jobLevel))}, job level {levels.First(level => levelRequirementService.CanChangeClass(99, level))}");
             resultBuilder.AppendLine($"- Free revival on the spot - Up to level {levels.Last(levelRequirementService.RevivesForFree)}");
+            resultBuilder.AppendLine($"- Free giving up of a time-space - Up to level {levels.Last(levelRequirementService.GivesUpForFree)}");
             resultBuilder.AppendLine($"- Martial artist creation - A level {levelRequirementService.MartialArtistAccountLevel} character on the account");
             resultBuilder.AppendLine($"- Compliments - Level {levelRequirementService.ComplimentLevel}");
             resultBuilder.AppendLine($"- Pet training - Up to +{mateStatService.MaxTrainingLevel}");
