@@ -47,6 +47,14 @@ namespace NosCore.Algorithm.LevelRequirementService
         byte GetCreationLevel(CharacterClassType characterClass, bool allClassesOpen);
 
         /// <summary>
+        /// Gets the job level a new character starts at
+        /// </summary>
+        /// <param name="characterClass">The class it is created with</param>
+        /// <param name="allClassesOpen">Whether the server lets every class be created from the start</param>
+        /// <returns>The starting job level</returns>
+        byte GetCreationJobLevel(CharacterClassType characterClass, bool allClassesOpen);
+
+        /// <summary>
         /// Tells whether level-up food still raises a pet
         /// </summary>
         /// <param name="petLevel">The pet's level</param>

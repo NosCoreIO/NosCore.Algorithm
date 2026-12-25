@@ -136,19 +136,25 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
-        public Task DamageDocumentation()
+        public Task AttributeDocumentation()
         {
-            var damageService = new DamageService.DamageService();
+            var attributeService = new AttributeService.AttributeService();
 
-            var resultBuilder = new StringBuilder("# Damage Table");
-            foreach (var @class in Enum.GetValues(typeof(CharacterClassType)).Cast<CharacterClassType>())
+            var resultBuilder = new StringBuilder("# Attribute Table");
+            resultBuilder.AppendLine();
+
+            foreach (var @class in Enum.GetValues<CharacterClassType>())
             {
                 resultBuilder.AppendLine();
                 resultBuilder.AppendLine($"## Class {@class}");
+                resultBuilder.AppendLine();
+                resultBuilder.AppendLine("| Level | Strength | Agility | Intelligence | Attack | Secondary attack | Hit rate | Secondary hit rate | Close defence | Distance defence | Magic defence | Close dodge | Distance dodge |");
+                resultBuilder.AppendLine("|---|---|---|---|---|---|---|---|---|---|---|---|---|");
                 for (byte level = 1; level < 100; level++)
                 {
-                    resultBuilder.AppendLine(
-                        $"- Level {level,2} - Damage Min: {damageService.GetMinDamage(@class, level)} Damage Max: {damageService.GetMaxDamage(@class, level)}");
+                    var attributes = attributeService.GetAttributes(@class, level);
+                    var stats = attributeService.GetStats(@class, attributes);
+                    resultBuilder.AppendLine($"| {level} | {attributes.Strength} | {attributes.Agility} | {attributes.Intelligence} | {stats.Attack} | {stats.SecondaryAttack} | {stats.HitRate} | {stats.SecondaryHitRate} | {stats.CloseDefence} | {stats.DistanceDefence} | {stats.MagicDefence} | {stats.CloseDodge} | {stats.DistanceDodge} |");
                 }
             }
 
@@ -208,26 +214,6 @@ namespace NosCore.Algorithm.Tests
                 var actualFromMin = dignityService.GetLevelFromDignity(result.Item2);
                 Assert.AreEqual(dignity, actualFromMax);
                 Assert.AreEqual(dignity, actualFromMin);
-            }
-
-            return Verify(resultBuilder.ToString(), "md");
-        }
-
-        [TestMethod]
-        public Task SecondaryDamageDocumentation()
-        {
-            var secondaryDamageService = new SecondaryDamageService.SecondaryDamageService();
-
-            var resultBuilder = new StringBuilder("# Secondary Damage Table");
-            foreach (var @class in Enum.GetValues(typeof(CharacterClassType)).Cast<CharacterClassType>())
-            {
-                resultBuilder.AppendLine();
-                resultBuilder.AppendLine($"## Class {@class}");
-                for (byte level = 1; level < 100; level++)
-                {
-                    resultBuilder.AppendLine(
-                        $"- Level {level,2} - Secondary Damage Min: {secondaryDamageService.GetSecondaryMinDamage(@class, level)} Secondary Damage Max: {secondaryDamageService.GetSecondaryMaxDamage(@class, level)}");
-                }
             }
 
             return Verify(resultBuilder.ToString(), "md");
@@ -295,46 +281,6 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
-        public Task HitRateDocumentation()
-        {
-            var hitRateService = new HitRateService.HitRateService();
-
-            var resultBuilder = new StringBuilder("# HitRate Table");
-            foreach (var @class in Enum.GetValues(typeof(CharacterClassType)).Cast<CharacterClassType>())
-            {
-                resultBuilder.AppendLine();
-                resultBuilder.AppendLine($"## Class {@class}");
-                for (byte level = 1; level < 100; level++)
-                {
-                    resultBuilder.AppendLine(
-                        $"- Level {level,2} - HitRate: {hitRateService.GetHitRate(@class, level)}");
-                }
-            }
-
-            return Verify(resultBuilder.ToString(), "md");
-        }
-
-        [TestMethod]
-        public Task SecondaryHitRateDocumentation()
-        {
-            var secondaryHitRateService = new SecondaryHitRateService.SecondaryHitRateService();
-
-            var resultBuilder = new StringBuilder("# Secondary HitRate Table");
-            foreach (var @class in Enum.GetValues(typeof(CharacterClassType)).Cast<CharacterClassType>())
-            {
-                resultBuilder.AppendLine();
-                resultBuilder.AppendLine($"## Class {@class}");
-                for (byte level = 1; level < 100; level++)
-                {
-                    resultBuilder.AppendLine(
-                        $"- Level {level,2} - HitRate: {secondaryHitRateService.GetSecondaryHitRate(@class, level)}");
-                }
-            }
-
-            return Verify(resultBuilder.ToString(), "md");
-        }
-
-        [TestMethod]
         public Task JobExperienceDocumentation()
         {
             var jobExperienceService = new JobExperienceService.JobExperienceService();
@@ -368,106 +314,6 @@ namespace NosCore.Algorithm.Tests
                 {
                     resultBuilder.AppendLine(
                         $"- Job level {level,2} - CP: {skillPointService.GetSkillPoints(@class, level)}");
-                }
-            }
-
-            return Verify(resultBuilder.ToString(), "md");
-        }
-
-        [TestMethod]
-        public Task HitDodgeDocumentation()
-        {
-            var hitDodgeService = new HitDodgeService.HitDodgeService();
-
-            var resultBuilder = new StringBuilder("# Hit Dodge Table");
-            foreach (var @class in Enum.GetValues(typeof(CharacterClassType)).Cast<CharacterClassType>())
-            {
-                resultBuilder.AppendLine();
-                resultBuilder.AppendLine($"## Class {@class}");
-                for (byte level = 1; level < 100; level++)
-                {
-                    resultBuilder.AppendLine(
-                        $"- Level {level,2} - Hit Dodge: {hitDodgeService.GetHitDodge(@class, level)}");
-                }
-            }
-
-            return Verify(resultBuilder.ToString(), "md");
-        }
-
-        [TestMethod]
-        public Task DistanceDodgeDocumentation()
-        {
-            var distanceDodgeService = new DistanceDodgeService.DistanceDodgeService();
-
-            var resultBuilder = new StringBuilder("# Distance Dodge Table");
-            foreach (var @class in Enum.GetValues(typeof(CharacterClassType)).Cast<CharacterClassType>())
-            {
-                resultBuilder.AppendLine();
-                resultBuilder.AppendLine($"## Class {@class}");
-                for (byte level = 1; level < 100; level++)
-                {
-                    resultBuilder.AppendLine(
-                        $"- Level {level,2} - Distance Dodge: {distanceDodgeService.GetDistanceDodge(@class, level)}");
-                }
-            }
-
-            return Verify(resultBuilder.ToString(), "md");
-        }
-
-        [TestMethod]
-        public Task DistanceDefenceDocumentation()
-        {
-            var distanceDefenceService = new DistanceDefenceService.DistanceDefenceService();
-
-            var resultBuilder = new StringBuilder("# Distance Defence Table");
-            foreach (var @class in Enum.GetValues(typeof(CharacterClassType)).Cast<CharacterClassType>())
-            {
-                resultBuilder.AppendLine();
-                resultBuilder.AppendLine($"## Class {@class}");
-                for (byte level = 1; level < 100; level++)
-                {
-                    resultBuilder.AppendLine(
-                        $"- Level {level,2} - Distance Defence: {distanceDefenceService.GetDistanceDefence(@class, level)}");
-                }
-            }
-
-            return Verify(resultBuilder.ToString(), "md");
-        }
-
-        [TestMethod]
-        public Task MagicDefenceDocumentation()
-        {
-            var magicDefenceService = new MagicDefenceService.MagicDefenceService();
-
-            var resultBuilder = new StringBuilder("# Magic Defence Table");
-            foreach (var @class in Enum.GetValues(typeof(CharacterClassType)).Cast<CharacterClassType>())
-            {
-                resultBuilder.AppendLine();
-                resultBuilder.AppendLine($"## Class {@class}");
-                for (byte level = 1; level < 100; level++)
-                {
-                    resultBuilder.AppendLine(
-                        $"- Level {level,2} - Magic Defence: {magicDefenceService.GetMagicDefence(@class, level)}");
-                }
-            }
-
-            return Verify(resultBuilder.ToString(), "md");
-        }
-
-        [TestMethod]
-        public Task CloseDefenceDocumentation()
-        {
-            var closeDefenceService = new CloseDefenceService.CloseDefenceService();
-
-            var resultBuilder = new StringBuilder("# Close Defence Table");
-            foreach (var @class in Enum.GetValues(typeof(CharacterClassType)).Cast<CharacterClassType>())
-            {
-                resultBuilder.AppendLine();
-                resultBuilder.AppendLine($"## Class {@class}");
-                for (byte level = 1; level < 100; level++)
-                {
-                    resultBuilder.AppendLine(
-                        $"- Level {level,2} - Close Defence: {closeDefenceService.GetCloseDefence(@class, level)}");
                 }
             }
 
@@ -1133,7 +979,7 @@ namespace NosCore.Algorithm.Tests
             resultBuilder.AppendLine("## Creation level");
             foreach (var characterClass in Enum.GetValues<CharacterClassType>())
             {
-                resultBuilder.AppendLine($"- {characterClass} - Level {levelRequirementService.GetCreationLevel(characterClass, false)}, {levelRequirementService.GetCreationLevel(characterClass, true)} when every class is open");
+                resultBuilder.AppendLine($"- {characterClass} - Level {levelRequirementService.GetCreationLevel(characterClass, false)} and job level {levelRequirementService.GetCreationJobLevel(characterClass, false)}, {levelRequirementService.GetCreationLevel(characterClass, true)} and {levelRequirementService.GetCreationJobLevel(characterClass, true)} when every class is open");
             }
 
             return Verify(resultBuilder.ToString(), "md");

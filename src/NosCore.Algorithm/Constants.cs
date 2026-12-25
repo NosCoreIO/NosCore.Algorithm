@@ -80,8 +80,9 @@ namespace NosCore.Algorithm
         internal const long PvpReputationProtection = 50_000;
         internal const long PvpReputationLossPerLevel = 50;
         internal const byte JobCreationLevel = 56;
-        internal const byte MartialArtistCreationLevel = 81;
-        internal const byte OpenClassCreationLevel = 80;
+        internal const byte HighCreationLevel = 81;
+        internal const byte JobCreationJobLevel = 50;
+        internal const byte HighCreationJobLevel = 80;
         internal const byte MateFoodLevelGap = 5;
         internal const byte TalentArenaLevelGap = 5;
         internal const byte MinRuneCarvingWeaponLevel = 80;
