@@ -16,35 +16,38 @@ namespace NosCore.Algorithm.Tests
 
         [TestMethod]
         [DataRow(0L, 500L)]
-        [DataRow(100_000L, 500L)]
-        [DataRow(100_001L, 500L)]
-        [DataRow(200_000L, 1_000L)]
+        [DataRow(100_199L, 500L)]
+        [DataRow(100_200L, 501L)]
         [DataRow(1_000_000L, 5_000L)]
-        public void WithoutAMedalTheFeeIsHalfAPercentAndAtLeastFiveHundred(long price, long fee)
+        [DataRow(40_000_000L, 200_000L)]
+        [DataRow(200_000_000L, 200_000L)]
+        public void WithoutAMedalTheFeeIsHalfAPercentBetweenItsFloorAndCeiling(long price, long fee)
         {
-            Assert.AreEqual(fee, _bazaar.GetListingFee(price, false));
+            Assert.AreEqual(fee, _bazaar.GetListingFee(price, 1, false));
         }
 
         [TestMethod]
-        [DataRow(0L, 50L)]
-        [DataRow(3_999L, 50L)]
-        [DataRow(4_000L, 60L)]
-        [DataRow(5_999L, 60L)]
-        [DataRow(6_000L, 90L)]
-        [DataRow(666_000L, 9_990L)]
-        [DataRow(668_000L, 10_000L)]
-        [DataRow(100_000_000L, 10_000L)]
-        public void WithAMedalTheFeeGrowsPerFullStepUpToItsCeiling(long price, long fee)
+        [DataRow(0L, 30, 50L)]
+        [DataRow(100_000L, 1, 50L)]
+        [DataRow(102_000L, 1, 51L)]
+        [DataRow(5_999L, 30, 60L)]
+        [DataRow(1_000_000L, 1, 500L)]
+        [DataRow(1_000_000L, 7, 3_500L)]
+        [DataRow(1_000_000L, 15, 7_500L)]
+        [DataRow(1_000_000L, 30, 15_000L)]
+        [DataRow(2_000_000_000L, 1, 20_000L)]
+        [DataRow(long.MaxValue, 30, 20_000L)]
+        public void WithAMedalTheFeeGrowsWithTheDaysUpToItsCeiling(long price, int days, long fee)
         {
-            Assert.AreEqual(fee, _bazaar.GetListingFee(price, true));
+            Assert.AreEqual(fee, _bazaar.GetListingFee(price, (byte)days, true));
         }
 
         [TestMethod]
-        [DataRow(false)]
-        [DataRow(true)]
-        public void ANegativePriceIsRefused(bool hasMedal)
+        [DataRow(-1L, 1)]
+        [DataRow(1L, 0)]
+        public void ANegativePriceOrNoDayIsRefused(long price, int days)
         {
-            Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => _bazaar.GetListingFee(-1, hasMedal));
+            Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => _bazaar.GetListingFee(price, (byte)days, true));
         }
 
         [TestMethod]
@@ -75,9 +78,12 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
-        public void WithoutAMedalThePriceStopsAtOneMillion()
+        [DataRow(false, 2_000_000L, 200_000_000L)]
+        [DataRow(true, 2_000_000_000L, 2_000_000_000L)]
+        public void AMedalLiftsThePriceCeilings(bool hasMedal, long perPiece, long total)
         {
-            Assert.AreEqual(1_000_000, _bazaar.GetMaxPriceWithoutMedal());
+            Assert.AreEqual(perPiece, _bazaar.GetMaxPricePerPiece(hasMedal));
+            Assert.AreEqual(total, _bazaar.GetMaxTotalPrice(hasMedal));
         }
     }
 }

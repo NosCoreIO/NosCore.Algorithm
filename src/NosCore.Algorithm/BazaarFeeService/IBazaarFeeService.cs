@@ -7,7 +7,7 @@
 namespace NosCore.Algorithm.BazaarFeeService
 {
     /// <summary>
-    /// Service for the NosBazaar listing fee, sale tax and price ceiling
+    /// Service for the NosBazaar listing fee, sale tax and price ceilings
     /// </summary>
     public interface IBazaarFeeService
     {
@@ -15,9 +15,10 @@ namespace NosCore.Algorithm.BazaarFeeService
         /// Gets the gold charged when an item is put up for sale
         /// </summary>
         /// <param name="price">The total price of the listing</param>
+        /// <param name="days">The days the listing stays up</param>
         /// <param name="hasMedal">Whether the seller carries a NosMerchant medal</param>
         /// <returns>The fee in gold</returns>
-        long GetListingFee(long price, bool hasMedal);
+        long GetListingFee(long price, byte days, bool hasMedal);
 
         /// <summary>
         /// Gets the gold kept by the NosBazaar when the seller collects a sale
@@ -28,9 +29,17 @@ namespace NosCore.Algorithm.BazaarFeeService
         long GetSaleTax(long gross, bool hasMedal);
 
         /// <summary>
-        /// Gets the highest total price a seller without a NosMerchant medal may ask
+        /// Gets the highest price a seller may ask for one piece
         /// </summary>
+        /// <param name="hasMedal">Whether the seller carries a NosMerchant medal</param>
         /// <returns>The price ceiling in gold</returns>
-        long GetMaxPriceWithoutMedal();
+        long GetMaxPricePerPiece(bool hasMedal);
+
+        /// <summary>
+        /// Gets the highest price a seller may ask for a whole listing
+        /// </summary>
+        /// <param name="hasMedal">Whether the seller carries a NosMerchant medal</param>
+        /// <returns>The price ceiling in gold</returns>
+        long GetMaxTotalPrice(bool hasMedal);
     }
 }

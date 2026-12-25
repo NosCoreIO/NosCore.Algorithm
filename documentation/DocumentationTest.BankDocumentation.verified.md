@@ -22,7 +22,7 @@
 - 21 RedMaster        - Rank: Silver1  Withdrawal fee: 168000
 - 22 GreenNos         - Rank: Gold3    Withdrawal fee: 135000
 - 23 BlueNos          - Rank: Gold3    Withdrawal fee: 130000
-- 24 RedNos           - Rank: Gold2    Withdrawal fee: 125000
+- 24 RedNos           - Rank: Gold3    Withdrawal fee: 125000
 - 25 GreenElite       - Rank: Gold2    Withdrawal fee: 96000
 - 26 BlueElite        - Rank: Gold2    Withdrawal fee: 92000
 - 27 RedElite         - Rank: Gold1    Withdrawal fee: 66000

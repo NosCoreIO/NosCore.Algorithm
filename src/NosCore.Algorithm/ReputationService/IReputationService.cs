@@ -36,13 +36,6 @@ namespace NosCore.Algorithm.ReputationService
         long GetPvpDeathLoss(long reputation, byte level);
 
         /// <summary>
-        /// Gets the reputation a player earns for killing a monster on an open map
-        /// </summary>
-        /// <param name="monsterLevel">The level of the monster</param>
-        /// <returns>The reputation earned</returns>
-        long GetMonsterKillReputation(byte monsterLevel);
-
-        /// <summary>
         /// Gets the reputation a player earns for clearing a time-space again
         /// </summary>
         /// <param name="firstClearReputation">The reputation the first clear pays</param>
