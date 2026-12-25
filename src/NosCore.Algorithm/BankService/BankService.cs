@@ -39,7 +39,7 @@ namespace NosCore.Algorithm.BankService
             [ReputationType.RedMaster] = (BankRankType.Silver1, 168000),
             [ReputationType.GreenNos] = (BankRankType.Gold3, 135000),
             [ReputationType.BlueNos] = (BankRankType.Gold3, 130000),
-            [ReputationType.RedNos] = (BankRankType.Gold2, 125000),
+            [ReputationType.RedNos] = (BankRankType.Gold3, 125000),
             [ReputationType.GreenElite] = (BankRankType.Gold2, 96000),
             [ReputationType.BlueElite] = (BankRankType.Gold2, 92000),
             [ReputationType.RedElite] = (BankRankType.Gold1, 66000),

@@ -9,36 +9,27 @@ using System;
 namespace NosCore.Algorithm.BazaarFeeService
 {
     /// <summary>
-    /// Provides the NosBazaar listing fee, sale tax and price ceiling
+    /// Provides the NosBazaar listing fee, sale tax and price ceilings
     /// </summary>
     public class BazaarFeeService : IBazaarFeeService
     {
         /// <summary>
-        /// Gets the gold charged when an item is put up for sale: half a percent of the price, at least 500, without a
-        /// medal; with one, 50 under 4 000 gold, then 60 plus 30 per full 2 000 above 4 000, at most 10 000
+        /// Gets the gold charged when an item is put up for sale: half a percent of the price per day, from 500 to 200 000,
+        /// without a medal; with one, a twentieth of a percent per day, from 50 to 20 000
         /// </summary>
         /// <param name="price">The total price of the listing</param>
+        /// <param name="days">The days the listing stays up</param>
         /// <param name="hasMedal">Whether the seller carries a NosMerchant medal</param>
         /// <returns>The fee in gold</returns>
-        public long GetListingFee(long price, bool hasMedal)
+        public long GetListingFee(long price, byte days, bool hasMedal)
         {
-            if (price < 0)
-            {
-                throw new ArgumentOutOfRangeException(nameof(price));
-            }
+            ArgumentOutOfRangeException.ThrowIfNegative(price);
+            ArgumentOutOfRangeException.ThrowIfZero(days);
 
-            if (!hasMedal)
-            {
-                return price > Constants.BazaarMinimumFeeThreshold ? price / Constants.BazaarFeeDivisor : Constants.BazaarMinimumFee;
-            }
-
-            if (price < Constants.BazaarMedalFeeStart)
-            {
-                return Constants.BazaarMedalMinimumFee;
-            }
-
-            var fee = Constants.BazaarMedalBaseFee + (price - Constants.BazaarMedalFeeStart) / Constants.BazaarMedalFeeStep * Constants.BazaarMedalFeePerStep;
-            return Math.Min(fee, Constants.BazaarMedalMaximumFee);
+            var (divisor, minimum, maximum) = hasMedal
+                ? (Constants.BazaarMedalFeeDivisor, Constants.BazaarMedalMinimumFee, Constants.BazaarMedalMaximumFee)
+                : (Constants.BazaarFeeDivisor, Constants.BazaarMinimumFee, Constants.BazaarMaximumFee);
+            return Math.Clamp(Math.Min(price / divisor, maximum) * days, minimum, maximum);
         }
 
         /// <summary>
@@ -64,12 +55,23 @@ namespace NosCore.Algorithm.BazaarFeeService
         }
 
         /// <summary>
-        /// Gets the highest total price a seller without a NosMerchant medal may ask
+        /// Gets the highest price a seller may ask for one piece: 2 000 000 without a medal, the whole total with one
         /// </summary>
+        /// <param name="hasMedal">Whether the seller carries a NosMerchant medal</param>
         /// <returns>The price ceiling in gold</returns>
-        public long GetMaxPriceWithoutMedal()
+        public long GetMaxPricePerPiece(bool hasMedal)
         {
-            return Constants.BazaarMaxPriceWithoutMedal;
+            return hasMedal ? Constants.BazaarMedalMaxTotalPrice : Constants.BazaarMaxPricePerPiece;
+        }
+
+        /// <summary>
+        /// Gets the highest price a seller may ask for a whole listing: 200 000 000 without a medal, 2 000 000 000 with one
+        /// </summary>
+        /// <param name="hasMedal">Whether the seller carries a NosMerchant medal</param>
+        /// <returns>The price ceiling in gold</returns>
+        public long GetMaxTotalPrice(bool hasMedal)
+        {
+            return hasMedal ? Constants.BazaarMedalMaxTotalPrice : Constants.BazaarMaxTotalPrice;
         }
     }
 }

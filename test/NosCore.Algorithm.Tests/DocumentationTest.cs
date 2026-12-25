@@ -171,21 +171,6 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
-        public Task MonsterKillReputationDocumentation()
-        {
-            var reputationService = new ReputationService.ReputationService();
-
-            var resultBuilder = new StringBuilder("# Monster Kill Reputation Table");
-            resultBuilder.AppendLine();
-            for (byte level = 1; level < 100; level++)
-            {
-                resultBuilder.AppendLine($"- Monster level {level,2} - Reputation: {reputationService.GetMonsterKillReputation(level),2}");
-            }
-
-            return Verify(resultBuilder.ToString(), "md");
-        }
-
-        [TestMethod]
         public Task ReputationDocumentation()
         {
             var reputationService = new ReputationService.ReputationService();
@@ -974,12 +959,13 @@ namespace NosCore.Algorithm.Tests
 
             var resultBuilder = new StringBuilder("# NosBazaar Table");
             resultBuilder.AppendLine();
-            resultBuilder.AppendLine($"Highest price without a medal: {bazaarFeeService.GetMaxPriceWithoutMedal()}");
-            long[] prices = [0, 1, 1000, 3999, 4000, 5999, 6000, 8000, 10000, 50000, 100000, 100001, 200000, 500000, 660000, 662000, 1000000, 10000000, 1000000000];
+            resultBuilder.AppendLine($"Highest price without a medal: {bazaarFeeService.GetMaxPricePerPiece(false)} per piece, {bazaarFeeService.GetMaxTotalPrice(false)} in total");
+            resultBuilder.AppendLine($"Highest price with a medal: {bazaarFeeService.GetMaxTotalPrice(true)} in total");
+            long[] prices = [0, 1, 1000, 10000, 50000, 100000, 200000, 500000, 1000000, 2000000, 10000000, 40000000, 200000000, 2000000000];
             foreach (var price in prices)
             {
                 resultBuilder.AppendLine(
-                    $"- {price,10} - Listing fee: {bazaarFeeService.GetListingFee(price, false),7} With medal: {bazaarFeeService.GetListingFee(price, true),5} - Sale tax: {bazaarFeeService.GetSaleTax(price, false),9} With medal: {bazaarFeeService.GetSaleTax(price, true)}");
+                    $"- {price,10} - Listing fee: {bazaarFeeService.GetListingFee(price, 1, false),6} With medal, 1 day: {bazaarFeeService.GetListingFee(price, 1, true),5} 7 days: {bazaarFeeService.GetListingFee(price, 7, true),5} 15 days: {bazaarFeeService.GetListingFee(price, 15, true),5} 30 days: {bazaarFeeService.GetListingFee(price, 30, true),5} - Sale tax: {bazaarFeeService.GetSaleTax(price, false),9} With medal: {bazaarFeeService.GetSaleTax(price, true)}");
             }
 
             return Verify(resultBuilder.ToString(), "md");
