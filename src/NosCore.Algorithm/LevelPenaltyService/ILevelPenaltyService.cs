@@ -20,6 +20,14 @@ namespace NosCore.Algorithm.LevelPenaltyService
         double GetExperiencePenalty(byte playerLevel, byte monsterLevel);
 
         /// <summary>
+        /// Gets the multiplier applied to the experience of a monster of Act 6 or a later act, where the same steps start 5 levels later
+        /// </summary>
+        /// <param name="playerLevel">The player's level</param>
+        /// <param name="monsterLevel">The monster's level</param>
+        /// <returns>A multiplier between 0 and 1</returns>
+        double GetLateActExperiencePenalty(byte playerLevel, byte monsterLevel);
+
+        /// <summary>
         /// Gets the multiplier applied to the chance of a monster dropping gold
         /// </summary>
         /// <param name="playerLevel">The player's level</param>

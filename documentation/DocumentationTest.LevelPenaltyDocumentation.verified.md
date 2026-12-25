@@ -1,45 +1,45 @@
 ﻿# Level Penalty Table
-- Player  -5 level(s) above the monster - XP: x1 Gold: x1
-- Player  -4 level(s) above the monster - XP: x1 Gold: x1
-- Player  -3 level(s) above the monster - XP: x1 Gold: x1
-- Player  -2 level(s) above the monster - XP: x1 Gold: x1
-- Player  -1 level(s) above the monster - XP: x1 Gold: x1
-- Player   0 level(s) above the monster - XP: x1 Gold: x1
-- Player   1 level(s) above the monster - XP: x1 Gold: x1
-- Player   2 level(s) above the monster - XP: x1 Gold: x1
-- Player   3 level(s) above the monster - XP: x1 Gold: x1
-- Player   4 level(s) above the monster - XP: x1 Gold: x1
-- Player   5 level(s) above the monster - XP: x1 Gold: x0.9
-- Player   6 level(s) above the monster - XP: x0.9 Gold: x0.7
-- Player   7 level(s) above the monster - XP: x0.7 Gold: x0.5
-- Player   8 level(s) above the monster - XP: x0.5 Gold: x0.3
-- Player   9 level(s) above the monster - XP: x0.3 Gold: x0.2
-- Player  10 level(s) above the monster - XP: x0.1 Gold: x0.1
-- Player  11 level(s) above the monster - XP: x0.1 Gold: x0.1
-- Player  12 level(s) above the monster - XP: x0.1 Gold: x0.1
-- Player  13 level(s) above the monster - XP: x0.1 Gold: x0.1
-- Player  14 level(s) above the monster - XP: x0.1 Gold: x0.1
-- Player  15 level(s) above the monster - XP: x0.1 Gold: x0.1
-- Player  16 level(s) above the monster - XP: x0.1 Gold: x0.1
-- Player  17 level(s) above the monster - XP: x0.1 Gold: x0.1
-- Player  18 level(s) above the monster - XP: x0.1 Gold: x0.1
-- Player  19 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  20 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  21 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  22 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  23 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  24 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  25 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  26 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  27 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  28 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  29 level(s) above the monster - XP: x0.1 Gold: x0.05
-- Player  30 level(s) above the monster - XP: x0.1 Gold: x0
-- Player  31 level(s) above the monster - XP: x0.1 Gold: x0
-- Player  32 level(s) above the monster - XP: x0.1 Gold: x0
-- Player  33 level(s) above the monster - XP: x0.1 Gold: x0
-- Player  34 level(s) above the monster - XP: x0.1 Gold: x0
-- Player  35 level(s) above the monster - XP: x0.1 Gold: x0
+- Player  -5 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x1
+- Player  -4 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x1
+- Player  -3 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x1
+- Player  -2 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x1
+- Player  -1 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x1
+- Player   0 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x1
+- Player   1 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x1
+- Player   2 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x1
+- Player   3 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x1
+- Player   4 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x1
+- Player   5 level(s) above the monster - XP: x1 XP from Act 6 on: x1 Gold: x0.9
+- Player   6 level(s) above the monster - XP: x0.9 XP from Act 6 on: x1 Gold: x0.7
+- Player   7 level(s) above the monster - XP: x0.7 XP from Act 6 on: x1 Gold: x0.5
+- Player   8 level(s) above the monster - XP: x0.5 XP from Act 6 on: x1 Gold: x0.3
+- Player   9 level(s) above the monster - XP: x0.3 XP from Act 6 on: x1 Gold: x0.2
+- Player  10 level(s) above the monster - XP: x0.1 XP from Act 6 on: x1 Gold: x0.1
+- Player  11 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.9 Gold: x0.1
+- Player  12 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.7 Gold: x0.1
+- Player  13 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.5 Gold: x0.1
+- Player  14 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.3 Gold: x0.1
+- Player  15 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.1
+- Player  16 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.1
+- Player  17 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.1
+- Player  18 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.1
+- Player  19 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  20 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  21 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  22 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  23 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  24 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  25 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  26 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  27 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  28 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  29 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0.05
+- Player  30 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0
+- Player  31 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0
+- Player  32 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0
+- Player  33 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0
+- Player  34 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0
+- Player  35 level(s) above the monster - XP: x0.1 XP from Act 6 on: x0.1 Gold: x0
 
 ## Job experience of a level 99 player's kill
 - Monster level 65 - Job XP: x0.1
