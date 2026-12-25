@@ -83,7 +83,7 @@ namespace NosCore.Algorithm.Tests
             var resultBuilder = new StringBuilder("# Fairy Experience Table");
             resultBuilder.AppendLine();
 
-            for (byte level = 0; level < 80; level++)
+            for (byte level = 0; level < 110; level++)
             {
                 resultBuilder.AppendLine(
                     $"- {level,2}% -> {level + 1,2}% - XP: {experienceService.GetFairyExperience(level)}");
