@@ -1012,7 +1012,7 @@ namespace NosCore.Algorithm.Tests
                 const byte playerLevel = 50;
                 var monsterLevel = (byte)(playerLevel - difference);
                 resultBuilder.AppendLine(
-                    $"- Player {difference,3} level(s) above the monster - XP: x{levelPenaltyService.GetExperiencePenalty(playerLevel, monsterLevel)} Gold: x{levelPenaltyService.GetGoldPenalty(playerLevel, monsterLevel)}");
+                    $"- Player {difference,3} level(s) above the monster - XP: x{levelPenaltyService.GetExperiencePenalty(playerLevel, monsterLevel)} XP from Act 6 on: x{levelPenaltyService.GetLateActExperiencePenalty(playerLevel, monsterLevel)} Gold: x{levelPenaltyService.GetGoldPenalty(playerLevel, monsterLevel)}");
             }
 
             resultBuilder.AppendLine();

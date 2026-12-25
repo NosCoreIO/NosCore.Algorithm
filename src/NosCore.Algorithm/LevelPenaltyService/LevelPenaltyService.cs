@@ -14,18 +14,12 @@ namespace NosCore.Algorithm.LevelPenaltyService
     public class LevelPenaltyService : ILevelPenaltyService
     {
         /// <inheritdoc />
-        public double GetExperiencePenalty(byte playerLevel, byte monsterLevel)
-        {
-            return (playerLevel - monsterLevel) switch
-            {
-                <= 5 => 1,
-                6 => 0.9,
-                7 => 0.7,
-                8 => 0.5,
-                9 => 0.3,
-                _ => 0.1
-            };
-        }
+        public double GetExperiencePenalty(byte playerLevel, byte monsterLevel) =>
+            ExperienceShare(playerLevel - monsterLevel);
+
+        /// <inheritdoc />
+        public double GetLateActExperiencePenalty(byte playerLevel, byte monsterLevel) =>
+            ExperienceShare(playerLevel - monsterLevel - Constants.LateActExtraLevelGap);
 
         /// <inheritdoc />
         public double GetGoldPenalty(byte playerLevel, byte monsterLevel)
@@ -79,5 +73,15 @@ namespace NosCore.Algorithm.LevelPenaltyService
                 _ => 0
             };
         }
+
+        private static double ExperienceShare(int levelGap) => levelGap switch
+        {
+            <= 5 => 1,
+            6 => 0.9,
+            7 => 0.7,
+            8 => 0.5,
+            9 => 0.3,
+            _ => 0.1
+        };
     }
 }
