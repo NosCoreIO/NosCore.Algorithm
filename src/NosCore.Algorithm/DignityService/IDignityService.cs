@@ -84,6 +84,13 @@ namespace NosCore.Algorithm.DignityService
         short GetTimeSpaceGain(bool firstClear);
 
         /// <summary>
+        /// Gets the dignity giving up a time-space that has started costs
+        /// </summary>
+        /// <param name="level">The character's level</param>
+        /// <returns>The dignity lost, the same at every level that loses any</returns>
+        short GetGiveUpDignityLoss(byte level);
+
+        /// <summary>
         /// Gets the dignity entering a time-space in loser mode costs
         /// </summary>
         short LoserModeCost { get; }

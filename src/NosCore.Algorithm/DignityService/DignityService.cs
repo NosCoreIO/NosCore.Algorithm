@@ -131,6 +131,10 @@ namespace NosCore.Algorithm.DignityService
         public short GetTimeSpaceGain(bool firstClear) => firstClear ? Constants.FirstClearDignity : Constants.RepeatClearDignity;
 
         /// <inheritdoc />
+        public short GetGiveUpDignityLoss(byte level) =>
+            level < Constants.MinDignityLossLevel ? (short)0 : Constants.GiveUpDignityLoss;
+
+        /// <inheritdoc />
         public short LoserModeCost => Constants.LoserModeDignityCost;
     }
 }

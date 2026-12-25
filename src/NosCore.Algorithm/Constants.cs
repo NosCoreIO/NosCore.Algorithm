@@ -13,6 +13,7 @@ namespace NosCore.Algorithm
         internal const byte MinAccountLevelForMartialArtist = 80;
         internal const byte MinComplimentLevel = 31;
         internal const byte MaxFreeRevivalLevel = 20;
+        internal const byte MaxFreeGiveUpLevel = 19;
         internal const byte MaxLevelWithoutKillDignity = 20;
         internal const byte MinDignityGainLevel = 11;
         internal const byte MaxMateTrainingLevel = 10;
@@ -53,6 +54,7 @@ namespace NosCore.Algorithm
         internal const short MaxDignityLoss = 50;
         // Deaths up to level 9 cost no dignity and from level 11 they do; level 10 is assumed to cost it.
         internal const byte MinDignityLossLevel = 10;
+        internal const short GiveUpDignityLoss = 20;
         internal const byte TimeSpacePenaltyPerLevel = 2;
         internal const byte MaxTimeSpacePenalty = 100;
         internal const byte TimeSpaceKillPointsAtSameLevel = 3;

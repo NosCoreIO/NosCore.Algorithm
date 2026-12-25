@@ -78,6 +78,15 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        [DataRow((byte)9, (short)0)]
+        [DataRow((byte)10, (short)20)]
+        [DataRow((byte)99, (short)20)]
+        public void GivingUpATimeSpaceCostsTheSameAtEveryLevelThatLosesDignity(byte level, short loss)
+        {
+            Assert.AreEqual(loss, new DignityService.DignityService().GetGiveUpDignityLoss(level));
+        }
+
+        [TestMethod]
         [DataRow((byte)1, false)]
         [DataRow((byte)10, false)]
         [DataRow((byte)11, true)]
