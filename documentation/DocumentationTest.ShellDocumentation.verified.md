@@ -233,7 +233,7 @@
 - Level  99: 0 20 40 80 120 160 200 300 0 - 20000 gold
 - Level 100: 0 0 0 0 0 0 0 0 0 - 0 gold
 
-## Heroic perfume cost (rarity 0 to 8)
-- Level  1: 1 41 81 121 161 201 241 281 321
-- Level 50: 50 90 130 170 210 250 290 330 370
-- Level 99: 99 139 179 219 259 299 339 379 419
+## Heroic perfume cost (rarity 0 to 8, then gold)
+- Level  1: 1 41 81 121 161 201 241 281 321 - 100000 gold
+- Level 50: 50 90 130 170 210 250 290 330 370 - 100000 gold
+- Level 99: 99 139 179 219 259 299 339 379 419 - 100000 gold

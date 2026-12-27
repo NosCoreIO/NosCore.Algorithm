@@ -65,7 +65,8 @@ namespace NosCore.Algorithm.ShellService
         /// Gets the gold that taking over an item bound to another player costs on top of the Perfume
         /// </summary>
         /// <param name="itemLevel">The item's level</param>
+        /// <param name="heroic">If the item is a champion item, which costs the same at every level</param>
         /// <returns>The gold, 0 for level 0 and from level 100</returns>
-        int GetPerfumeGoldCost(byte itemLevel);
+        int GetPerfumeGoldCost(byte itemLevel, bool heroic);
     }
 }

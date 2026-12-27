@@ -158,13 +158,19 @@ namespace NosCore.Algorithm.ShellService
         }
 
         /// <inheritdoc />
-        public int GetPerfumeGoldCost(byte itemLevel)
+        public int GetPerfumeGoldCost(byte itemLevel, bool heroic)
         {
+            if (heroic)
+            {
+                return HeroicPerfumeGold;
+            }
+
             var bracket = Array.FindLastIndex(PerfumeLevels, l => l <= itemLevel);
             return bracket < 0 ? 0 : PerfumeGold[bracket];
         }
 
         private const int HeroicPerfumePerRarity = 40;
+        private const int HeroicPerfumeGold = 100000;
 
         // The client's perfume window computes both costs itself. Each entry is the first item level
         // of a bracket; level 100 and above costs nothing, like level 0.
