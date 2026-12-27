@@ -104,5 +104,10 @@ namespace NosCore.Algorithm.FairyUpgradeService
         /// <param name="level">The fairy's current level</param>
         /// <returns>The perfume count</returns>
         short GetPerfumeCost(byte level);
+
+        /// <summary>
+        /// Gets the gold that taking over another player's fairy costs on top of the Perfume
+        /// </summary>
+        long PerfumeGoldCost { get; }
     }
 }

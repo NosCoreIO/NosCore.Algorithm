@@ -103,5 +103,8 @@ namespace NosCore.Algorithm.FairyUpgradeService
 
         /// <inheritdoc />
         public short GetPerfumeCost(byte level) => PerfumeCost[level];
+
+        /// <inheritdoc />
+        public long PerfumeGoldCost => 1000;
     }
 }
