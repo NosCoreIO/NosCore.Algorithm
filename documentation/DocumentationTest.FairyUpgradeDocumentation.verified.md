@@ -42,7 +42,7 @@
 - PvpAttackIncreased - LowestC: 1 to 1 - C: 1 to 3 - B: 3 to 5 - A: 4 to 7 - S: 8 to 14 - Step: 1
 - HpIncreasedPercent - LowestC: 1 to 1 - C: 1 to 4 - B: 2 to 5 - A: 4 to 7 - S: 10 to 14 - Step: 1
 
-## Perfume
+## Perfume (and 1000 gold)
 - +0 - 0
 - +1 - 10
 - +2 - 10

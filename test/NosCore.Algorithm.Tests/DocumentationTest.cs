@@ -466,7 +466,7 @@ namespace NosCore.Algorithm.Tests
             }
 
             resultBuilder.AppendLine();
-            resultBuilder.AppendLine("## Perfume");
+            resultBuilder.AppendLine($"## Perfume (and {service.PerfumeGoldCost} gold)");
             for (byte level = 0; level <= service.MaxLevel; level++)
             {
                 resultBuilder.AppendLine($"- +{level} - {service.GetPerfumeCost(level)}");
