@@ -974,12 +974,18 @@ namespace NosCore.Algorithm.Tests
 
             var resultBuilder = new StringBuilder("# Group Experience Share Table");
             resultBuilder.AppendLine();
-            byte[][] groups = [[40], [40, 40], [27, 76], [76, 27], [40, 40, 40], [90, 76, 76], [76, 90, 76], [10, 99, 99]];
+            (byte Level, byte ChampionLevel)[][] groups =
+            [
+                [(40, 0)], [(40, 0), (40, 0)], [(27, 0), (76, 0)], [(76, 0), (27, 0)], [(40, 0), (40, 0), (40, 0)],
+                [(90, 0), (76, 0), (76, 0)], [(76, 0), (90, 0), (76, 0)], [(10, 0), (99, 0), (99, 0)],
+                [(99, 80), (99, 10)], [(99, 10), (99, 80)], [(88, 1), (88, 1)], [(99, 60), (88, 1), (88, 1)], [(88, 1), (99, 60), (88, 1)],
+            ];
             foreach (var group in groups)
             {
-                var levelSum = group.Sum(level => level);
+                var weights = group.Select(member => experienceShareService.GetShareWeight(member.Level, member.ChampionLevel)).ToList();
+                var names = group.Select(member => member.ChampionLevel == 0 ? $"level {member.Level}" : $"level {member.Level} champion {member.ChampionLevel}").ToList();
                 resultBuilder.AppendLine(
-                    $"- Level {group[0]} with {string.Join(", ", group.Skip(1).Select(level => $"level {level}").DefaultIfEmpty("nobody"))} - Share: {experienceShareService.GetExperienceShare(group[0], levelSum):P2}");
+                    $"- L{names[0][1..]} with {string.Join(", ", names.Skip(1).DefaultIfEmpty("nobody"))} - Share: {experienceShareService.GetExperienceShare(weights[0], weights.Sum()):P2}");
             }
 
             return Verify(resultBuilder.ToString(), "md");

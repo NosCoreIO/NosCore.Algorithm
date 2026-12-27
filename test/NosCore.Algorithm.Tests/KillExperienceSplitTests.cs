@@ -39,5 +39,15 @@ namespace NosCore.Algorithm.Tests
         {
             Assert.AreEqual(expected, new RecoveryRateService.RecoveryRateService().GetStandingRate(resting, level, naturalHealing));
         }
+
+        [TestMethod]
+        [DataRow((byte)27, (byte)0, 27)]
+        [DataRow((byte)88, (byte)1, 88)]
+        [DataRow((byte)91, (byte)4, 93)]
+        [DataRow((byte)99, (byte)99, 148)]
+        public void TwoChampionLevelsWeighAsMuchAsOneLevelWhenAPartySharesAKill(byte level, byte championLevel, int expected)
+        {
+            Assert.AreEqual(expected, new ExperienceShareService.ExperienceShareService().GetShareWeight(level, championLevel));
+        }
     }
 }

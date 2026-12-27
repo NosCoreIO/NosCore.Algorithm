@@ -7,3 +7,8 @@
 - Level 90 with level 76, level 76 - Share: 37.19 %
 - Level 76 with level 90, level 76 - Share: 31.40 %
 - Level 10 with level 99, level 99 - Share: 4.81 %
+- Level 99 champion 80 with level 99 champion 10 - Share: 57.20 %
+- Level 99 champion 10 with level 99 champion 80 - Share: 42.80 %
+- Level 88 champion 1 with level 88 champion 1 - Share: 50.00 %
+- Level 99 champion 60 with level 88 champion 1, level 88 champion 1 - Share: 42.30 %
+- Level 88 champion 1 with level 99 champion 60, level 88 champion 1 - Share: 28.85 %
