@@ -90,6 +90,9 @@ namespace NosCore.Algorithm.Tests
                     $"- {level,2}% -> {level + 1,2}% - XP: {experienceService.GetFairyExperience(level)}");
             }
 
+            // A fairy at the highest level still shows what one more level would take.
+            resultBuilder.AppendLine($"- 110% - XP: {experienceService.GetFairyExperience(110)}");
+
             return Verify(resultBuilder.ToString(), "md");
         }
 
@@ -1452,6 +1455,10 @@ namespace NosCore.Algorithm.Tests
             Assert.AreEqual(64, service.GetDistanceDefence(2, 86, swordsman));
             Assert.AreEqual(90, service.GetMagicDefence(2, 86, swordsman));
             Assert.AreEqual(129, service.GetDodge(2, 86, swordsman));
+
+            // Magic only has a hit rate through the weapon.
+            Assert.AreEqual(0, service.GetHitRate(2, 86, MonsterStatService.MonsterAttackClass.Magic, swordsman));
+            Assert.AreEqual(70, worn.GetHitRate(2, 86, 1, MonsterStatService.MonsterAttackClass.Magic));
 
             // A level 33 race 3 archer growing 8/12/6, whose level 15 weapon and armour keep their worth as it grows.
             var archer = new MateStatService.MateGrowth(8, 12, 6);
