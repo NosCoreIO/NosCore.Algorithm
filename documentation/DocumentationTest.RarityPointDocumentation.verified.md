@@ -1,242 +1,246 @@
 ﻿# Rarity Point Table
 ## Rarity -2
-- Item level  0- 4 - Points: -4
-- Item level  5- 9 - Points: -8
-- Item level 10-14 - Points: -12
-- Item level 15-19 - Points: -16
-- Item level 20-24 - Points: -20
-- Item level 25-29 - Points: -24
-- Item level 30-34 - Points: -28
-- Item level 35-39 - Points: -32
-- Item level 40-44 - Points: -36
-- Item level 45-49 - Points: -40
-- Item level 50-54 - Points: -44
-- Item level 55-59 - Points: -48
-- Item level 60-64 - Points: -52
-- Item level 65-69 - Points: -56
-- Item level 70-74 - Points: -60
-- Item level 75-79 - Points: -64
-- Item level 80-84 - Points: -68
-- Item level 85-89 - Points: -72
-- Item level 90-94 - Points: -76
-- Item level 95-99 - Points: -80
+- Level  0 - Points: -20 - Champion: -20
+- Level  5 - Points: -20 - Champion: -20
+- Level 10 - Points: -20 - Champion: -20
+- Level 15 - Points: -20 - Champion: -20
+- Level 20 - Points: -20 - Champion: -20
+- Level 25 - Points: -20 - Champion: -20
+- Level 30 - Points: -20 - Champion: -20
+- Level 35 - Points: -20 - Champion: -20
+- Level 40 - Points: -20 - Champion: -20
+- Level 45 - Points: -20 - Champion: -20
+- Level 50 - Points: -20 - Champion: -20
+- Level 55 - Points: -20 - Champion: -20
+- Level 60 - Points: -20 - Champion: -20
+- Level 65 - Points: -20 - Champion: -20
+- Level 70 - Points: -20 - Champion: -20
+- Level 75 - Points: -20 - Champion: -20
+- Level 80 - Points: -20 - Champion: -20
+- Level 85 - Points: -20 - Champion: -20
+- Level 90 - Points: -20 - Champion: -20
+- Level 95 - Points: -20 - Champion: -20
 
 ## Rarity -1
-- Item level  0- 4 - Points: -2
-- Item level  5- 9 - Points: -4
-- Item level 10-14 - Points: -6
-- Item level 15-19 - Points: -8
-- Item level 20-24 - Points: -10
-- Item level 25-29 - Points: -12
-- Item level 30-34 - Points: -14
-- Item level 35-39 - Points: -16
-- Item level 40-44 - Points: -18
-- Item level 45-49 - Points: -20
-- Item level 50-54 - Points: -22
-- Item level 55-59 - Points: -24
-- Item level 60-64 - Points: -26
-- Item level 65-69 - Points: -28
-- Item level 70-74 - Points: -30
-- Item level 75-79 - Points: -32
-- Item level 80-84 - Points: -34
-- Item level 85-89 - Points: -36
-- Item level 90-94 - Points: -38
-- Item level 95-99 - Points: -40
+- Level  0 - Points: -10 - Champion: -10
+- Level  5 - Points: -10 - Champion: -10
+- Level 10 - Points: -10 - Champion: -10
+- Level 15 - Points: -10 - Champion: -10
+- Level 20 - Points: -10 - Champion: -10
+- Level 25 - Points: -10 - Champion: -10
+- Level 30 - Points: -10 - Champion: -10
+- Level 35 - Points: -10 - Champion: -10
+- Level 40 - Points: -10 - Champion: -10
+- Level 45 - Points: -10 - Champion: -10
+- Level 50 - Points: -10 - Champion: -10
+- Level 55 - Points: -10 - Champion: -10
+- Level 60 - Points: -10 - Champion: -10
+- Level 65 - Points: -10 - Champion: -10
+- Level 70 - Points: -10 - Champion: -10
+- Level 75 - Points: -10 - Champion: -10
+- Level 80 - Points: -10 - Champion: -10
+- Level 85 - Points: -10 - Champion: -10
+- Level 90 - Points: -10 - Champion: -10
+- Level 95 - Points: -10 - Champion: -10
 
 ## Rarity 0
-- Item level  0- 4 - Points: 0
-- Item level  5- 9 - Points: 0
-- Item level 10-14 - Points: 0
-- Item level 15-19 - Points: 0
-- Item level 20-24 - Points: 0
-- Item level 25-29 - Points: 0
-- Item level 30-34 - Points: 0
-- Item level 35-39 - Points: 0
-- Item level 40-44 - Points: 0
-- Item level 45-49 - Points: 0
-- Item level 50-54 - Points: 0
-- Item level 55-59 - Points: 0
-- Item level 60-64 - Points: 0
-- Item level 65-69 - Points: 0
-- Item level 70-74 - Points: 0
-- Item level 75-79 - Points: 0
-- Item level 80-84 - Points: 0
-- Item level 85-89 - Points: 0
-- Item level 90-94 - Points: 0
-- Item level 95-99 - Points: 0
+- Level  0 - Points: 0 - Champion: 0
+- Level  5 - Points: 0 - Champion: 0
+- Level 10 - Points: 0 - Champion: 0
+- Level 15 - Points: 0 - Champion: 0
+- Level 20 - Points: 0 - Champion: 0
+- Level 25 - Points: 0 - Champion: 0
+- Level 30 - Points: 0 - Champion: 0
+- Level 35 - Points: 0 - Champion: 0
+- Level 40 - Points: 0 - Champion: 0
+- Level 45 - Points: 0 - Champion: 0
+- Level 50 - Points: 0 - Champion: 0
+- Level 55 - Points: 0 - Champion: 0
+- Level 60 - Points: 0 - Champion: 0
+- Level 65 - Points: 0 - Champion: 0
+- Level 70 - Points: 0 - Champion: 0
+- Level 75 - Points: 0 - Champion: 0
+- Level 80 - Points: 0 - Champion: 0
+- Level 85 - Points: 0 - Champion: 0
+- Level 90 - Points: 0 - Champion: 0
+- Level 95 - Points: 0 - Champion: 0
 
 ## Rarity 1
-- Item level  0- 4 - Points: 1
-- Item level  5- 9 - Points: 2
-- Item level 10-14 - Points: 3
-- Item level 15-19 - Points: 4
-- Item level 20-24 - Points: 5
-- Item level 25-29 - Points: 6
-- Item level 30-34 - Points: 7
-- Item level 35-39 - Points: 8
-- Item level 40-44 - Points: 9
-- Item level 45-49 - Points: 10
-- Item level 50-54 - Points: 11
-- Item level 55-59 - Points: 12
-- Item level 60-64 - Points: 13
-- Item level 65-69 - Points: 14
-- Item level 70-74 - Points: 15
-- Item level 75-79 - Points: 16
-- Item level 80-84 - Points: 17
-- Item level 85-89 - Points: 18
-- Item level 90-94 - Points: 19
-- Item level 95-99 - Points: 20
+- Level  0 - Points: 1 - Champion: 20
+- Level  5 - Points: 2 - Champion: 20
+- Level 10 - Points: 3 - Champion: 20
+- Level 15 - Points: 4 - Champion: 20
+- Level 20 - Points: 5 - Champion: 21
+- Level 25 - Points: 6 - Champion: 21
+- Level 30 - Points: 7 - Champion: 21
+- Level 35 - Points: 8 - Champion: 21
+- Level 40 - Points: 9 - Champion: 22
+- Level 45 - Points: 10 - Champion: 22
+- Level 50 - Points: 11 - Champion: 22
+- Level 55 - Points: 12 - Champion: 22
+- Level 60 - Points: 13 - Champion: 23
+- Level 65 - Points: 14 - Champion: 23
+- Level 70 - Points: 15 - Champion: 23
+- Level 75 - Points: 16 - Champion: 23
+- Level 80 - Points: 17 - Champion: 24
+- Level 85 - Points: 18 - Champion: 24
+- Level 90 - Points: 19 - Champion: 24
+- Level 95 - Points: 20 - Champion: 24
 
 ## Rarity 2
-- Item level  0- 4 - Points: 2
-- Item level  5- 9 - Points: 4
-- Item level 10-14 - Points: 6
-- Item level 15-19 - Points: 8
-- Item level 20-24 - Points: 10
-- Item level 25-29 - Points: 12
-- Item level 30-34 - Points: 14
-- Item level 35-39 - Points: 16
-- Item level 40-44 - Points: 18
-- Item level 45-49 - Points: 20
-- Item level 50-54 - Points: 22
-- Item level 55-59 - Points: 24
-- Item level 60-64 - Points: 26
-- Item level 65-69 - Points: 28
-- Item level 70-74 - Points: 30
-- Item level 75-79 - Points: 32
-- Item level 80-84 - Points: 34
-- Item level 85-89 - Points: 36
-- Item level 90-94 - Points: 38
-- Item level 95-99 - Points: 40
+- Level  0 - Points: 2 - Champion: 40
+- Level  5 - Points: 4 - Champion: 40
+- Level 10 - Points: 6 - Champion: 41
+- Level 15 - Points: 8 - Champion: 41
+- Level 20 - Points: 10 - Champion: 42
+- Level 25 - Points: 12 - Champion: 42
+- Level 30 - Points: 14 - Champion: 43
+- Level 35 - Points: 16 - Champion: 43
+- Level 40 - Points: 18 - Champion: 44
+- Level 45 - Points: 20 - Champion: 44
+- Level 50 - Points: 22 - Champion: 45
+- Level 55 - Points: 24 - Champion: 45
+- Level 60 - Points: 26 - Champion: 46
+- Level 65 - Points: 28 - Champion: 46
+- Level 70 - Points: 30 - Champion: 47
+- Level 75 - Points: 32 - Champion: 47
+- Level 80 - Points: 34 - Champion: 48
+- Level 85 - Points: 36 - Champion: 48
+- Level 90 - Points: 38 - Champion: 49
+- Level 95 - Points: 40 - Champion: 49
 
 ## Rarity 3
-- Item level  0- 4 - Points: 3
-- Item level  5- 9 - Points: 6
-- Item level 10-14 - Points: 9
-- Item level 15-19 - Points: 12
-- Item level 20-24 - Points: 15
-- Item level 25-29 - Points: 18
-- Item level 30-34 - Points: 21
-- Item level 35-39 - Points: 24
-- Item level 40-44 - Points: 27
-- Item level 45-49 - Points: 30
-- Item level 50-54 - Points: 33
-- Item level 55-59 - Points: 36
-- Item level 60-64 - Points: 39
-- Item level 65-69 - Points: 42
-- Item level 70-74 - Points: 45
-- Item level 75-79 - Points: 48
-- Item level 80-84 - Points: 51
-- Item level 85-89 - Points: 54
-- Item level 90-94 - Points: 57
-- Item level 95-99 - Points: 60
+- Level  0 - Points: 3 - Champion: 60
+- Level  5 - Points: 6 - Champion: 60
+- Level 10 - Points: 9 - Champion: 61
+- Level 15 - Points: 12 - Champion: 62
+- Level 20 - Points: 15 - Champion: 63
+- Level 25 - Points: 18 - Champion: 63
+- Level 30 - Points: 21 - Champion: 64
+- Level 35 - Points: 24 - Champion: 65
+- Level 40 - Points: 27 - Champion: 66
+- Level 45 - Points: 30 - Champion: 66
+- Level 50 - Points: 33 - Champion: 67
+- Level 55 - Points: 36 - Champion: 68
+- Level 60 - Points: 39 - Champion: 69
+- Level 65 - Points: 42 - Champion: 69
+- Level 70 - Points: 45 - Champion: 70
+- Level 75 - Points: 48 - Champion: 71
+- Level 80 - Points: 51 - Champion: 72
+- Level 85 - Points: 54 - Champion: 72
+- Level 90 - Points: 57 - Champion: 73
+- Level 95 - Points: 60 - Champion: 74
 
 ## Rarity 4
-- Item level  0- 4 - Points: 4
-- Item level  5- 9 - Points: 8
-- Item level 10-14 - Points: 12
-- Item level 15-19 - Points: 16
-- Item level 20-24 - Points: 20
-- Item level 25-29 - Points: 24
-- Item level 30-34 - Points: 28
-- Item level 35-39 - Points: 32
-- Item level 40-44 - Points: 36
-- Item level 45-49 - Points: 40
-- Item level 50-54 - Points: 44
-- Item level 55-59 - Points: 48
-- Item level 60-64 - Points: 52
-- Item level 65-69 - Points: 56
-- Item level 70-74 - Points: 60
-- Item level 75-79 - Points: 64
-- Item level 80-84 - Points: 68
-- Item level 85-89 - Points: 72
-- Item level 90-94 - Points: 76
-- Item level 95-99 - Points: 80
+- Level  0 - Points: 4 - Champion: 80
+- Level  5 - Points: 8 - Champion: 81
+- Level 10 - Points: 12 - Champion: 82
+- Level 15 - Points: 16 - Champion: 83
+- Level 20 - Points: 20 - Champion: 84
+- Level 25 - Points: 24 - Champion: 85
+- Level 30 - Points: 28 - Champion: 86
+- Level 35 - Points: 32 - Champion: 87
+- Level 40 - Points: 36 - Champion: 88
+- Level 45 - Points: 40 - Champion: 89
+- Level 50 - Points: 44 - Champion: 90
+- Level 55 - Points: 48 - Champion: 91
+- Level 60 - Points: 52 - Champion: 92
+- Level 65 - Points: 56 - Champion: 93
+- Level 70 - Points: 60 - Champion: 94
+- Level 75 - Points: 64 - Champion: 95
+- Level 80 - Points: 68 - Champion: 96
+- Level 85 - Points: 72 - Champion: 97
+- Level 90 - Points: 76 - Champion: 98
+- Level 95 - Points: 80 - Champion: 99
 
 ## Rarity 5
-- Item level  0- 4 - Points: 5
-- Item level  5- 9 - Points: 10
-- Item level 10-14 - Points: 15
-- Item level 15-19 - Points: 20
-- Item level 20-24 - Points: 25
-- Item level 25-29 - Points: 30
-- Item level 30-34 - Points: 35
-- Item level 35-39 - Points: 40
-- Item level 40-44 - Points: 45
-- Item level 45-49 - Points: 50
-- Item level 50-54 - Points: 55
-- Item level 55-59 - Points: 60
-- Item level 60-64 - Points: 65
-- Item level 65-69 - Points: 70
-- Item level 70-74 - Points: 75
-- Item level 75-79 - Points: 80
-- Item level 80-84 - Points: 85
-- Item level 85-89 - Points: 90
-- Item level 90-94 - Points: 95
-- Item level 95-99 - Points: 100
+- Level  0 - Points: 5 - Champion: 100
+- Level  5 - Points: 10 - Champion: 101
+- Level 10 - Points: 15 - Champion: 102
+- Level 15 - Points: 20 - Champion: 103
+- Level 20 - Points: 25 - Champion: 105
+- Level 25 - Points: 30 - Champion: 106
+- Level 30 - Points: 35 - Champion: 107
+- Level 35 - Points: 40 - Champion: 108
+- Level 40 - Points: 45 - Champion: 110
+- Level 45 - Points: 50 - Champion: 111
+- Level 50 - Points: 55 - Champion: 112
+- Level 55 - Points: 60 - Champion: 113
+- Level 60 - Points: 65 - Champion: 115
+- Level 65 - Points: 70 - Champion: 116
+- Level 70 - Points: 75 - Champion: 117
+- Level 75 - Points: 80 - Champion: 118
+- Level 80 - Points: 85 - Champion: 120
+- Level 85 - Points: 90 - Champion: 121
+- Level 90 - Points: 95 - Champion: 122
+- Level 95 - Points: 100 - Champion: 123
 
 ## Rarity 6
-- Item level  0- 4 - Points: 7
-- Item level  5- 9 - Points: 14
-- Item level 10-14 - Points: 21
-- Item level 15-19 - Points: 28
-- Item level 20-24 - Points: 35
-- Item level 25-29 - Points: 42
-- Item level 30-34 - Points: 49
-- Item level 35-39 - Points: 56
-- Item level 40-44 - Points: 63
-- Item level 45-49 - Points: 70
-- Item level 50-54 - Points: 77
-- Item level 55-59 - Points: 84
-- Item level 60-64 - Points: 91
-- Item level 65-69 - Points: 98
-- Item level 70-74 - Points: 105
-- Item level 75-79 - Points: 112
-- Item level 80-84 - Points: 119
-- Item level 85-89 - Points: 126
-- Item level 90-94 - Points: 133
-- Item level 95-99 - Points: 140
+- Level  0 - Points: 7 - Champion: 140
+- Level  5 - Points: 14 - Champion: 141
+- Level 10 - Points: 21 - Champion: 143
+- Level 15 - Points: 28 - Champion: 145
+- Level 20 - Points: 35 - Champion: 147
+- Level 25 - Points: 42 - Champion: 148
+- Level 30 - Points: 49 - Champion: 150
+- Level 35 - Points: 56 - Champion: 152
+- Level 40 - Points: 63 - Champion: 154
+- Level 45 - Points: 70 - Champion: 155
+- Level 50 - Points: 77 - Champion: 157
+- Level 55 - Points: 84 - Champion: 159
+- Level 60 - Points: 91 - Champion: 161
+- Level 65 - Points: 98 - Champion: 162
+- Level 70 - Points: 105 - Champion: 164
+- Level 75 - Points: 112 - Champion: 166
+- Level 80 - Points: 119 - Champion: 168
+- Level 85 - Points: 126 - Champion: 169
+- Level 90 - Points: 133 - Champion: 171
+- Level 95 - Points: 140 - Champion: 173
 
 ## Rarity 7
-- Item level  0- 4 - Points: 10
-- Item level  5- 9 - Points: 20
-- Item level 10-14 - Points: 30
-- Item level 15-19 - Points: 40
-- Item level 20-24 - Points: 50
-- Item level 25-29 - Points: 60
-- Item level 30-34 - Points: 70
-- Item level 35-39 - Points: 80
-- Item level 40-44 - Points: 90
-- Item level 45-49 - Points: 100
-- Item level 50-54 - Points: 110
-- Item level 55-59 - Points: 120
-- Item level 60-64 - Points: 130
-- Item level 65-69 - Points: 140
-- Item level 70-74 - Points: 150
-- Item level 75-79 - Points: 160
-- Item level 80-84 - Points: 170
-- Item level 85-89 - Points: 180
-- Item level 90-94 - Points: 190
-- Item level 95-99 - Points: 200
+- Level  0 - Points: 10 - Champion: 200
+- Level  5 - Points: 20 - Champion: 202
+- Level 10 - Points: 30 - Champion: 205
+- Level 15 - Points: 40 - Champion: 207
+- Level 20 - Points: 50 - Champion: 210
+- Level 25 - Points: 60 - Champion: 212
+- Level 30 - Points: 70 - Champion: 215
+- Level 35 - Points: 80 - Champion: 217
+- Level 40 - Points: 90 - Champion: 220
+- Level 45 - Points: 100 - Champion: 222
+- Level 50 - Points: 110 - Champion: 225
+- Level 55 - Points: 120 - Champion: 227
+- Level 60 - Points: 130 - Champion: 230
+- Level 65 - Points: 140 - Champion: 232
+- Level 70 - Points: 150 - Champion: 235
+- Level 75 - Points: 160 - Champion: 237
+- Level 80 - Points: 170 - Champion: 240
+- Level 85 - Points: 180 - Champion: 242
+- Level 90 - Points: 190 - Champion: 245
+- Level 95 - Points: 200 - Champion: 247
 
 ## Rarity 8
-- Item level  0- 4 - Points: 15
-- Item level  5- 9 - Points: 30
-- Item level 10-14 - Points: 45
-- Item level 15-19 - Points: 60
-- Item level 20-24 - Points: 75
-- Item level 25-29 - Points: 90
-- Item level 30-34 - Points: 105
-- Item level 35-39 - Points: 120
-- Item level 40-44 - Points: 135
-- Item level 45-49 - Points: 150
-- Item level 50-54 - Points: 165
-- Item level 55-59 - Points: 180
-- Item level 60-64 - Points: 195
-- Item level 65-69 - Points: 210
-- Item level 70-74 - Points: 225
-- Item level 75-79 - Points: 240
-- Item level 80-84 - Points: 255
-- Item level 85-89 - Points: 270
-- Item level 90-94 - Points: 285
-- Item level 95-99 - Points: 300
+- Level  0 - Points: 12 to 14 - Champion: 240 to 290
+- Level  5 - Points: 24 to 29 - Champion: 243 to 293
+- Level 10 - Points: 36 to 43 - Champion: 246 to 297
+- Level 15 - Points: 48 to 58 - Champion: 249 to 300
+- Level 20 - Points: 60 to 72 - Champion: 252 to 304
+- Level 25 - Points: 72 to 87 - Champion: 255 to 308
+- Level 30 - Points: 84 to 101 - Champion: 258 to 311
+- Level 35 - Points: 96 to 116 - Champion: 261 to 315
+- Level 40 - Points: 108 to 130 - Champion: 264 to 319
+- Level 45 - Points: 120 to 145 - Champion: 267 to 322
+- Level 50 - Points: 132 to 159 - Champion: 270 to 326
+- Level 55 - Points: 144 to 174 - Champion: 273 to 329
+- Level 60 - Points: 156 to 188 - Champion: 276 to 333
+- Level 65 - Points: 168 to 203 - Champion: 279 to 337
+- Level 70 - Points: 180 to 217 - Champion: 282 to 340
+- Level 75 - Points: 192 to 232 - Champion: 285 to 344
+- Level 80 - Points: 204 to 246 - Champion: 288 to 348
+- Level 85 - Points: 216 to 261 - Champion: 291 to 351
+- Level 90 - Points: 228 to 275 - Champion: 294 to 355
+- Level 95 - Points: 240 to 290 - Champion: 297 to 358
+
+## Stat of each point
+- Weapon - Damage (70%), HitRate (30%)
+- Armour - CloseDefence (40%), DistanceDefence (35%), MagicDefence (15%), Dodge (10%)

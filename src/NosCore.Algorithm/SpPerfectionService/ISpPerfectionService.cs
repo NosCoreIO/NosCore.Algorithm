@@ -38,18 +38,12 @@ namespace NosCore.Algorithm.SpPerfectionService
         short GetStoneCost(byte perfection);
 
         /// <summary>
-        /// Gets the fewest points a successful attempt from a specific perfection adds to the rolled stat
+        /// Gets the points a successful attempt from a specific perfection adds to the rolled stat
         /// </summary>
         /// <param name="perfection">The card's current perfection</param>
-        /// <returns>The minimum gain</returns>
-        byte GetMinimumGain(byte perfection);
-
-        /// <summary>
-        /// Gets the most points a successful attempt from a specific perfection adds to the rolled stat
-        /// </summary>
-        /// <param name="perfection">The card's current perfection</param>
-        /// <returns>The maximum gain</returns>
-        byte GetMaximumGain(byte perfection);
+        /// <param name="roll">The roll, in [0, 1)</param>
+        /// <returns>The points added</returns>
+        byte GetGain(byte perfection, double roll);
 
         /// <summary>
         /// Gets the attack a card's perfection attack points add while it is worn and transformed
