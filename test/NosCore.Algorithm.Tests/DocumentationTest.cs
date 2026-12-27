@@ -1085,6 +1085,24 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public Task PartnerGearExchangeDocumentation()
+        {
+            var partnerGearExchangeService = new PartnerGearExchangeService.PartnerGearExchangeService();
+
+            var resultBuilder = new StringBuilder("# Partner Gear Exchange Table");
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("What turning a player's weapon or armour into a partner's costs, by the level of the item.");
+            for (byte level = 1; level <= 99; level++)
+            {
+                resultBuilder.AppendLine(
+                    $"- Level {level,2} - Gold: {partnerGearExchangeService.GetGoldCost(level),6} - River Sand: {partnerGearExchangeService.GetSandCost(level)}");
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
         public Task TimeSpacePenaltyDocumentation()
         {
             var timeSpacePenaltyService = new TimeSpacePenaltyService.TimeSpacePenaltyService();
