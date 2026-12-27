@@ -22,9 +22,11 @@ namespace NosCore.Algorithm
         internal const byte LateActExtraLevelGap = 5;
         internal const byte MinRichGoldMonsterLevel = 73;
         internal const int RichGoldPercent = 140;
-        internal const byte MaxGenerousGoldMonsterLevel = 31;
+        internal const byte MaxGenerousGoldMonsterLevel = 32;
+        internal const byte MaxGoldlessChaserLevel = 31;
+        internal const byte MaxMonsterLevelForDropPenalty = 31;
         internal const double GenerousGoldDropChance = 0.5;
-        internal const double GoldDropChance = 0.03;
+        internal const double GoldDropChance = 0.04;
         internal const byte MaxEasyCaptureLevel = 19;
         internal const byte EasyCaptureRate = 90;
         internal const byte CaptureRate = 50;

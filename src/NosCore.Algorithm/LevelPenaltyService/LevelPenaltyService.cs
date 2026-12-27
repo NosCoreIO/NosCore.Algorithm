@@ -21,22 +21,15 @@ namespace NosCore.Algorithm.LevelPenaltyService
         public double GetLateActExperiencePenalty(byte playerLevel, byte monsterLevel) =>
             ExperienceShare(playerLevel - monsterLevel - Constants.LateActExtraLevelGap);
 
+        // The steps are read off about 57 000 kills, so their exact limits are approximate.
         /// <inheritdoc />
-        public double GetGoldPenalty(byte playerLevel, byte monsterLevel)
+        public double GetGoldPenalty(byte playerLevel, byte monsterLevel) => (playerLevel - monsterLevel) switch
         {
-            return (playerLevel - monsterLevel) switch
-            {
-                <= 4 => 1,
-                5 => 0.9,
-                6 => 0.7,
-                7 => 0.5,
-                8 => 0.3,
-                9 => 0.2,
-                <= 18 => 0.1,
-                <= 29 => 0.05,
-                _ => 0
-            };
-        }
+            <= 9 => 1,
+            <= 14 => 0.7,
+            <= 18 => 0.2,
+            _ => 0
+        };
 
         /// <inheritdoc />
         public double GetJobExperiencePenalty(byte playerLevel, byte monsterLevel) =>
