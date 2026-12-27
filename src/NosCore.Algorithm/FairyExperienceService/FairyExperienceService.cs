@@ -11,7 +11,7 @@ namespace NosCore.Algorithm.FairyExperienceService
     /// </summary>
     public class FairyExperienceService : IFairyExperienceService
     {
-        private readonly int[] _fairyXpData = new int[Constants.MaxFairyLevel];
+        private readonly int[] _fairyXpData = new int[Constants.MaxFairyLevel + 1];
 
         /// <summary>
         /// Initializes a new instance of the FairyExperienceService and pre-calculates experience requirements for all fairy levels
@@ -26,7 +26,7 @@ namespace NosCore.Algorithm.FairyExperienceService
         }
 
         /// <summary>
-        /// Gets the experience required for a fairy to reach a specific level
+        /// Gets the experience a fairy at a level needs for the next one, the highest level included
         /// </summary>
         /// <param name="level">The fairy level</param>
         /// <returns>The experience required</returns>

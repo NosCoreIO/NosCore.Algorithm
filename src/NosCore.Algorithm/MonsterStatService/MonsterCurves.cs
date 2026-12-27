@@ -115,7 +115,7 @@ namespace NosCore.Algorithm.MonsterStatService
             var weaponShare = weaponLevel is { } weapon ? WeaponHitRatePerLevel * weapon : -WeaponHitRate;
             return attackClass switch
             {
-                MonsterAttackClass.Magic => MagicHitRate,
+                MonsterAttackClass.Magic => weaponLevel is null ? 0 : MagicHitRate,
                 MonsterAttackClass.Ranged => (2 * curves.MeleeHitRate.LevelShare(level, rangedGrowth, AttackGrowthDivisor)) + weaponShare + curves.RangedHitRateConstant,
                 _ => curves.MeleeHitRate.At(level, rangedGrowth, AttackGrowthDivisor) + weaponShare,
             };
