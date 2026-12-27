@@ -102,7 +102,7 @@
 - ArmorMpIncreasedPercent - Value: 1, 2, 4, 7, 10, 13
 - ArmorDodgeIncreased - Value: 10, 20, 40, 70, 100, 150
 - ArmorDodgeIncreasedPercent - Value: 1, 2, 4, 6, 8, 12
-- ArmorElementalDamageTakenReduced - Value: 1, 2, 4, 6, 8, 12
+- ArmorElementalDamageTakenReduced - Value: 2, 2, 4, 6, 8, 12
 - ArmorCriticalDamageTakenReduced - Value: 4, 7, 10, 15, 20, 25
 - ArmorCriticalChanceTakenReduced - Value: 1, 3, 5, 7, 10, 15
 - ArmorDebuffResistance - Value: 1, 2, 4, 6, 8, 12

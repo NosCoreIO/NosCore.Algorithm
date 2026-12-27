@@ -7,7 +7,7 @@
 namespace NosCore.Algorithm.RarityPointService
 {
     /// <summary>
-    /// Service for the stat points an equipment's rarity adds
+    /// Service for the stat points an equipment's rarity adds. Every roll is in [0, 1).
     /// </summary>
     public interface IRarityPointService
     {
@@ -15,8 +15,24 @@ namespace NosCore.Algorithm.RarityPointService
         /// Gets the points an item of a given rarity and level adds to its stats
         /// </summary>
         /// <param name="rarity">The item's rarity</param>
-        /// <param name="itemLevel">The item's level</param>
-        /// <returns>The rarity points</returns>
-        int GetRarityPoint(sbyte rarity, byte itemLevel);
+        /// <param name="itemLevel">The item's level, or its champion level for champion equipment</param>
+        /// <param name="isChampion">Whether the item is champion equipment</param>
+        /// <param name="roll">The roll that decides how much a rarity 8 is worth; the other rarities do not vary</param>
+        /// <returns>The rarity points, negative for a negative rarity</returns>
+        int GetRarityPoint(sbyte rarity, byte itemLevel, bool isChampion, double roll);
+
+        /// <summary>
+        /// Gets the stat one point of a weapon goes to
+        /// </summary>
+        /// <param name="roll">The roll</param>
+        /// <returns>The damage or the hit rate</returns>
+        RarityStat GetWeaponStat(double roll);
+
+        /// <summary>
+        /// Gets the stat one point of an armour goes to
+        /// </summary>
+        /// <param name="roll">The roll</param>
+        /// <returns>One of the three defences or the dodge</returns>
+        RarityStat GetArmourStat(double roll);
     }
 }

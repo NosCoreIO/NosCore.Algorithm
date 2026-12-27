@@ -5,6 +5,7 @@
 // -----------------------------------
 
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -562,7 +563,7 @@ namespace NosCore.Algorithm.Tests
             for (byte perfection = 0; perfection < spPerfectionService.MaxPerfection; perfection++)
             {
                 resultBuilder.AppendLine(
-                    $"- {perfection} to {perfection + 1} - Success: {spPerfectionService.GetSuccessRate(perfection)}% - Gold: {spPerfectionService.GetGoldCost(perfection)} - Stones: {spPerfectionService.GetStoneCost(perfection)} - Gain: {spPerfectionService.GetMinimumGain(perfection)} to {spPerfectionService.GetMaximumGain(perfection)}");
+                    $"- {perfection} to {perfection + 1} - Success: {spPerfectionService.GetSuccessRate(perfection)}% - Gold: {spPerfectionService.GetGoldCost(perfection)} - Stones: {spPerfectionService.GetStoneCost(perfection)} - Gain: {string.Join(", ", Shares(roll => spPerfectionService.GetGain(perfection, roll)))}");
             }
 
             resultBuilder.AppendLine();
@@ -1221,12 +1222,27 @@ namespace NosCore.Algorithm.Tests
                 resultBuilder.AppendLine($"## Rarity {rarity}");
                 for (byte level = 0; level < 100; level += 5)
                 {
-                    resultBuilder.AppendLine($"- Item level {level,2}-{level + 4,2} - Points: {rarityPointService.GetRarityPoint(rarity, level)}");
+                    resultBuilder.AppendLine($"- Level {level,2} - Points: {Range(rarity, level, false)} - Champion: {Range(rarity, level, true)}");
                 }
             }
 
+            resultBuilder.AppendLine();
+            resultBuilder.AppendLine("## Stat of each point");
+            resultBuilder.AppendLine($"- Weapon - {string.Join(", ", Shares(rarityPointService.GetWeaponStat))}");
+            resultBuilder.AppendLine($"- Armour - {string.Join(", ", Shares(rarityPointService.GetArmourStat))}");
+
             return Verify(resultBuilder.ToString(), "md");
+
+            string Range(sbyte rarity, byte level, bool isChampion)
+            {
+                var lowest = rarityPointService.GetRarityPoint(rarity, level, isChampion, 0);
+                var highest = rarityPointService.GetRarityPoint(rarity, level, isChampion, 0.999);
+                return lowest == highest ? $"{lowest}" : $"{lowest} to {highest}";
+            }
         }
+
+        private static IEnumerable<string> Shares<T>(Func<double, T> outcome) =>
+            Enumerable.Range(0, 100).GroupBy(percent => outcome((percent + 0.5) / 100)).Select(share => $"{share.Key} ({share.Count()}%)");
 
         [TestMethod]
         public Task SpecialistPointDocumentation()

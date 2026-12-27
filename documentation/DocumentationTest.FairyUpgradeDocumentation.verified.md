@@ -20,24 +20,24 @@
 - S - Weight: 0.8 - Most: 2
 
 ## Values
-- HpIncreased - LowestC: 200 to 500 - C: 400 to 1190 - B: 1020 to 2200 - A: 2010 to 3480 - S: 3980 to 6500 - Step: 10
-- MpIncreased - LowestC: 210 to 490 - C: 400 to 1200 - B: 1080 to 2190 - A: 2070 to 3480 - S: 4190 to 6500 - Step: 10
+- HpIncreased - LowestC: 200 to 500 - C: 400 to 1200 - B: 1020 to 2200 - A: 2010 to 3480 - S: 3980 to 6500 - Step: 10
+- MpIncreased - LowestC: 210 to 500 - C: 400 to 1200 - B: 1080 to 2190 - A: 2070 to 3480 - S: 4190 to 6500 - Step: 10
 - MpIncreasedPercent - LowestC: 1 to 1 - C: 1 to 4 - B: 2 to 5 - A: 4 to 7 - S: 9 to 14 - Step: 1
-- CriticalDamageTakenReduced - LowestC: 1 to 1 - C: 2 to 6 - B: 4 to 10 - A: 8 to 14 - S: 16 to 23 - Step: 1
+- CriticalDamageTakenReduced - LowestC: 1 to 1 - C: 2 to 6 - B: 4 to 10 - A: 8 to 14 - S: 16 to 25 - Step: 1
 - CriticalChanceTakenReduced - LowestC: 1 to 1 - C: 1 to 4 - B: 2 to 5 - A: 4 to 7 - S: 10 to 14 - Step: 1
-- DefenceIncreased - LowestC: 6 to 6 - C: 8 to 16 - B: 15 to 42 - A: 41 to 62 - S: 93 to 130 - Step: 1
-- CriticalDamageIncreased - LowestC: 2 to 2 - C: 2 to 6 - B: 4 to 10 - A: 8 to 14 - S: 16 to 25 - Step: 1
+- DefenceIncreased - LowestC: 6 to 6 - C: 8 to 16 - B: 15 to 42 - A: 40 to 65 - S: 93 to 130 - Step: 1
+- CriticalDamageIncreased - LowestC: 2 to 2 - C: 2 to 6 - B: 4 to 10 - A: 8 to 14 - S: 15 to 25 - Step: 1
 - ExperienceIncreased - LowestC: 1 to 1 - C: 1 to 3 - B: 1 to 4 - A: 3 to 5 - S: 7 to 13 - Step: 1
 - DebuffResistance - LowestC: 1 to 1 - C: 1 to 3 - B: 1 to 4 - A: 3 to 5 - S: 7 to 13 - Step: 1
 - PvpDamageTakenReduced - LowestC: 1 to 1 - C: 1 to 3 - B: 1 to 4 - A: 3 to 5 - S: 7 to 13 - Step: 1
 - DefenceIncreasedPercent - LowestC: 1 to 1 - C: 1 to 3 - B: 1 to 4 - A: 3 to 5 - S: 7 to 12 - Step: 1
 - ResistancesIncreased - LowestC: 1 to 1 - C: 1 to 3 - B: 1 to 4 - A: 3 to 5 - S: 7 to 13 - Step: 1
 - HeroExperienceIncreased - LowestC: 1 to 1 - C: 1 to 3 - B: 1 to 4 - A: 3 to 5 - S: 7 to 13 - Step: 1
-- FairyElementIncreased - LowestC: 1 to 1 - C: 2 to 4 - B: 5 to 10 - A: 8 to 14 - S: 16 to 25 - Step: 1
+- FairyElementIncreased - LowestC: 1 to 1 - C: 2 to 4 - B: 4 to 10 - A: 8 to 14 - S: 16 to 25 - Step: 1
 - AttackIncreasedPercent - LowestC: 1 to 1 - C: 1 to 4 - B: 2 to 5 - A: 4 to 5 - S: 7 to 13 - Step: 1
 - CriticalChanceIncreased - LowestC: 1 to 1 - C: 1 to 4 - B: 2 to 5 - A: 4 to 5 - S: 7 to 13 - Step: 1
-- AttackIncreased - LowestC: 12 to 12 - C: 16 to 32 - B: 37 to 81 - A: 85 to 126 - S: 163 to 249 - Step: 1
-- GoldIncreased - LowestC: 1 to 1 - C: 2 to 6 - B: 4 to 10 - A: 8 to 14 - S: 15 to 24 - Step: 1
+- AttackIncreased - LowestC: 12 to 12 - C: 16 to 32 - B: 30 to 82 - A: 81 to 130 - S: 163 to 250 - Step: 1
+- GoldIncreased - LowestC: 1 to 1 - C: 2 to 6 - B: 4 to 10 - A: 8 to 14 - S: 15 to 25 - Step: 1
 - PvpEnemyResistancesReduced - LowestC: 1 to 1 - C: 1 to 4 - B: 2 to 5 - A: 4 to 7 - S: 8 to 14 - Step: 1
 - PvpAttackIncreased - LowestC: 1 to 1 - C: 1 to 3 - B: 3 to 5 - A: 4 to 7 - S: 8 to 14 - Step: 1
 - HpIncreasedPercent - LowestC: 1 to 1 - C: 1 to 4 - B: 2 to 5 - A: 4 to 7 - S: 10 to 14 - Step: 1

@@ -1,104 +1,104 @@
 ﻿# Specialist Card Perfection Table
-- 0 to 1 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 1 to 2 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 2 to 3 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 3 to 4 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 4 to 5 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 5 to 6 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 6 to 7 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 7 to 8 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 8 to 9 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 9 to 10 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 10 to 11 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 11 to 12 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 12 to 13 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 13 to 14 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 14 to 15 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 15 to 16 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 16 to 17 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 17 to 18 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 18 to 19 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 19 to 20 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 to 1
-- 20 to 21 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 21 to 22 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 22 to 23 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 23 to 24 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 24 to 25 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 25 to 26 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 26 to 27 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 27 to 28 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 28 to 29 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 29 to 30 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 30 to 31 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 31 to 32 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 32 to 33 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 33 to 34 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 34 to 35 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 35 to 36 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 36 to 37 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 37 to 38 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 38 to 39 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 39 to 40 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 to 1
-- 40 to 41 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 41 to 42 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 42 to 43 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 43 to 44 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 44 to 45 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 45 to 46 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 46 to 47 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 47 to 48 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 48 to 49 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 49 to 50 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 50 to 51 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 51 to 52 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 52 to 53 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 53 to 54 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 54 to 55 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 55 to 56 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 56 to 57 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 57 to 58 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 58 to 59 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 59 to 60 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 to 1
-- 60 to 61 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 61 to 62 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 62 to 63 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 63 to 64 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 64 to 65 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 65 to 66 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 66 to 67 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 67 to 68 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 68 to 69 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 69 to 70 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 70 to 71 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 71 to 72 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 72 to 73 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 73 to 74 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 74 to 75 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 75 to 76 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 76 to 77 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 77 to 78 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 78 to 79 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 79 to 80 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 to 2
-- 80 to 81 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 81 to 82 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 82 to 83 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 83 to 84 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 84 to 85 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 85 to 86 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 86 to 87 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 87 to 88 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 88 to 89 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 89 to 90 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 90 to 91 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 91 to 92 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 92 to 93 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 93 to 94 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 94 to 95 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 95 to 96 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 96 to 97 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 97 to 98 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 98 to 99 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
-- 99 to 100 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 to 5
+- 0 to 1 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 1 to 2 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 2 to 3 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 3 to 4 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 4 to 5 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 5 to 6 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 6 to 7 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 7 to 8 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 8 to 9 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 9 to 10 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 10 to 11 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 11 to 12 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 12 to 13 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 13 to 14 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 14 to 15 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 15 to 16 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 16 to 17 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 17 to 18 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 18 to 19 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 19 to 20 - Success: 50% - Gold: 5000 - Stones: 1 - Gain: 1 (100%)
+- 20 to 21 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 21 to 22 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 22 to 23 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 23 to 24 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 24 to 25 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 25 to 26 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 26 to 27 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 27 to 28 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 28 to 29 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 29 to 30 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 30 to 31 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 31 to 32 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 32 to 33 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 33 to 34 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 34 to 35 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 35 to 36 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 36 to 37 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 37 to 38 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 38 to 39 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 39 to 40 - Success: 40% - Gold: 10000 - Stones: 2 - Gain: 1 (100%)
+- 40 to 41 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 41 to 42 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 42 to 43 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 43 to 44 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 44 to 45 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 45 to 46 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 46 to 47 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 47 to 48 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 48 to 49 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 49 to 50 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 50 to 51 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 51 to 52 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 52 to 53 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 53 to 54 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 54 to 55 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 55 to 56 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 56 to 57 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 57 to 58 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 58 to 59 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 59 to 60 - Success: 30% - Gold: 20000 - Stones: 3 - Gain: 1 (100%)
+- 60 to 61 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 61 to 62 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 62 to 63 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 63 to 64 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 64 to 65 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 65 to 66 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 66 to 67 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 67 to 68 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 68 to 69 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 69 to 70 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 70 to 71 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 71 to 72 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 72 to 73 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 73 to 74 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 74 to 75 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 75 to 76 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 76 to 77 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 77 to 78 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 78 to 79 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 79 to 80 - Success: 20% - Gold: 50000 - Stones: 4 - Gain: 2 (100%)
+- 80 to 81 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 81 to 82 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 82 to 83 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 83 to 84 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 84 to 85 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 85 to 86 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 86 to 87 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 87 to 88 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 88 to 89 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 89 to 90 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 90 to 91 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 91 to 92 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 92 to 93 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 93 to 94 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 94 to 95 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 95 to 96 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 96 to 97 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 97 to 98 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 98 to 99 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
+- 99 to 100 - Success: 10% - Gold: 100000 - Stones: 5 - Gain: 3 (50%), 4 (30%), 5 (20%)
 
 ## Stats per perfection point
 - 0 points - Attack: 0 - Defence: 0 - HP/MP: 0

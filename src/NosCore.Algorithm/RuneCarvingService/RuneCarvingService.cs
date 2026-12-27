@@ -71,7 +71,7 @@ namespace NosCore.Algorithm.RuneCarvingService
             [RuneType.ArmorMpIncreasedPercent] = new short[] { 1, 2, 4, 7, 10, 13 },
             [RuneType.ArmorDodgeIncreased] = new short[] { 10, 20, 40, 70, 100, 150 },
             [RuneType.ArmorDodgeIncreasedPercent] = new short[] { 1, 2, 4, 6, 8, 12 },
-            [RuneType.ArmorElementalDamageTakenReduced] = new short[] { 1, 2, 4, 6, 8, 12 },
+            [RuneType.ArmorElementalDamageTakenReduced] = new short[] { 2, 2, 4, 6, 8, 12 },
             [RuneType.ArmorCriticalDamageTakenReduced] = new short[] { 4, 7, 10, 15, 20, 25 },
             [RuneType.ArmorCriticalChanceTakenReduced] = new short[] { 1, 3, 5, 7, 10, 15 },
             [RuneType.ArmorDebuffResistance] = new short[] { 1, 2, 4, 6, 8, 12 },

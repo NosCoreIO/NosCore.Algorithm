@@ -13,6 +13,7 @@ namespace NosCore.Algorithm.SpPerfectionService
     public class SpPerfectionService : ISpPerfectionService
     {
         private const byte TierSize = 20;
+        private const byte FirstVaryingPerfection = 80;
         private const int AttackPerPoint = 10;
         private const int DefencePerPoint = 10;
         private const int HpMpPerPoint = 100;
@@ -20,8 +21,7 @@ namespace NosCore.Algorithm.SpPerfectionService
         internal static readonly byte[] SuccessRate = { 50, 40, 30, 20, 10 };
         internal static readonly long[] GoldCost = { 5000, 10000, 20000, 50000, 100000 };
         internal static readonly short[] StoneCost = { 1, 2, 3, 4, 5 };
-        internal static readonly byte[] MinimumGain = { 1, 1, 1, 2, 3 };
-        internal static readonly byte[] MaximumGain = { 1, 1, 1, 2, 5 };
+        internal static readonly byte[] Gain = { 1, 1, 1, 2, 3 };
 
         /// <inheritdoc />
         public byte MaxPerfection => Constants.MaxSpPerfection;
@@ -36,10 +36,16 @@ namespace NosCore.Algorithm.SpPerfectionService
         public short GetStoneCost(byte perfection) => StoneCost[Tier(perfection)];
 
         /// <inheritdoc />
-        public byte GetMinimumGain(byte perfection) => MinimumGain[Tier(perfection)];
+        public byte GetGain(byte perfection, double roll)
+        {
+            var gain = Gain[Tier(perfection)];
+            if (perfection < FirstVaryingPerfection || roll < 0.5)
+            {
+                return gain;
+            }
 
-        /// <inheritdoc />
-        public byte GetMaximumGain(byte perfection) => MaximumGain[Tier(perfection)];
+            return (byte)(roll < 0.8 ? gain + 1 : gain + 2);
+        }
 
         /// <inheritdoc />
         public int GetAttackBonus(byte points) => points * AttackPerPoint;
