@@ -238,7 +238,7 @@ namespace NosCore.Algorithm.Tests
 
             resultBuilder.AppendLine();
             resultBuilder.AppendLine("## Chance of dropping gold");
-            foreach (var level in new byte[] { 1, 31, 32, 99 })
+            foreach (var level in new byte[] { 1, 31, 32, 33, 99 })
             {
                 resultBuilder.AppendLine(
                     $"- Monster level {level} - Chases players on sight: {monsterGoldService.GetGoldDropChance(level, true) * 100}% Doesn't: {monsterGoldService.GetGoldDropChance(level, false) * 100}%");
@@ -1084,6 +1084,25 @@ namespace NosCore.Algorithm.Tests
             }
 
             resultBuilder.AppendLine($"- Monster without a champion level - Champion XP: x{levelPenaltyService.GetHeroLevelPenalty(30, 0)}");
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
+        public Task ItemDropPenaltyDocumentation()
+        {
+            var itemDropPenaltyService = new ItemDropPenaltyService.ItemDropPenaltyService(new LevelPenaltyService.LevelPenaltyService());
+
+            var resultBuilder = new StringBuilder("# Item Drop Penalty Table");
+            resultBuilder.AppendLine();
+            for (byte difference = 0; difference <= 20; difference++)
+            {
+                resultBuilder.AppendLine(
+                    $"- Player {difference,2} level(s) above a level 31 monster - Its own items: x{itemDropPenaltyService.GetMonsterDropPenalty((byte)(31 + difference), 31)} Items of the map: x{itemDropPenaltyService.GetMapDropPenalty((byte)(31 + difference), 31)}");
+            }
+
+            resultBuilder.AppendLine(
+                $"- Player 67 level(s) above a level 32 monster - Its own items: x{itemDropPenaltyService.GetMonsterDropPenalty(99, 32)} Items of the map: x{itemDropPenaltyService.GetMapDropPenalty(99, 32)}");
 
             return Verify(resultBuilder.ToString(), "md");
         }

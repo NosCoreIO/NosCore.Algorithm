@@ -23,12 +23,15 @@ namespace NosCore.Algorithm.MonsterGoldService
             return (4 * monsterLevel * percent / 100, 12 * monsterLevel * percent / 100);
         }
 
-        // Counted at 235 kills in 452 for the low-level ones that don't chase and 11 in 435 for the rest. No kill
-        // near the player's level was counted between monster levels 32 and 67, so the limit may be higher.
+        // Near the player's level the low-level ones that don't chase paid in half of about 2 700 kills, those that do
+        // in none of 318, and the rest in 36 of 945. Too few kills were seen between monster levels 33 and 69, so the
+        // limits may be higher.
         /// <inheritdoc />
-        public double GetGoldDropChance(byte monsterLevel, bool chasesOnSight) =>
-            !chasesOnSight && monsterLevel <= Constants.MaxGenerousGoldMonsterLevel
-                ? Constants.GenerousGoldDropChance
-                : Constants.GoldDropChance;
+        public double GetGoldDropChance(byte monsterLevel, bool chasesOnSight) => chasesOnSight switch
+        {
+            true when monsterLevel <= Constants.MaxGoldlessChaserLevel => 0,
+            false when monsterLevel <= Constants.MaxGenerousGoldMonsterLevel => Constants.GenerousGoldDropChance,
+            _ => Constants.GoldDropChance
+        };
     }
 }

@@ -1,0 +1,23 @@
+﻿# Item Drop Penalty Table
+- Player  0 level(s) above a level 31 monster - Its own items: x1 Items of the map: x1
+- Player  1 level(s) above a level 31 monster - Its own items: x1 Items of the map: x1
+- Player  2 level(s) above a level 31 monster - Its own items: x1 Items of the map: x1
+- Player  3 level(s) above a level 31 monster - Its own items: x1 Items of the map: x1
+- Player  4 level(s) above a level 31 monster - Its own items: x1 Items of the map: x1
+- Player  5 level(s) above a level 31 monster - Its own items: x1 Items of the map: x1
+- Player  6 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x1
+- Player  7 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x1
+- Player  8 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x1
+- Player  9 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x1
+- Player 10 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x0.7
+- Player 11 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x0.7
+- Player 12 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x0.7
+- Player 13 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x0.7
+- Player 14 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x0.7
+- Player 15 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x0.2
+- Player 16 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x0.2
+- Player 17 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x0.2
+- Player 18 level(s) above a level 31 monster - Its own items: x0.5 Items of the map: x0.2
+- Player 19 level(s) above a level 31 monster - Its own items: x0.25 Items of the map: x0
+- Player 20 level(s) above a level 31 monster - Its own items: x0.25 Items of the map: x0
+- Player 67 level(s) above a level 32 monster - Its own items: x1 Items of the map: x1

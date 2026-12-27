@@ -100,7 +100,8 @@
 - Monster level 99: 554 - 1663 gold
 
 ## Chance of dropping gold
-- Monster level 1 - Chases players on sight: 3% Doesn't: 50%
-- Monster level 31 - Chases players on sight: 3% Doesn't: 50%
-- Monster level 32 - Chases players on sight: 3% Doesn't: 3%
-- Monster level 99 - Chases players on sight: 3% Doesn't: 3%
+- Monster level 1 - Chases players on sight: 0% Doesn't: 50%
+- Monster level 31 - Chases players on sight: 0% Doesn't: 50%
+- Monster level 32 - Chases players on sight: 4% Doesn't: 50%
+- Monster level 33 - Chases players on sight: 4% Doesn't: 4%
+- Monster level 99 - Chases players on sight: 4% Doesn't: 4%
