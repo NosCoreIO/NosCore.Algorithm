@@ -655,6 +655,48 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public Task ChampionShellDocumentation()
+        {
+            var champion = new ShellService.ChampionShellService();
+
+            var resultBuilder = new StringBuilder("# Champion Shell Table");
+            resultBuilder.AppendLine();
+            foreach (var (name, isWeapon) in new[] { ("Weapon", true), ("Armor", false) })
+            {
+                resultBuilder.AppendLine($"## {name} slots");
+                foreach (var type in Enum.GetValues<ShellType>())
+                {
+                    resultBuilder.AppendLine($"- {type} - Weight: {champion.GetKindWeight(type, isWeapon)}");
+                    for (byte rarity = 1; rarity <= 8; rarity++)
+                    {
+                        var slots = champion.GetSlots(type, rarity, isWeapon).Select(s => s.Chance == 100 ? $"{s.Level}" : $"{s.Level} ({s.Chance}%)");
+                        resultBuilder.AppendLine($"  - R{rarity}: {string.Join(", ", slots)}");
+                    }
+                }
+
+                resultBuilder.AppendLine();
+            }
+
+            for (byte level = 1; level <= 12; level++)
+            {
+                resultBuilder.AppendLine($"## Option level {level}");
+                foreach (var option in champion.GetWeaponOptions(level))
+                {
+                    resultBuilder.AppendLine($"- Weapon {option.Type}: {option.Minimum} - {option.Maximum} - Weight: {option.Weight}");
+                }
+
+                foreach (var option in champion.GetArmorOptions(level))
+                {
+                    resultBuilder.AppendLine($"- Armor {option.Type}: {option.Minimum} - {option.Maximum} - Weight: {option.Weight}");
+                }
+
+                resultBuilder.AppendLine();
+            }
+
+            return Verify(resultBuilder.ToString(), "md");
+        }
+
+        [TestMethod]
         public Task ShellDocumentation()
         {
             var shellService = new ShellService.ShellService();

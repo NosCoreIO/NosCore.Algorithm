@@ -185,6 +185,18 @@ namespace NosCore.Algorithm.Tests
         }
 
         [TestMethod]
+        public void ChampionShellsOutsideTheTablesHaveNoSlotsOrOptions()
+        {
+            var champion = new ShellService.ChampionShellService();
+
+            Assert.AreEqual(0, champion.GetSlots(ShellType.Full, 0, true).Count);
+            Assert.AreEqual(0, champion.GetSlots((ShellType)255, 7, true).Count);
+            Assert.AreEqual(0, champion.GetKindWeight((ShellType)255, true));
+            Assert.AreEqual(0, champion.GetWeaponOptions(13).Count);
+            Assert.AreEqual(0, champion.GetArmorOptions(13).Count);
+        }
+
+        [TestMethod]
         public void MateLevelsPastTheTableKeepTheLastRow()
         {
             var mates = new MateExperienceService.MateExperienceService();
