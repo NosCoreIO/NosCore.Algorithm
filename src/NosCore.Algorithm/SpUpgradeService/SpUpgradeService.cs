@@ -56,7 +56,8 @@ namespace NosCore.Algorithm.SpUpgradeService
         {
             < 5 => 21,
             < 10 => 41,
-            _ => 51,
+            < 15 => 51,
+            _ => 61,
         };
     }
 }
