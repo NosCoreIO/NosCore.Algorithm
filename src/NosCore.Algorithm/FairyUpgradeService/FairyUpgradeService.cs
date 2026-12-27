@@ -16,7 +16,7 @@ namespace NosCore.Algorithm.FairyUpgradeService
     {
         internal static readonly double[] SuccessRate = { 65, 50, 40, 30, 16, 8, 6.5, 5, 2.5 };
         internal static readonly double[] OverchargeRate = { 0, 0, 0, 20, 40, 60, 65, 70, 75 };
-        internal static readonly short[] PerfumeCost = { 0, 0, 0, 20, 40, 80, 120, 160, 180, 200 };
+        internal static readonly short[] PerfumeCost = { 0, 10, 10, 20, 40, 80, 120, 160, 180, 200 };
 
         // The client shows no odds for the ranks. These are estimates from what players rolled.
         internal static readonly double[] RankWeight = { 18, 35, 25, 14, 0.8 };
